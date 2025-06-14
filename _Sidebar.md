@@ -1,3 +1,10 @@
 list:  md<br>  * [[Home]]<br>  * [[Roadmap]] (coming soon)<br>  
 
-Beta Test: https://github.com/MUESdummy/Meta-Universal-Equality-Scale/blob/7f1bb79f16c230393a5c9516215e844ceadc1256/MUES_AutoBoot_V8.txt
+
+Check M.Beta: https://tinyurl.com/MUSEntB
+
+Run on ChatGPT: https://tinyurl.com/BMUESrun
+
+Or Scan Code below + Copy_Paste -> ChatGPT -> Run. 
+
+![BMUESrun-400](https://github.com/user-attachments/assets/8d17ee0c-9e2b-4ab3-a271-f1c29348eaee)
