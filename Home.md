@@ -3,13 +3,12 @@
 ### Primary Papers
 | Stage | Purpose | Link |
 |-------|---------|------|
+| **Green Paper** | Engineering roadmap & implementation playbook | [`docs/ENT_Green_Paper.pdf`](../raw/main/docs/ENT_Green_Paper.pdf) |
 | **White Paper** | Executive overview & philosophical claim‑set | [`docs/ENT_White_Paper.pdf`](../raw/main/docs/ENT_White_Paper.pdf) |
 | **Yellow Paper** | Formal derivations, proofs, sensitivity analysis | [`docs/ENT_Yellow_Paper.pdf`](../raw/main/docs/ENT_Yellow_Paper.pdf) |
-| **Green Paper** | Engineering roadmap & implementation playbook | [`docs/ENT_Green_Paper.pdf`](../raw/main/docs/ENT_Green_Paper.pdf) |
-
 ---
 
-### 1  What is Emergent Necessity Theory (ENT)?
+### 1.  What is Emergent Necessity Theory (ENT)?
 Emergent Necessity Theory (ENT) proposes that once a complex system becomes tightly constrained by its own possibilities, the chaotic swirl of options collapses into a small set of stable patterns. In practice it tries to formalise why consciousness, ecosystems or economies suddenly “snap” into ordered regimes instead of drifting forever.
 
 > **One‑liner:** When modal tightness (τ) in a complex system breaches a critical threshold τ₍c₎, entropy minimises and necessity *emerges*.
@@ -20,7 +19,7 @@ Emergent Necessity Theory (ENT) proposes that once a complex system becomes tigh
 
 ---
 
-### 2  What is the Meta‑Universal Equality Scale (MUES)?
+### 2.  What is the Meta‑Universal Equality Scale (MUES)?
 The Meta‑Universal Equality Scale (MUES) is a psychological mirror, not a judge. It collects raw answers and voice cues, weights them by declared intention, and returns a numeric profile of how much influence—good, bad or neutral—you actually exert. No moral labels, just a data‑driven feedback loop for growth.
 
 > **One‑liner:** A brutally descriptive ledger that scores *informational influence* (not virtue) after an agent crosses the self‑awareness threshold θ > θ̂.
@@ -38,7 +37,7 @@ The Meta‑Universal Equality Scale (MUES) is a psychological mirror, not a judg
 
 ---
 
-### 4  Quick‑Start for Hackers
+### 4.  Quick‑Start for Hackers
 ```bash
 # clone & bootstrap
 git clone https://github.com/<org>/Emergent-Necessity-Theory.git
@@ -50,3 +49,4 @@ pnpm mues:start
 
 # run unit tests (ENT maths + MUES scoring)
 pnpm test
+
