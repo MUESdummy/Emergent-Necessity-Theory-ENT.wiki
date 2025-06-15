@@ -37,7 +37,12 @@ The Meta‑Universal Equality Scale (MUES) is a psychological mirror, not a judg
 
 ---
 
-### 4.  Quick‑Start for Hackers
+### 4. ENT vs The 9: A structural Audit of Modern Consciousness Theories
+Comparing [<ENT to multiple take, from Holographic Principle, Active Inference, and QBism to Biocentrism and more..>](https://github.com/MUESdummy/Emergent-Necessity-Theory-ENT-/tree/5f906b719c8f9db3a3933376e4001fa8305fbb5b/docs)
+
+---
+
+### 5.  Quick‑Start for Hackers
 ```bash
 # clone & bootstrap
 git clone https://github.com/<org>/Emergent-Necessity-Theory.git
