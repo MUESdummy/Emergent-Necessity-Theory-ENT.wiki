@@ -3,7 +3,7 @@ list:  md<br>  * [[Home]]<br>  * [[Roadmap]] (coming soon)<br>
 
 Check M.Beta: https://tinyurl.com/MUSEntB
 
-Run on ChatGPT: https://tinyurl.com/BMUESrun
+Run on ChatGPT: https://tinyurl.com/MUESEngine9
 
 Or Scan Code below + Copy_Paste -> ChatGPT -> Run. 
 
