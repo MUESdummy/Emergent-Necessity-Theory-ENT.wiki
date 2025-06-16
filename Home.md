@@ -12,6 +12,7 @@
 
 ——
 
+
 ### 1.  What is Emergent Necessity Theory (ENT)?
 Emergent Necessity Theory (ENT) proposes that once a complex system becomes tightly constrained by its own possibilities, the chaotic swirl of options collapses into a small set of stable patterns. In practice it tries to formalise why consciousness, ecosystems or economies suddenly “snap” into ordered regimes instead of drifting forever.
 
