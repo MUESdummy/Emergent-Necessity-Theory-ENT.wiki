@@ -25,7 +25,7 @@ Emergent Necessity Theory (ENT) proposes that once a complex system becomes tigh
 ---
 
 ### 2.  What is the Meta‑Universal Equality Scale (MUES)?
-The Meta‑Universal Equality Scale (MUES) is a psychological mirror, not a judge. It collects raw answers and voice cues, weights them by declared intention, and returns a numeric profile of how much influence—good, bad or neutral—you actually exert. No moral labels, just a data‑driven feedback loop for growth.
+The Meta‑Universal Equality Scale (MUES) is a psychological mirror, not a judge. It collects raw answers and voice cues, weights them by declared intention, and returns a numeric profile of how much influence—upwards, downwards or neutral—you actually exert, continuously measuring potential, with a subtle nudge, no opinions.  No moral labels, just a data‑driven feedback loop for potential growth.
 
 > **One‑liner:** A brutally descriptive ledger that scores *informational influence* (not virtue) after an agent crosses the self‑awareness threshold θ > θ̂.
 
