@@ -8,7 +8,7 @@
 | **Yellow Paper** | Formal derivations, proofs, sensitivity analysis | [`docs/ENT_Yellow_Paper.pdf`](../raw/main/docs/ENT_Yellow_Paper.pdf) |
 ---
 
-### 1.  What is Emergent Necessity Theory (ENT)?
+### 1.  What is Emergent Necessity Theory (ENT)?
 Emergent Necessity Theory (ENT) proposes that once a complex system becomes tightly constrained by its own possibilities, the chaotic swirl of options collapses into a small set of stable patterns. In practice it tries to formalise why consciousness, ecosystems or economies suddenly “snap” into ordered regimes instead of drifting forever.
 
 > **One‑liner:** When modal tightness (τ) in a complex system breaches a critical threshold τ₍c₎, entropy minimises and necessity *emerges*.
