@@ -8,7 +8,7 @@
 | **Yellow Paper** | Formal derivations, proofs, sensitivity analysis | [`docs/ENT_Yellow_Paper.pdf`](../raw/main/docs/ENT_Yellow_Paper.pdf) |
 ---
 
-### Check ENT [* Blue Paper *](https://github.com/MUESdummy/Emergent-Necessity-Theory-ENT-/blob/main/docs/ENT_Blue_Paper.pdf)for a deeper dive. 
+### Check ENT [* Blue Paper *](https://github.com/MUESdummy/Emergent-Necessity-Theory-ENT-/blob/main/docs/ENT_Blue_Paper.pdf) for a deeper dive. 
 
 ——
 
