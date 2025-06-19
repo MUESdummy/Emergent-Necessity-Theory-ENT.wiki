@@ -20,11 +20,11 @@ Emergent Necessity Theory (ENT) proposes that once a complex system becomes tigh
 > **One‑liner:** When modal tightness (τ) in a complex system breaches a critical threshold τ₍c₎, entropy minimises and necessity *emerges*.
 
 ### In other words:
-Emergent Necessity Theory (ENT) is a way of understanding reality that things don’t happen by chance or complete freedom — they unfold because the underlying structure of the universe necessitates them ‘once certain conditions’ exist.
+Emergent Necessity Theory is a way of understanding reality that things don’t happen by chance or ‘complete’ freedom— they unfold because the underlying structure of the universe necessitates them ‘once certain conditions’ exist.
 
-It isn’t about everything being pre-written specifically, but rather that once a pattern begins forming — like a snowflake, a human thought, or even a civilization — the structure itself limits what can follow. ENT studies these structural patterns, showing how complex outcomes “emerge” not out of randomness, but because they were the only real possibilities allowed by the system (The Structure).
+It isn’t about everything being pre-written specifically, but rather that once a pattern begins forming, like a snowflake, a human thought, or even a civilization— the structure itself limits what can follow. ENT studies these structural patterns, showing how complex outcomes “emerge” not out of randomness, but because they were the only real possibilities allowed by the system (The Structure).
 
-In ENT, freedom isn’t about doing anything — but about responding within the boundaries of what’s structurally possible. Just like how water can only flow downhill, or how language must follow grammar to make sense, ENT claims that even thoughts, relationships, and histories are shaped by deep, recursive constraints.
+In ENT, freedom isn’t about doing anything— but about responding within the boundaries of what’s structurally possible. Just like how water can only flow downhill, or how language must follow grammar to make sense, ENT claims that even thoughts, relationships, and histories are shaped by deep, recursive constraints.
 
 * **Hypothesis** Low‑entropy attractors are *not* accidental; they’re mathematically inevitable once τ > τ₍c₎.  
 * **Status** Derivation sketch lives in the Yellow Paper. Simulation notebook incoming (see roadmap).  
