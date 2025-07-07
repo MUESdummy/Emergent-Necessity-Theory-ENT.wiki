@@ -1,0 +1,1 @@
+[ENT: Structural Thresholds and Symbolic Recursion in Consciousness Emergence](MUESdummy/Emergent-Necessity-Theory-ENT-/Consciousness_Structure_Calibration/ENT_STSR_Part1.pdf)
