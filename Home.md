@@ -17,7 +17,7 @@ This is the official documentation hub for **Emergent Necessity Theory (ENT)** �
 
 - 🧾 [Key Definitions & Concepts](./Key-Definitions-&-Concepts)
 
-- 🌍 [External Mentions + Citations](https://philarchive.org/rec/ENTASA)
+- 🌍 [External Mentions](https://philpapers.org/rec/ALSENT) + [Citations](https://philarchive.org/rec/ENTASA)
 
 ———
 
