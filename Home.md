@@ -19,7 +19,15 @@ This is the official documentation hub for **Emergent Necessity Theory (ENT)** �
 
 - 🌍 [External Mentions + Citations](./External-Mentions-&-Previews)
 
----
+———
+
+![BFC33934-29F2-4D05-9328-BE587B2CADE5](https://github.com/user-attachments/assets/a8401207-8ba9-43a1-8c9d-e7560af29d2a)
+
+
+———
+
+
 
 You may also explore the companion repo for the symbolic engine:  
 👉 [MUES-Engine Repo](https://github.com/MUESdummy/MUES-Engine)
+
