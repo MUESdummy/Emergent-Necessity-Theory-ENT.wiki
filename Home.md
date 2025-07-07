@@ -36,6 +36,6 @@ You may also explore the companion repo for the symbolic engine:
 
 
 <sub><sup>
-**Keywords:** necessity theory, structural emergence, symbolic recursion, coherence threshold, syntactic energy, IIT alternative, FEP alternative, recursive awareness, consciousness modeling, structural consciousness, consciousness, entropy-based cognition, AI self-awareness, falsifiability of consciousness, coherence models, neural threshold models, τ_c models, non-panpsychist emergence, symbolic entropy, recursive logic gates, emergent cognition.
+**Keywords:** necessity theory, structural emergence, symbolic recursion, coherence threshold, syntactic energy, IIT alternative, FEP alternative, recursive awareness, consciousness modeling, structural consciousness, consciousness, entropy-based cognition, structural coherence, quantum consciousness, IIT comparison, systems theory, emergent necessity theory, AI self-awareness, falsifiability of consciousness, coherence models, neural threshold models, τ_c models, non-panpsychist emergence, symbolic entropy, recursive logic gates, emergent cognition.
 </sup></sub>
 
