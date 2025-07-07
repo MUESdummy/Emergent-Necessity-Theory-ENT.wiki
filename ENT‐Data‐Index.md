@@ -50,7 +50,7 @@ _A complete directory of all papers, metrics, simulation tools, and core logic b
 
 ---
 
-## 📑 Reference Tags for SEO
+## 📑 Reference 
 
 _Emergent Necessity Theory, symbolic recursion, structural coherence, consciousness threshold, entropy-based awareness, AI emergence, biological symbolic structure, recursive information architecture, non-panpsychist emergence models._
 
