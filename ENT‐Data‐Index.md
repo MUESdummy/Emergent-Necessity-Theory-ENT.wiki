@@ -6,9 +6,9 @@ _A complete directory of all papers, metrics, simulation tools, and core logic b
 
 ## 📄 Primary Documents
 
-- [ENT White Paper (Part 1)](https://github.com/MUESdummy/Emergent-Necessity-Theory-ENT-/wiki/ENT-STSR_Part1)
+- [ENT: Structural Thresholds and Symbolic Recursion in Consciousness Emergence (Part 1)](https://github.com/MUESdummy/Emergent-Necessity-Theory-ENT-/blob/a658b58184f5117bc413ae78fc9a5678eb31fca3/Consciousness_Structure_Calibration/ENT_STSR_Part1.pdf)
   – *Structural Thresholds and Symbolic Recursion*
-- [ENT Calibration Paper (Part 2)](https://github.com/MUESdummy/Emergent-Necessity-Theory-ENT-/wiki/ent_calibration_metrics_part2)
+- [ENT: A Framework for Structural Coherence and Consciousness Thresholds (Part 2)](https://github.com/MUESdummy/Emergent-Necessity-Theory-ENT-/blob/a658b58184f5117bc413ae78fc9a5678eb31fca3/Consciousness_Structure_Calibration/ent_calibration_metrics_part2.pdf)
   – *Mapping τ, ν\*, and Eₛᵧₙ to Neurophysiological Coherence*
 
 ---
