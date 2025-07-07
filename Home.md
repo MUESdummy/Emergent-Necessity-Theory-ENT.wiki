@@ -6,7 +6,7 @@ This is the official documentation hub for **Emergent Necessity Theory (ENT)** �
 
 ## 🔗 Quick Links
 
-- 📘 [ENT Data Index](./ENT-Data-Index)  
+- 📘 [ENT Data Index](https://github.com/MUESdummy/Emergent-Necessity-Theory-ENT-/wiki/ENT%E2%80%90Data%E2%80%90Index#-ent-data-index)  
   (All papers, metrics, and testing protocols)
 
 - 📚 [All ENT Publications](./All-ENT-Publications)
