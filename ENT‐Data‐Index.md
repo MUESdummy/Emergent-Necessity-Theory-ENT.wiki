@@ -13,7 +13,7 @@ _A complete directory of all papers, metrics, simulation tools, and core logic b
 
 ---
 
-## 🧠 ENT Core Metrics
+## 🧠 [ENT Core Metrics](https://github.com/MUESdummy/Emergent-Necessity-Theory-ENT-/wiki/ENT-Core-Metrics)
 
 - **τ(t)** — structural coherence  
 - **κ₍R₎ᵉᶠᶠ** — recursive hysteresis-corrected structure  
