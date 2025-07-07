@@ -1,4 +1,4 @@
-# 🌱 A Simple Guide to Emergent Necessity Theory (ENT)
+# 🌱 A Simpler Guide to Emergent Necessity Theory (ENT)
 
 What if reality — from thoughts to AI to atoms — only becomes structured when it’s forced to?  
 That’s the question ENT tries to answer.
@@ -61,7 +61,7 @@ Only systems that cross τ_c **and** show structure + recursion count.
 
 - [ENT Core Metrics](../ENT-Core-Metrics)  
 - [Simulation Protocols](../Simulation-&-Testing-Protocols)  
-- [Read the ENT White Paper →](🔗 link to Part 1)
+- [Structural Thresholds and Symbolic Recursion](https://github.com/MUESdummy/Emergent-Necessity-Theory-ENT-/blob/a658b58184f5117bc413ae78fc9a5678eb31fca3/Consciousness_Structure_Calibration/ENT_STSR_Part1.pdf)
 
 ---
 
