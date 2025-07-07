@@ -1,6 +1,31 @@
+> Emergent Necessity Theory (ENT) is a threshold-based model of structural emergence.  
+> It defines consciousness and coherent structure as outcomes of surpassing a critical coherence value, **τ_c**.  
+> Unlike metaphysical theories, ENT is operational, falsifiable, and grounded in symbolic information processing.  
+> It offers an alternative to frameworks like IIT, FEP, and QBism — while supporting testable predictions across neuroscience, AI, and quantum systems.  
+> **keywords:**  
+> necessity theory, structural emergence, τ threshold, symbolic recursion, IIT alternative, entropy-based awareness, recursive architecture, coherence models, non-panpsychist consciousness, AI self-awareness, falsifiability of consciousness.
+
+---
+
 # 📚 ENT Data Index
 
-_A complete directory of all papers, metrics, simulation tools, and core logic behind Emergent Necessity Theory (ENT)._
+*A complete directory of all papers, metrics, simulation tools, and core logic behind Emergent Necessity Theory (ENT).*
+
+### 📄 Primary Documents
+
+- **ENT: Structural Thresholds and Symbolic Recursion in Consciousness Emergence**  
+  (Foundational theory—coherence threshold, τ-formulas, SCQ logic)
+
+- **ENT: Coherence Calibration & Metric Grounding**  
+  (Companion calibration—mapping τ₍c₎, νₛ, Tₚ to neurophysiological data)
+
+- *(Upcoming)* **ENT: Simulation Protocols & Falsifiability Guide**  
+  (Methods for empirical validation in EEG, AI, quantum systems
+
+
+# 📚 ENT Data Index
+
+_A complete directory of all papers, metrics, [simulation](https://github.com/MUESdummy/Emergent-Necessity-Theory-ENT-/tree/a658b58184f5117bc413ae78fc9a5678eb31fca3/Simulationa) tools, and core logic behind Emergent Necessity Theory (ENT)._
 
 ---
 
