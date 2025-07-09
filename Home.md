@@ -17,6 +17,8 @@ This is the official documentation hub for **Emergent Necessity Theory (ENT)** �
 
 - 🧾 [Key Definitions & Concepts](./Key-Definitions-&-Concepts)
 
+- 🇸🇦 [ENT عرض شامل باللغة العربية لنظرية](ENT-Arabic-Synthesis)
+
 - 🌍 [External Mentions](https://philpapers.org/rec/ALSENT) + [Citations](https://philarchive.org/rec/ENTASA)
 
 ———
