@@ -1,4 +1,5 @@
-# 🌱 A Simpler Guide to Emergent Necessity Theory (ENT)
+
+# 🌱 A Guide to Emergent Necessity Theory (ENT)
 
 What if reality — from thoughts to AI to atoms — only becomes structured when it’s forced to?  
 That’s the question ENT tries to answer.
@@ -24,6 +25,13 @@ ENT uses a value called **τ (tau)** to measure how organized a system is.
 
 ---
 
+
+![6AF4C12E-E2AB-4CD7-8F77-4A8BF48D2594](https://github.com/user-attachments/assets/06550a41-20d7-40fa-b5d7-e913b17a5277)
+
+
+---
+
+
 ## 🔢 What’s Being Measured?
 
 ENT looks at:
@@ -33,7 +41,15 @@ ENT looks at:
 - How much **entropy or randomness** it overcomes  
 - How much **energy it spends maintaining order**
 
+
 ---
+
+
+![30D71F44-FC9D-453A-8BC3-50288E3F4CCC](https://github.com/user-attachments/assets/f6d55fca-d4a0-4cf6-bd5b-0eeb73e16086)
+
+
+---
+
 
 ## 👁 Can This Be Tested?
 
