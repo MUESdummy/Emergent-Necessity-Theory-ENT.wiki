@@ -33,6 +33,8 @@ This is the official documentation hub for **Emergent Necessity Theory (ENT)** �
 You may also explore the companion repo for the symbolic engine:  
 👉 [MUES-Engine Repo](https://github.com/MUESdummy/MUES-Engine)
 
+👉 [MUES-Engine PoC](https://muesdummy.github.io/Mues-Engine/)
+
 ---
 
 
