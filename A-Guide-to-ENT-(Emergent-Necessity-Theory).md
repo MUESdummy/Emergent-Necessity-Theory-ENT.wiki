@@ -13,6 +13,9 @@ they emerge when a system becomes **structured enough** to cross a “coherence 
 
 It’s like how water doesn’t freeze until it hits 0°C — ENT says consciousness is like that too.
 
+
+See [Structural Flow Diagram.](Structural-Flow-of-Emergent-Awareness)
+
 ---
 
 ## 📊 What is the Threshold?
