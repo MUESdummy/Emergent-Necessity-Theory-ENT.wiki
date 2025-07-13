@@ -1,11 +1,19 @@
-list:  md<br>  * [[Home]]<br>  * [[Roadmap]] (coming soon)<br>  
+
+  * [[Quick Overview]]<br> * [Visualizing Awareness Emergence](https://github.com/MUESdummy/Emergent-Necessity-Theory-ENT-/wiki/Visualizing-Awareness-Emergence-in-ENT)<br> * [Key Definitions and Concepts](https://github.com/MUESdummy/Emergent-Necessity-Theory-ENT-/wiki/Key-Definitions-&-Concepts#-key-definitions--concepts)<br> * [Dynamics, τ(t), and Recursion Thresholds](https://github.com/MUESdummy/Emergent-Necessity-Theory-ENT-/wiki/ENT-Core-Metrics#ent-core-metrics--structural-coherence-%CF%84t-and-recursion-thresholds)<br> * [Usage Across Domains](https://github.com/MUESdummy/Emergent-Necessity-Theory-ENT-/wiki/ENT-Core-Metrics#-usage-across-domains)<br> * [Core ENT Terms](https://github.com/MUESdummy/Emergent-Necessity-Theory-ENT-/wiki/Key-Definitions-&-Concepts#-core-ent-terms)<br> * [Simulation Metrics and Suggestions](https://github.com/MUESdummy/Emergent-Necessity-Theory-ENT-/wiki/Simulation-&-Testing-Protocols#-simulation--testing-protocols)<br>
+
+* [[Roadmap]] (coming soon)<br>  
 
 
-[MUES-Engine Repo](https://github.com/MUESdummy/Mues-Engine?tab=readme-ov-file)
-
-[Run on ChatGPT4+](https://muesdummy.github.io/Mues-Engine/)
-
-Or Scan Code below + Copy_Paste -> ChatGPT4+ -> Run. 
 
 
+***
+
+
+
+[_MUES-Engine Repo_](https://github.com/MUESdummy/Mues-Engine?tab=readme-ov-file)
+
+[_Run on ChatGPT4+_](https://muesdummy.github.io/Mues-Engine/)
+
+
+`Scan QR below + Copy_Paste -> ChatGPT4+ -> Run.`
 ![Download QR: MUES_Engine_Launch_QR](https://github.com/user-attachments/assets/2afa632e-cb69-41fd-b8ef-3f6a0e202ad7)
