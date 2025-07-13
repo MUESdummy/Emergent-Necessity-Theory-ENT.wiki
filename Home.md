@@ -11,6 +11,8 @@ This is the official documentation hub for **Emergent Necessity Theory (ENT)** �
 
 - 📚 [A Guide to ENT](https://github.com/MUESdummy/Emergent-Necessity-Theory-ENT-/wiki/A-Guide-to-ENT-(Emergent-Necessity-Theory))
 
+- [📊 Visualizing Awareness Emergence](https://github.com/MUESdummy/Emergent-Necessity-Theory-ENT-/wiki/Visualizing-Awareness-Emergence-in-ENT)
+
 - 🧠 [ENT Core Metrics](./ENT-Core-Metrics)
 
 - 🧪 [Simulation & Testing Protocols](./Simulation-&-Testing-Protocols)
