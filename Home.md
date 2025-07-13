@@ -19,7 +19,7 @@ This is the official documentation hub for **Emergent Necessity Theory (ENT)** �
 
 - 🇸🇦 [ENT عرض شامل باللغة العربية لنظرية](https://github.com/MUESdummy/Emergent-Necessity-Theory-ENT-/wiki/ENT%E2%80%90Arabic%E2%80%90Synthesis#-%D9%86%D8%B8%D8%B1%D9%8A%D8%A9-%D8%A7%D9%84%D8%B6%D8%B1%D9%88%D8%B1%D8%A9-%D8%A7%D9%84%D9%86%D8%A7%D8%B4%D8%A6%D8%A9-ent)
 
-- 🌍 [External Mentions](https://philpapers.org/rec/ALSENT) + [Citations](https://philarchive.org/rec/ENTASA)
+- 🌍 [External Mentions](https://philpapers.org/rec/ALSAEN) + [Citations](https://zenodo.org/records/15857238)
 
 ———
 
