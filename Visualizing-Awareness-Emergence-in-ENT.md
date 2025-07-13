@@ -24,5 +24,5 @@ For any system to maintain conscious-like structure, ENT requires symbolic align
 * **Quantum Substrate** _(probabilistic foundations, decoherence patterns)_
 
 
-The coherence between them is measured by a symbolic metric \tau, representing the system’s internal semantic consistency.
+The coherence between them is measured by a symbolic metric `\tau`, representing the system’s internal semantic consistency.
 
