@@ -1,4 +1,6 @@
-# 🧭 Welcome to the ENT Wiki
+![IMG_5044](https://github.com/user-attachments/assets/0b7aacd1-e5bf-466d-b5dc-f2891cd11b50)_`Grounded by equilibrium. Structure before time.`_  
+
+# **🜁** Welcome to the ENT Wiki
 
 This is the official documentation hub for **Emergent Necessity Theory (ENT)** — a structural framework for modeling awareness and emergence through symbolic coherence.
 
