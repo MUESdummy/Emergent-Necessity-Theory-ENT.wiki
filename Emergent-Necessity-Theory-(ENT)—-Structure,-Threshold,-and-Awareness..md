@@ -4,6 +4,15 @@
 
 This is the official documentation hub for **Emergent Necessity Theory (ENT)** — a structural framework for modeling awareness and emergence through symbolic coherence.
 
+_Emergent Necessity Theory_ (ENT) is an open framework that explores how structure, awareness, and pattern emerge when a system reaches a certain threshold of internal pressure— not from randomness or intent, but from the system’s own constraints.
+
+Rather than starting with assumptions about consciousness, intelligence, or purpose, ENT begins with structure. It simply asks:
+
+_What happens when a system can no longer stay disordered?_
+
+ENT maps the point where internal feedback loops, symbolic drift— where internal meaning start to breakdown, and informational buildup force a system to reorganize— resulting in the emergence of coherent form, decision, or self-reference— a necessary precursor to what could be become awareness. This “necessity threshold” appears across physical, neural, and artificial systems.
+
+
 ---
 
 ## 🔗 Quick Links
