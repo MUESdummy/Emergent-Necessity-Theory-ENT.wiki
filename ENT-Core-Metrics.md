@@ -61,9 +61,4 @@ _Last updated: July 2025 – Metrics validated in Part 1 + 2 of the ENT Papers_#
 
 ---
 
-## 📂 Quick Overview
 
-* [Visualizing Awareness Emergence](https://github.com/MUESdummy/Emergent-Necessity-Theory-ENT-/wiki/Visualizing-Awareness-Emergence)
-* [Key Definitions and Concepts](https://github.com/MUESdummy/Emergent-Necessity-Theory-ENT-/wiki/Key-Definitions-and-Concepts)
-* [Dynamics, τ(t), and Recursion Thresholds](https://github.com/MUESdummy/Emergent-Necessity-Theory-ENT-/wiki/Dynamics,-%CF%84(t),-and-Recursion-Thresholds)
-* [Usage Across Domains](https://github.com/MUESdummy/Emergent-Necessity-Theory-ENT-/wiki/Usage-Across-Domains)
