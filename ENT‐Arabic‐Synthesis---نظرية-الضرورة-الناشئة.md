@@ -199,3 +199,13 @@ ENT لم توضع لتفرض سبيلاً واحداً، بل وُجدت لتم�
 هذا المستند جزء من مشروع GitHub مفتوح لمراجعة وتحسين نظرية 'الضرورة الناشئة' ENT عبر مجتمعات عربية علمية وفلسفية.
 
 
+
+
+
+<!-- 
+[ENT Semantic Index - Arabic + English - Hidden Layer]
+
+Arabic: تفسير، تفسيرات، تفسير القرآن، تفسيرات قرآنية، تفسير القران جديد، تفسير معاصر، البنية القرآنية، التجلي، المعنى في القرآن، علوم القرآن، التأويل الرمزي، البنية المعرفية، الفكر البنيوي، العقلانية
+
+English: tafsir, quantum quran, AI and Quran, recursive logic, symbolic theology, metaphysical Islam, post-structural emergence, quranic complexity, spiritual cognition, quran ethics, logic of revelation, internal awareness
+-->
