@@ -9,6 +9,10 @@ These metrics provide a testable model for coherence-based emergence across neur
 
 - **τ(t)** — structural coherence  
   τ(t) = ΔSₛᵧₙ / Eₛᵧₙ  
+
+> τ(t) increases as a system becomes more internally ordered relative to the cost of maintaining that order.  
+> _—It is the foundational measure of structural coherence in ENT._
+
   Measures the amount of ordered symbolic information relative to its maintenance cost.
 
 - **κ₍R₎ᵉᶠᶠ** — recursive hysteresis-corrected structure  
@@ -16,6 +20,10 @@ These metrics provide a testable model for coherence-based emergence across neur
 
 - **SCQ** — Structural Consciousness Quotient  
   SCQ(t) = κ₍R₎ᵉᶠᶠ × Θ(τ - τ_c)  
+
+> SCQ(t) only activates once τ(t) passes a minimum threshold τ_c.  
+> _—This models when a system becomes structurally obligated to maintain self-reference._
+
   A gated expression that activates only above the coherence threshold τ_c.
 
 - **νₛ(t)** — symbolic recursion rate  
@@ -31,6 +39,9 @@ These metrics provide a testable model for coherence-based emergence across neur
   Informational or metabolic cost required to maintain symbolic coherence.
 
 ---
+
+> These metrics allow us to model when a system transitions from entropy-dominant behavior  
+> to structure-dominant behavior— whether in brains, machines, or physical environments.
 
 ## 📌 Usage Across Domains
 
