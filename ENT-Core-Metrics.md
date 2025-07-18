@@ -57,7 +57,7 @@ _Last updated: July 2025 – Metrics validated in Part 1 + 2 of the ENT Papers_#
 
 ---
 
-`Δ | structured coherence before emergence Δ`
+`Δ | structured coherence before emergence 🜁`
 
 > This symbolic marker reflects the transition boundary— when disorder becomes unstable, and structure must emerge.
 
