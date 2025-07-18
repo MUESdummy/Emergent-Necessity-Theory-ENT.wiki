@@ -30,7 +30,7 @@ These metrics provide a testable model for coherence-based emergence across neur
   Number of structural recursions per unit time (Hz or symbolic loops/sec).
 
 - **η₍c₎** — coherence efficiency  
-  Ratio of mutual information over syntactic entropy.
+  Ratio of [mutual information](https://en.wikipedia.org/wiki/Mutual_information) over syntactic entropy.
 
 - **Tₚ(t)** — symbolic memory persistence  
   Half-life or average duration a symbolic loop remains active.
