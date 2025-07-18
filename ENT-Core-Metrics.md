@@ -38,6 +38,8 @@ These metrics provide a testable model for coherence-based emergence across neur
 - **Eₛᵧₙ** — syntactic energy  
   Informational or metabolic cost required to maintain symbolic coherence.
 
+> Eₛᵧₙ reflects the cost of maintaining symbolic coherence — spanning [metabolic](https://en.wikipedia.org/wiki/Basal_metabolic_rate), [computational](https://en.wikipedia.org/wiki/Computational_complexity_theory), and [thermodynamic](https://en.wikipedia.org/wiki/Landauer%27s_principle) domains depending on the system.
+
 ---
 
 > These metrics allow us to model when a system transitions from entropy-dominant behavior  
