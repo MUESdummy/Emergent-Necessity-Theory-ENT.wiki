@@ -20,11 +20,11 @@ It’s like how water doesn’t freeze until it hits 0°C — ENT says conscious
 
 **1. “ENT says balance is necessary for systems to avoid collapse. But doesn’t real transformation often come from imbalance?”**
 
-Yes— imbalance is often the trigger for transformation. But we distinguish between temporary imbalance and structural incoherence.
-* ENT doesn’t say “don’t be disrupted.”
-* It says: transformation that sustains requires a path toward eventual structural balance, or else the system burns out.
+_Yes— imbalance is often the trigger for transformation. But we distinguish between temporary imbalance and structural incoherence._
+_* ENT doesn’t say “don’t be disrupted.”_
+_* It says: transformation that sustains requires a path toward eventual structural balance, or else the system burns out._
 
-So imbalance can be a pulse, and a catalyst— but if it becomes the baseline, collapse becomes inevitable. 
+_So imbalance can be a pulse, and a catalyst— but if it becomes the baseline, collapse becomes inevitable._ 
 
 
 `Transformation ≠ chaos.`
