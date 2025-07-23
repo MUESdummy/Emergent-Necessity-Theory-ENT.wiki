@@ -260,5 +260,5 @@ English: tafsir, quantum quran, AI and Quran, recursive logic, symbolic theology
 
 > <sub><sup><span style="color:#222; font-size:10px;">
 > نظرية الضرورة الناشئة، نظرية ناشئة، وعي، تفسير الوعي، الوعي البنيوي، فيزياء الوعي، فلسفة الذكاء، الذكاء الاصطناعي، فلسفة بنيوية، المعايير، الوعي الذاتي، نماذج الوعي، علوم العقل، معنى، تفكّر، بنية،  
-> emergence, necessity theory, arabic philosophy, awareness theory, consciousness, structural awareness, recursive mind, philosophy of mind, structuralism, ENT, ENT بالعربية  
+> necessity theory, arabic philosophy, awareness theory, consciousness, structural awareness, recursive mind, philosophy of mind, structuralism, ENT, ENT بالعربية  
 > </span></sup></sub>
