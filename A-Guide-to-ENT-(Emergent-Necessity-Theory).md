@@ -28,6 +28,7 @@ _So imbalance can be a pulse, and a catalyst— but if it becomes the baseline, 
 
 
 `Transformation ≠ chaos.`
+
 `Emergence = instability + eventual coherence.`
 
 
