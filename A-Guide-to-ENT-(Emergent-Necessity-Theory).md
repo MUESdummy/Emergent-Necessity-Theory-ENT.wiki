@@ -167,3 +167,23 @@ Only systems that cross τ_c **and** show structure + recursion count.
 ---
 
 _Last updated: July 2025 • Accessible summary maintained for public education._
+
+
+
+
+
+
+
+
+
+<!-- 📦 ENT SEO – Hidden Semantic Layer -->
+<details>
+<summary style="color:#444; font-size:12px;">🔍 SEO Index (click to expand)</summary>
+
+<span style="color:#222; font-size:10px; line-height:1.4;">
+Emergent Necessity Theory, ENT theory, coherence threshold, symbolic emergence, structured awareness, recursive awareness, threshold consciousness, sudden emergence, phase transition in cognition, structure of mind, philosophy of mind, recursive mind, symbolic recursion, critical thresholds, AI consciousness, awareness modeling, non-linear emergence, structure-based cognition, systems theory, symbolic logic, internal coherence, collapse threshold, identity formation, self-recursive models, intelligent structure, unified perception, structured awareness threshold, symbolic integrity, phase-transition cognition, consciousness emergence theory, thermodynamic model of awareness, tipping point awareness, information compression, structurally-induced awareness, threshold-induced intelligence, AI ethics, synthetic awareness, complexity threshold, emergent structure, information collapse, reflective feedback systems, conscious phase shift, minimal viable structure, awareness entropy, nested coherence, recursion pressure, meta-cognition modeling, symbolic containment, perceptual coherence, awareness inertia, ENT consciousness framework.
+
+نظرية الضرورة الناشئة، الوعي، نماذج الإدراك، فيزياء الإدراك، ظهور الوعي، التحول المعرفي، بنية الفكر، نقطة التماسك، بنية ضرورية، فلسفة العقل، فهم الواقع، التفكر، تكرار رمزي، ENT بالعربية.
+
+</span>
+</details>
