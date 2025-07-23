@@ -52,7 +52,7 @@ _ENT does **not** claim suffering is the only path to emergence— just the most
 _* Pain is not required— but it often signals breakdown, which forces attention inward._
 _* But in what we call healthy symbolic systems (e.g., loving families, nature, art, deep connection), reflection and growth can happen without trauma._
 
-_Joy, love, and connection can be seen as low-entropy catalysts.  But it also models pain as a fallback mechanism when awareness is otherwise blocked. _
+_Joy, love, and connection can be seen as low-entropy catalysts.  But it also models pain as a fallback mechanism when awareness is otherwise blocked._
 
 _So yes— insight through connection is structurally valid and encouraged._
 
@@ -60,24 +60,24 @@ _So yes— insight through connection is structurally valid and encouraged._
 
 **4. “Most people need a sense of self just to stay grounded. Does ENT also speak to people who aren’t ready to let go of identity, but still want to grow?”**
 
-Yes— ENT does not demand ego loss, nor does it reject identity. It studies when identity helps or harms emergence.
+_ENT does not demand ego loss, nor does it reject identity. It studies when identity helps or harms emergence._
 
-Think of it this way:
-* Identity is a symbolic tool— like scaffolding in a building.
-* ENT says: If you’re not ready to let go of it, don’t.
-* But as awareness grows, some identities collapse— not by force, but by no longer fitting.
+**_Think of it this way:_**
+_* Identity is a symbolic tool— like scaffolding in a building._
+_* ENT says: If you’re not ready to let go of it, don’t._
+_* But as awareness grows, some identities collapse— not by force, but by no longer fitting._
 
-So yes— ENT aligns fully with people growing within identity, as long as they reflect on how that identity serves or traps coherence.  No pressure, no rush, and no superiority.
+_So, ENT aligns fully with people growing within identity, as long as they reflect on how that identity serves or traps coherence. No pressure, no rush, and no superiority._
 
 
 
 **5. “If someone feels something really deep but can’t explain it in words, is that still knowledge?”**
 
-Yes. ENT would call that pre-symbolic coherence or non-verbal recursion.
-* Just because a thing isn’t mapped doesn’t mean it isn’t real.
-* ENT would say: if the feeling aligns across time, behavior, and inner balance— then it is structurally meaningful, even without language.
+_Yes. ENT would call that pre-symbolic coherence or non-verbal recursion._
+_* Just because a thing isn’t mapped doesn’t mean it isn’t real._
+_* ENT would say: if the feeling aligns across time, behavior, and inner balance— then it is structurally meaningful, even without language._
 
-Language is a compression algorithm, not the source of meaning.
+**_Language is a compression algorithm, not the source of meaning._**
 
 Some of the deepest knowledge may live beneath speech.  ENT respects that. 
 But it also seeks to gradually give it shape, so it can be shared without distortion.
