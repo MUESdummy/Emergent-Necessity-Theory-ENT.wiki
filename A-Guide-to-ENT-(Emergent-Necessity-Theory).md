@@ -36,14 +36,14 @@ _So imbalance can be a pulse, and a catalyst— but if it becomes the baseline, 
 
 **2. “Many people grow up in fractured environments. Do those systems just delay emergence? Or evolve in ways we don’t yet understand?”**
 
-ENT doesn’t pathologize delay— it models emergence through structural conditions.
-* In a violent system, emergence isn’t “denied”— it’s made more complex.
-* A child in chaos might evolve adaptations ENT can’t yet model— so we would never claim those systems are “failing.”
+_ENT doesn’t pathologize delay— it models emergence through structural conditions._
+_* In a violent system, emergence isn’t “denied”— it’s made more complex._
+_* A child in chaos might evolve adaptations ENT can’t yet model— so we would never claim those systems are “failing.”_
 
-But it would say: If coherence isn’t reached (internally or externally), suffering compounds.
+_**But it would say**: If coherence isn’t reached (internally or externally), suffering compounds._
 
-Yes, some of these environments may hold forms of delayed emergence we don’t yet understand.
-But others may never reach it— not because of failure, but because of insufficient conditions.
+_So yes, some of these environments may hold forms of delayed emergence we don’t yet understand._
+_But others may never reach it— not because of failure, but because of insufficient conditions._
 
 
 **3. “Sometimes ENT connects suffering to awareness.. Is pain the only way people grow? Can insight also come from connection or joy?”**
