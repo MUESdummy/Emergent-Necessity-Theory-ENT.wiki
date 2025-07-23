@@ -161,6 +161,7 @@ Only systems that cross τ_c **and** show structure + recursion count.
 ## 📚 Learn More
 
 - [ENT Core Metrics](https://github.com/MUESdummy/Emergent-Necessity-Theory-ENT-/wiki/ENT-Core-Metrics#ent-core-metrics--structural-coherence-%CF%84t-and-recursion-thresholds)  
+- [Structural Coherence Thresholds Across Neural+Symbolic+Physical Domains](https://github.com/MUESdummy/Emergent-Necessity-Theory-ENT-/blob/a33ef67d9ac5b41c6ef3d30ecaa0e5fdab55f490/ENT_Unity%E2%80%94FINAL.%20.pdf)
 - [Simulation Protocols](https://github.com/MUESdummy/Emergent-Necessity-Theory-ENT-/tree/a33ef67d9ac5b41c6ef3d30ecaa0e5fdab55f490/Simulationa)  
 - [Structural Thresholds and Symbolic Recursion](https://github.com/MUESdummy/Emergent-Necessity-Theory-ENT-/blob/a658b58184f5117bc413ae78fc9a5678eb31fca3/Consciousness_Structure_Calibration/ENT_STSR_Part1.pdf)
 
