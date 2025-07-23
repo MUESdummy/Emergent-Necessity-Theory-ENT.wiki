@@ -63,9 +63,9 @@ _So yes— insight through connection is structurally valid and encouraged._
 _ENT does not demand ego loss, nor does it reject identity. It studies when identity helps or harms emergence._
 
 **_Think of it this way:_**
-_* Identity is a symbolic tool— like scaffolding in a building._
-_* ENT says: If you’re not ready to let go of it, don’t._
-_* But as awareness grows, some identities collapse— not by force, but by no longer fitting._
+* _Identity is a symbolic tool— like scaffolding in a building._
+* _ENT says: If you’re not ready to let go of it, don’t._
+* _But as awareness grows, some identities collapse— not by force, but by no longer fitting._
 
 _So, ENT aligns fully with people growing within identity, as long as they reflect on how that identity serves or traps coherence. No pressure, no rush, and no superiority._
 
