@@ -16,9 +16,9 @@ It’s like how water doesn’t freeze until it hits 0°C — ENT says conscious
 
 ---
 
-Reflections:
+### Reflections & Contemplations:
 
-1. “You say balance is necessary for systems to avoid collapse. But doesn’t real transformation often come from imbalance?”
+**1. “You say balance is necessary for systems to avoid collapse. But doesn’t real transformation often come from imbalance?”**
 
 Yes— imbalance is often the trigger for transformation. But we distinguish between temporary imbalance and structural incoherence.
 	•	ENT doesn’t say “don’t be disrupted.”
@@ -27,8 +27,8 @@ Yes— imbalance is often the trigger for transformation. But we distinguish bet
 So imbalance can be a pulse, and a catalyst— but if it becomes the baseline, collapse becomes inevitable. 
 
 
-Transformation ≠ chaos.
-Emergence = instability + eventual coherence.
+`Transformation ≠ chaos.`
+`Emergence = instability + eventual coherence.`
 
 
 
