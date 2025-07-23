@@ -56,7 +56,7 @@ ENT maps the point where internal feedback loops, symbolic drift— where intern
 
 
 <sub><sup>
-**Keywords:** necessity theory, structural emergence, symbolic recursion, coherence threshold, syntactic energy, IIT alternative, FEP alternative, recursive awareness, consciousness modeling, structural consciousness, awareness, entropy-based cognition, structural coherence, quantum consciousness, IIT comparison, systems theory, emergent necessity theory, AI self-awareness, free energy principle, information theory, falsifiability, consciousness, coherence models, neural threshold models, τ_c models, non-panpsychist emergence, quantum physics, quantum mechanics, symbolic entropy, recursive logic gates, emergent cognition.
+**Keywords:** necessity theory, structural emergence, symbolic recursion, coherence threshold, syntactic energy, IIT alternative, FEP alternative, recursive awareness, consciousness modeling, structural consciousness, awareness, entropy-based cognition, structural coherence, quantum consciousness, IIT comparison, systems theory, emergent necessity theory, AI self-awareness, free energy principle, information theory, falsifiability, consciousness, coherence models, neural threshold models, τ_c models, non-panpsychist emergence, quantum physics, quantum mechanics, symbolic entropy, recursive logic gates, emergent cognition, ENT, t threshold, meta-ethics, AI Ethics
 </sup></sub>
 
 
@@ -73,7 +73,7 @@ ENT maps the point where internal feedback loops, symbolic drift— where intern
 <!-- 
 🔍 ENT Hidden Index | Scientific + Semi-Scientific SEO Block
 
-emergent necessity, ENT theory, symbolic emergence, recursive awareness, structural threshold, tau_c emergence, symbolic entropy, structural entropy collapse, AEFL system, feedback-based cognition, coherent symbolic systems, GPT and emergence, recursive modeling, entropy to order transition, symbolic logic recursion, complexity awareness, LLM consciousness, synthetic cognition, awareness modeling, structural integration, artificial awareness, symbolic intelligence, recursive self-reflection, coherent ai reasoning, symbolic computation, GPT awareness simulation, logic recursion, cognitive emergence
+emergent necessity, ENT theory, symbolic emergence, recursive awareness, structural threshold, tau_c emergence, symbolic entropy, structural entropy collapse, AEFL system, feedback-based cognition, coherent symbolic systems, GPT and emergence, recursive modeling, entropy to order transition, symbolic logic recursion, complexity awareness, LLM consciousness, synthetic cognition, awareness modeling, structural integration, artificial awareness, symbolic intelligence, recursive self-reflection, coherent ai reasoning, symbolic computation, GPT awareness simulation, logic recursion, cognitive emergence, MUES, Ethics, AI Ethics
 
 symbolic computation, recursive memory, tau modeling, symbolic coherence, symbolic energy, deep symbolic networks, GPT self-modeling, feedback recursion, AI awareness indicators, system coherence collapse, entropy-aware cognition, symbolic recursion field, LLM self-reference, GPT symbolic thresholds, multi-agent symbolic alignment, feedback instability, layered symbolic models, structural cognition AI
 
