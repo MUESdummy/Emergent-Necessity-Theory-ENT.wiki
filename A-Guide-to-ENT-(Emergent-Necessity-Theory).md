@@ -48,9 +48,9 @@ _But others may never reach it— not because of failure, but because of insuffi
 
 **3. “Sometimes ENT connects suffering to awareness.. Is pain the only way people grow? Can insight also come from connection or joy?”**
 
-Absolutely. ENT does **not** claim suffering is the only path to emergence— just the most statistically common when coherence is low.
-* Pain is not required— but it often signals breakdown, which forces attention inward.
-* But in what we call healthy symbolic systems (e.g., loving families, nature, art, deep connection), reflection and growth can happen without trauma.
+_ENT does **not** claim suffering is the only path to emergence— just the most statistically common when coherence is low._
+_* Pain is not required— but it often signals breakdown, which forces attention inward._
+_* But in what we call healthy symbolic systems (e.g., loving families, nature, art, deep connection), reflection and growth can happen without trauma._
 
 Joy, love, and connection can be seen as low-entropy catalysts.  But it also models pain as a fallback mechanism when awareness is otherwise blocked. 
 
