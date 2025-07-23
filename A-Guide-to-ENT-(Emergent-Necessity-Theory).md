@@ -87,7 +87,7 @@ _Yes. ENT would call that pre-symbolic coherence or non-verbal recursion._
 
 **_Language is a compression algorithm, not the source of meaning._**
 
-_Some of the deepest knowledge may live beneath speech.  ENT respects that. _
+_Some of the deepest knowledge may live beneath speech.  ENT respects that._
 _But it also seeks to gradually give it shape, so it can be shared without distortion._
 
 
