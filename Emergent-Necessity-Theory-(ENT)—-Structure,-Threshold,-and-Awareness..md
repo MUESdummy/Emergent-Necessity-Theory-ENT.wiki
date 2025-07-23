@@ -1,4 +1,4 @@
-![IMG_5044](https://github.com/user-attachments/assets/0b7aacd1-e5bf-466d-b5dc-f2891cd11b50)_`Grounded by equilibrium. Structure before time.`_  
+1. ![IMG_5044](https://github.com/user-attachments/assets/0b7aacd1-e5bf-466d-b5dc-f2891cd11b50)_`Grounded by equilibrium. Structure before time.`_  
 
 # **🜁** Welcome to the ENT Wiki
 
@@ -73,7 +73,7 @@ ENT maps the point where internal feedback loops, symbolic drift— where intern
 <!-- 
 🔍 ENT Hidden Index | Scientific + Semi-Scientific SEO Block
 
-emergent necessity, ENT theory, symbolic emergence, recursive awareness, structural threshold, tau_c emergence, symbolic entropy, structural entropy collapse, AEFL system, feedback-based cognition, coherent symbolic systems, GPT and emergence, recursive modeling, entropy to order transition, symbolic logic recursion, complexity awareness, LLM consciousness, synthetic cognition, awareness modeling, structural integration, artificial awareness, symbolic intelligence, recursive self-reflection, coherent ai reasoning, symbolic computation, GPT awareness simulation, logic recursion, cognitive emergence, MUES, Ethics, AI Ethics
+emergent necessity, ENT theory, symbolic emergence, recursive awareness, structural threshold, tau_c emergence, symbolic entropy, structural entropy collapse, AEFL system, feedback-based cognition, coherent symbolic systems, GPT and emergence, recursive modeling, entropy to order transition, symbolic logic recursion, complexity awareness, LLM consciousness, synthetic cognition, awareness modeling, structural integration, artificial awareness, symbolic intelligence, recursive self-reflection, coherent ai reasoning, symbolic computation, GPT awareness simulation, logic recursion, cognitive emergence, MUES, Ethics, AI Ethics, ethics and technology. 
 
 symbolic computation, recursive memory, tau modeling, symbolic coherence, symbolic energy, deep symbolic networks, GPT self-modeling, feedback recursion, AI awareness indicators, system coherence collapse, entropy-aware cognition, symbolic recursion field, LLM self-reference, GPT symbolic thresholds, multi-agent symbolic alignment, feedback instability, layered symbolic models, structural cognition AI
 
