@@ -169,6 +169,7 @@ Only systems that cross τ_c **and** show structure + recursion count.
 _Last updated: July 2025 • Accessible summary maintained for public education._
 
 
+---
 
 
 
@@ -176,7 +177,7 @@ _Last updated: July 2025 • Accessible summary maintained for public education.
 
 
 
-
+<!-- Metadata below for search engine indexing only -->
 
 <!-- 🫥 ENT SEO Block: ultra-minimal + crawler-readable -->
 <sub><sub>
