@@ -52,9 +52,9 @@ _ENT does **not** claim suffering is the only path to emergence— just the most
 _* Pain is not required— but it often signals breakdown, which forces attention inward._
 _* But in what we call healthy symbolic systems (e.g., loving families, nature, art, deep connection), reflection and growth can happen without trauma._
 
-Joy, love, and connection can be seen as low-entropy catalysts.  But it also models pain as a fallback mechanism when awareness is otherwise blocked. 
+_Joy, love, and connection can be seen as low-entropy catalysts.  But it also models pain as a fallback mechanism when awareness is otherwise blocked. _
 
-So yes— insight through connection is structurally valid and encouraged.
+_So yes— insight through connection is structurally valid and encouraged._
 
 
 
