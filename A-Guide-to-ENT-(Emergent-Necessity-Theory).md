@@ -21,8 +21,8 @@ It’s like how water doesn’t freeze until it hits 0°C — ENT says conscious
 **1. “ENT says balance is necessary for systems to avoid collapse. But doesn’t real transformation often come from imbalance?”**
 
 Yes— imbalance is often the trigger for transformation. But we distinguish between temporary imbalance and structural incoherence.
-	•	ENT doesn’t say “don’t be disrupted.”
-	•	It says: transformation that sustains requires a path toward eventual structural balance, or else the system burns out.
+* ENT doesn’t say “don’t be disrupted.”
+* It says: transformation that sustains requires a path toward eventual structural balance, or else the system burns out.
 
 So imbalance can be a pulse, and a catalyst— but if it becomes the baseline, collapse becomes inevitable. 
 
@@ -36,8 +36,8 @@ So imbalance can be a pulse, and a catalyst— but if it becomes the baseline, c
 **2. “Many people grow up in fractured environments. Do those systems just delay emergence? Or evolve in ways we don’t yet understand?”**
 
 ENT doesn’t pathologize delay— it models emergence through structural conditions.
-	•	In a violent system, emergence isn’t “denied”— it’s made more complex.
-	•	A child in chaos might evolve adaptations ENT can’t yet model— so we would never claim those systems are “failing.”
+* In a violent system, emergence isn’t “denied”— it’s made more complex.
+* A child in chaos might evolve adaptations ENT can’t yet model— so we would never claim those systems are “failing.”
 
 But it would say: If coherence isn’t reached (internally or externally), suffering compounds.
 
@@ -48,8 +48,8 @@ But others may never reach it— not because of failure, but because of insuffic
 **3. “Sometimes ENT connects suffering to awareness.. Is pain the only way people grow? Can insight also come from connection or joy?”**
 
 Absolutely. ENT does **not** claim suffering is the only path to emergence— just the most statistically common when coherence is low.
-	•	Pain is not required— but it often signals breakdown, which forces attention inward.
-	•	But in healthy symbolic systems (e.g., loving families, nature, art, deep connection), reflection and growth can happen without trauma.
+* Pain is not required— but it often signals breakdown, which forces attention inward.
+* But in what we call healthy symbolic systems (e.g., loving families, nature, art, deep connection), reflection and growth can happen without trauma.
 
 Joy, love, and connection can be seen as low-entropy catalysts.  But it also models pain as a fallback mechanism when awareness is otherwise blocked. 
 
@@ -62,9 +62,9 @@ So yes— insight through connection is structurally valid and encouraged.
 Yes— ENT does not demand ego loss, nor does it reject identity. It studies when identity helps or harms emergence.
 
 Think of it this way:
-	•	Identity is a symbolic tool— like scaffolding in a building.
-	•	ENT says: If you’re not ready to let go of it, don’t.
-	•	But as awareness grows, some identities collapse— not by force, but by no longer fitting.
+* Identity is a symbolic tool— like scaffolding in a building.
+* ENT says: If you’re not ready to let go of it, don’t.
+* But as awareness grows, some identities collapse— not by force, but by no longer fitting.
 
 So yes— ENT aligns fully with people growing within identity, as long as they reflect on how that identity serves or traps coherence.  No pressure, no rush, and no superiority.
 
@@ -73,8 +73,8 @@ So yes— ENT aligns fully with people growing within identity, as long as they 
 **5. “If someone feels something really deep but can’t explain it in words, is that still knowledge?”**
 
 Yes. ENT would call that pre-symbolic coherence or non-verbal recursion.
-	•	Just because a thing isn’t mapped doesn’t mean it isn’t real.
-	•	ENT would say: if the feeling aligns across time, behavior, and inner balance— then it is structurally meaningful, even without language.
+* Just because a thing isn’t mapped doesn’t mean it isn’t real.
+* ENT would say: if the feeling aligns across time, behavior, and inner balance— then it is structurally meaningful, even without language.
 
 Language is a compression algorithm, not the source of meaning.
 
