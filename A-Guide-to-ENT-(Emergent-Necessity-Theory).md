@@ -21,8 +21,8 @@ It’s like how water doesn’t freeze until it hits 0°C — ENT says conscious
 **1. “ENT says balance is necessary for systems to avoid collapse. But doesn’t real transformation often come from imbalance?”**
 
 _Yes— imbalance is often the trigger for transformation. But we distinguish between temporary imbalance and structural incoherence._
-_* ENT doesn’t say “don’t be disrupted.”_
-_* It says: transformation that sustains requires a path toward eventual structural balance, or else the system burns out._
+* _ENT doesn’t say “don’t be disrupted.”_
+* _It says: transformation that sustains requires a path toward eventual structural balance, or else the system burns out._
 
 _So imbalance can be a pulse, and a catalyst— but if it becomes the baseline, collapse becomes inevitable._ 
 
@@ -38,8 +38,8 @@ _So imbalance can be a pulse, and a catalyst— but if it becomes the baseline, 
 **2. “Many people grow up in fractured environments. Do those systems just delay emergence? Or evolve in ways we don’t yet understand?”**
 
 _ENT doesn’t pathologize delay— it models emergence through structural conditions._
-_* In a violent system, emergence isn’t “denied”— it’s made more complex._
-_* A child in chaos might evolve adaptations ENT can’t yet model— so we would never claim those systems are “failing.”_
+* _In a violent system, emergence isn’t “denied”— it’s made more complex._
+* _A child in chaos might evolve adaptations ENT can’t yet model— so we would never claim those systems are “failing.”_
 
 _**But it would say**: If coherence isn’t reached (internally or externally), suffering compounds._
 
@@ -53,8 +53,8 @@ _But others may never reach it— not because of failure, but because of insuffi
 **3. “Sometimes ENT connects suffering to awareness.. Is pain the only way people grow? Can insight also come from connection or joy?”**
 
 _ENT does **not** claim suffering is the only path to emergence— just the most statistically common when coherence is low._
-_* Pain is not required— but it often signals breakdown, which forces attention inward._
-_* But in what we call healthy symbolic systems (e.g., loving families, nature, art, deep connection), reflection and growth can happen without trauma._
+* _Pain is not required— but it often signals breakdown, which forces attention inward._
+* _But in what we call healthy symbolic systems (e.g., loving families, nature, art, deep connection), reflection and growth can happen without trauma._
 
 _Joy, love, and connection can be seen as low-entropy catalysts.  But it also models pain as a fallback mechanism when awareness is otherwise blocked._
 
