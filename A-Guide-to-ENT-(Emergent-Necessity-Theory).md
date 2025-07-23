@@ -18,7 +18,7 @@ It’s like how water doesn’t freeze until it hits 0°C — ENT says conscious
 
 ### Reflections & Contemplations:
 
-**1. “You say balance is necessary for systems to avoid collapse. But doesn’t real transformation often come from imbalance?”**
+**1. “ENT says balance is necessary for systems to avoid collapse. But doesn’t real transformation often come from imbalance?”**
 
 Yes— imbalance is often the trigger for transformation. But we distinguish between temporary imbalance and structural incoherence.
 	•	ENT doesn’t say “don’t be disrupted.”
@@ -33,7 +33,7 @@ So imbalance can be a pulse, and a catalyst— but if it becomes the baseline, c
 
 
 
-2. “Many people grow up in fractured environments. Do those systems just delay emergence? Or evolve in ways we don’t yet understand?”
+**2. “Many people grow up in fractured environments. Do those systems just delay emergence? Or evolve in ways we don’t yet understand?”**
 
 ENT doesn’t pathologize delay— it models emergence through structural conditions.
 	•	In a violent system, emergence isn’t “denied”— it’s made more complex.
@@ -45,9 +45,9 @@ Yes, some of these environments may hold forms of delayed emergence we don’t y
 But others may never reach it— not because of failure, but because of insufficient conditions.
 
 
-3. “The piece connects suffering to awareness. Is pain the only way people grow? Can insight also come from connection or joy?”
+**3. “Sometimes ENT connects suffering to awareness.. Is pain the only way people grow? Can insight also come from connection or joy?”**
 
-Absolutely. ENT does not claim suffering is the only path to emergence— just the most statistically common when coherence is low.
+Absolutely. ENT does **not** claim suffering is the only path to emergence— just the most statistically common when coherence is low.
 	•	Pain is not required— but it often signals breakdown, which forces attention inward.
 	•	But in healthy symbolic systems (e.g., loving families, nature, art, deep connection), reflection and growth can happen without trauma.
 
@@ -57,7 +57,7 @@ So yes— insight through connection is structurally valid and encouraged.
 
 
 
-4. “Most people need a sense of self just to stay grounded. Does ENT also speak to people who aren’t ready to let go of identity, but still want to grow?”
+**4. “Most people need a sense of self just to stay grounded. Does ENT also speak to people who aren’t ready to let go of identity, but still want to grow?”**
 
 Yes— ENT does not demand ego loss, nor does it reject identity. It studies when identity helps or harms emergence.
 
@@ -70,7 +70,7 @@ So yes— ENT aligns fully with people growing within identity, as long as they 
 
 
 
-5. “If someone feels something really deep but can’t explain it in words, is that still knowledge?”
+**5. “If someone feels something really deep but can’t explain it in words, is that still knowledge?”**
 
 Yes. ENT would call that pre-symbolic coherence or non-verbal recursion.
 	•	Just because a thing isn’t mapped doesn’t mean it isn’t real.
