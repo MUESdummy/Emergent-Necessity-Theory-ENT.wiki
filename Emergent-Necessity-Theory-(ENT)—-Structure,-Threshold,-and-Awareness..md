@@ -1,4 +1,4 @@
-1. ![IMG_5044](https://github.com/user-attachments/assets/0b7aacd1-e5bf-466d-b5dc-f2891cd11b50)_`Grounded by equilibrium. Structure before time.`_  
+![IMG_5044](https://github.com/user-attachments/assets/0b7aacd1-e5bf-466d-b5dc-f2891cd11b50)_`Grounded by equilibrium. Structure before time.`_  
 
 # **🜁** Welcome to the ENT Wiki
 
