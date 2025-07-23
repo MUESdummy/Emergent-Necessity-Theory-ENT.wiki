@@ -24,7 +24,7 @@ ENT maps the point where internal feedback loops, symbolic drift— where intern
 
 - 📊 [Visualizing Awareness Emergence](https://github.com/MUESdummy/Emergent-Necessity-Theory-ENT-/wiki/Visualizing-Awareness-Emergence-in-ENT)
 
-- 🧠 [ENT Core Metrics](./ENT-Core-Metrics)
+- 🧠 [ENT Core Metrics](https://github.com/MUESdummy/Emergent-Necessity-Theory-ENT-/wiki/ENT-Core-Metrics#ent-core-metrics--structural-coherence-%CF%84t-and-recursion-thresholds)
 
 - 🧪 [Simulation & Testing Protocols](./Simulation-&-Testing-Protocols)
 
