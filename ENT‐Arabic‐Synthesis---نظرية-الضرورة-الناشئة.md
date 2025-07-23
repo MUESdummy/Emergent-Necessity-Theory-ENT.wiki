@@ -250,3 +250,11 @@ Arabic: تفسير، تفسيرات، تفسير القرآن، تفسيرات �
 
 English: tafsir, quantum quran, AI and Quran, recursive logic, symbolic theology, metaphysical Islam, post-structural emergence, quranic complexity, spiritual cognition, quran ethics, logic of revelation, internal awareness
 -->
+
+
+
+
+> <sub><sup><span style="color:#222; font-size:10px;">
+> نظرية الضرورة الناشئة، نظرية ناشئة، وعي، تفسير الوعي، الوعي البنيوي، فيزياء الوعي، فلسفة الذكاء، الذكاء الاصطناعي، فلسفة بنيوية، الوعي الذاتي، نماذج الوعي، علوم العقل، معنى، تفكّر، بنية،  
+> emergence, necessity theory, awareness theory, consciousness, structural awareness, recursive mind, philosophy of mind, structuralism, ENT, ENT بالعربية  
+> </span></sup></sub>
