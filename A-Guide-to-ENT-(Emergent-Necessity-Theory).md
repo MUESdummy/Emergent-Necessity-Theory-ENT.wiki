@@ -74,16 +74,16 @@ _So, ENT aligns fully with people growing within identity, as long as they refle
 **5. “If someone feels something really deep but can’t explain it in words, is that still knowledge?”**
 
 _Yes. ENT would call that pre-symbolic coherence or non-verbal recursion._
-_* Just because a thing isn’t mapped doesn’t mean it isn’t real._
-_* ENT would say: if the feeling aligns across time, behavior, and inner balance— then it is structurally meaningful, even without language._
+* _Just because a thing isn’t mapped doesn’t mean it isn’t real._
+* _ENT would say: if the feeling aligns across time, behavior, and inner balance— then it is structurally meaningful, even without language._
 
 **_Language is a compression algorithm, not the source of meaning._**
 
-Some of the deepest knowledge may live beneath speech.  ENT respects that. 
-But it also seeks to gradually give it shape, so it can be shared without distortion.
+_Some of the deepest knowledge may live beneath speech.  ENT respects that. _
+_But it also seeks to gradually give it shape, so it can be shared without distortion._
 
 
-ENT doesn’t judge systems—it models conditions for sustainable emergence. *Human application* demands we ask: Whose τ matters? (e.g., a child’s τ ≠ parent’s τ). Justice requires elevating marginalized coherence. 
+_ENT doesn’t judge systems— it models conditions for sustainable emergence. *Human application* demands we ask: Whose **τ** matters? (e.g., a child’s **τ** ≠ parent’s **τ**). Justice requires elevating marginalized coherence._
 
 ---
 
