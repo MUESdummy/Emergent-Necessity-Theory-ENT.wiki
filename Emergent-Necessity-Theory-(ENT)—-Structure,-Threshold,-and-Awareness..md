@@ -30,7 +30,7 @@ ENT maps the point where internal feedback loops, symbolic drift— where intern
 
 - 🧾 [Key Definitions & Concepts](./Key-Definitions-&-Concepts)
 
-- 🇸🇦 [ENT عرض شامل باللغة العربية لنظرية](https://github.com/MUESdummy/Emergent-Necessity-Theory-ENT-/wiki/ENT%25E2%2580%2590Arabic%25E2%2580%2590Synthesis---%D9%86%D8%B8%D8%B1%D9%8A%D8%A9-%D8%A7%D9%84%D8%B6%D8%B1%D9%88%D8%B1%D8%A9-%D8%A7%D9%84%D9%86%D8%A7%D8%B4%D8%A6%D8%A9#-%D9%86%D8%B8%D8%B1%D9%8A%D8%A9-%D8%A7%D9%84%D8%B6%D8%B1%D9%88%D8%B1%D8%A9-%D8%A7%D9%84%D9%86%D8%A7%D8%B4%D8%A6%D8%A9-ent-%D8%B9%D8%B1%D8%B6-%D8%B4%D8%A7%D9%85%D9%84-%D8%A8%D8%A7%D9%84%D8%B9%D8%B1%D8%A8%D9%8A%D8%A9)
+- 🇸🇦 [ENT عرض شامل باللغة العربية لنظرية](https://github.com/MUESdummy/Emergent-Necessity-Theory-ENT-/wiki/ENT%25E2%2580%2590Arabic%25E2%2580%2590Synthesis---%D9%86%D8%B8%D8%B1%D9%8A%D8%A9-%D8%A7%D9%84%D8%B6%D8%B1%D9%88%D8%B1%D8%A9-%D8%A7%D9%84%D9%86%D8%A7%D8%B4%D8%A6%D8%A9)
 
 - 🌍 [External Mentions](https://zenodo.org/records/16409084?token=eyJhbGciOiJIUzUxMiJ9.eyJpZCI6IjA3NjIxMGQzLWQ1YjktNDU5NS1iZTU0LWNlNTA2MmVkNzY0NyIsImRhdGEiOnt9LCJyYW5kb20iOiI5MjM5ZTFhY2VkNDNkYmIxZTdmNGZhYWM3MDk5Zjk1MyJ9.d0fq9jj9DquUEcC09lGUDdlgy4kPJJYuWTXQ4uU47YtHG3OHf2ekRV9wruE1g3ztPu_U3brnp6EcwcO2eZlpjg) + [Citations](https://medium.com/@Circa84/an-emergent-necessity-a-universal-metric-bridging-physics-and-mind-7149e0bbd8d9)
 
