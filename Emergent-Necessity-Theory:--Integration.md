@@ -1,11 +1,11 @@
-_A threshold-based framework for structural emergence grounded in coherence dynamics — testable, simulation-derived, and cross-domain._
+>_A threshold-based framework for structural emergence grounded in coherence dynamics — testable, simulation-derived, and cross-domain._<
 
 
 Emergent Necessity Theory (ENT) is a _coherence-based framework_ that models structural emergence as a threshold phenomenon. It proposes that when a system’s internal coherence $\tau$ exceeds a critical value $\tau_c$, stable organization becomes 'necessary. ENT does _not_ claim to explain emergence itself, but offers a testable structure for when and why it stabilizes—across neural, quantum, and artificial systems. Its thresholds are simulation-derived, not fundamental constraints, and its utility lies in providing a unified, falsifiable lens— not a replacement for existing theories.
 
 _Broader adoption faces challenges common to cross-disciplinary frameworks: institutional barriers between physics/neuroscience/AI communities, funding mechanisms favoring established paradigms, and technical hurdles in coordinating validation across domains. ENT's technology-ready predictions offer measurable pathways to overcome these through collaborative verification._
 
-* [An Emergent Necessity: Structural Coherence Thresholds Across Neural, Symbolic, and Physical Domain](https://zenodo.org/records/16409084?token=eyJhbGciOiJIUzUxMiJ9.eyJpZCI6IjA3NjIxMGQzLWQ1YjktNDU5NS1iZTU0LWNlNTA2MmVkNzY0NyIsImRhdGEiOnt9LCJyYW5kb20iOiI5MjM5ZTFhY2VkNDNkYmIxZTdmNGZhYWM3MDk5Zjk1MyJ9.d0fq9jj9DquUEcC09lGUDdlgy4kPJJYuWTXQ4uU47YtHG3OHf2ekRV9wruE1g3ztPu_U3brnp6EcwcO2eZlpjg)
+* [**An Emergent Necessity**: _Structural Coherence Thresholds Across Neural, Symbolic, and Physical Domain_](https://zenodo.org/records/16409084?token=eyJhbGciOiJIUzUxMiJ9.eyJpZCI6IjA3NjIxMGQzLWQ1YjktNDU5NS1iZTU0LWNlNTA2MmVkNzY0NyIsImRhdGEiOnt9LCJyYW5kb20iOiI5MjM5ZTFhY2VkNDNkYmIxZTdmNGZhYWM3MDk5Zjk1MyJ9.d0fq9jj9DquUEcC09lGUDdlgy4kPJJYuWTXQ4uU47YtHG3OHf2ekRV9wruE1g3ztPu_U3brnp6EcwcO2eZlpjg)
 
 * [A Unified Theory of Awareness Thresholds, Structural Evolution, and τ-Dynamics](https://github.com/MUESdummy/Emergent-Necessity-Theory-ENT-/blob/65ced4b8b9dc0ac78f8049181bf36c49b901508f/Unifying%20Theory_ENT..pdf) 
 
