@@ -83,6 +83,7 @@ _Emergent Necessity Theory, symbolic recursion, structural coherence, consciousn
 
 ## 🔗 External Mentions & Previews
 
+- [Zenodo- (ENT)](https://zenodo.org/records/15857238)
 - [PhilArchive (ENT)](https://philarchive.org/rec/ALSENT)
 - [Medium Article](https://medium.com/@Circa84/emergent-necessity-theory-a-gateway-to-structural-coherence-2f9b3b3451fa)
 - [Reddit Discussion](https://www.reddit.com/r/ArtificialSentience/comments/1kel7th/we_traced_how_minds_build_themselves_using)
