@@ -55,6 +55,14 @@ These metrics provide a testable model for coherence-based emergence across neur
 
 ---
 
+
+Formalizing the axioms behind ENT, deriving operational metrics such as κeffR and the Structural Consciousness Quotient (SCQ), and demonstrates how AEFL logging systems and symbolic memory simulations can provide empirical pathways for mapping these thresholds. Repo below shows some foundational principles, mathematical clarity, and guidance for falsifiability.
+
+[ENT Metrics Calibration Repo](https://github.com/MUESdummy/Emergent-Necessity-Theory-ENT-/tree/a33ef67d9ac5b41c6ef3d30ecaa0e5fdab55f490/Consciousness_Structure_Calibration):
+Mapping T, V×, and Esyn to Neurophysiological
+Coherence. 
+
+
 _Last updated: July 2025 – Metrics validated in Part 1 + 2 of the ENT Papers_# ENT Core Metrics – Structural Coherence, τ(t), and Recursion Thresholds
 
 ---
