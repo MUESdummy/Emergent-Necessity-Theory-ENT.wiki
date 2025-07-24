@@ -37,6 +37,8 @@ This page outlines the primary ways Emergent Necessity Theory (ENT) can be teste
 | Tₚ | Memory logs | Sliding window for symbolic survival time |
 | SCQ | AI & neural | Conditional emergence indicator (only if τ > τ_c) |
 
+
+[Main Simulation Data in Repo](https://github.com/MUESdummy/Emergent-Necessity-Theory-ENT-/tree/a33ef67d9ac5b41c6ef3d30ecaa0e5fdab55f490/Simulationa)
 ---
 
 ## ❌ Falsifiability Conditions
