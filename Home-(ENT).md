@@ -1,4 +1,4 @@
-### Welcome to the Emergent Necessity Theory (ENT) — wiki
+### Welcome to Emergent Necessity Theory (ENT) — wiki
 
 _For deeper insights, diagrams, and full documents, click to expand the pages link below._
 
