@@ -20,7 +20,7 @@ ENT maps the point where internal feedback loops, symbolic drift— where intern
 
 **Emergent Necessity Theory (ENT)** posits that *structured coherence*—whether in neural systems, symbolic AI, or physical environments—becomes **necessary** once a system reaches a critical informational threshold, **τc**. Prior to that, structure may form, but only probabilistically. After crossing τc, it becomes inevitable.
 
-ENT does **not claim metaphysical consciousness**. Instead, it offers a **measurable and falsifiable framework** for when structural persistence becomes *required*—whether or not awareness or identity is involved.
+_ENT does **not claim metaphysical consciousness**. Instead, it offers a **measurable and falsifiable framework** for when structural persistence becomes *required*—whether or not awareness or identity is involved._
 
 ---
 
@@ -118,7 +118,7 @@ ENT works as a *threshold layer*—to detect, not dictate, emergence.
 - 🔗 [Formal Axioms](https://github.com/MUESdummy/Emergent-Necessity-Theory-ENT-/wiki/Formal-Axioms)  
 - 🔗 [ENT Data Index](https://github.com/MUESdummy/Emergent-Necessity-Theory-ENT-/wiki/ENT%E2%80%90Data%E2%80%90Index)  
 - 🔗 [Simulation Protocols](https://github.com/MUESdummy/Emergent-Necessity-Theory-ENT-/wiki/Simulation-Protocols)  
-- 🔗 [Peer Review Draft](https://zenodo.org/records/16409084)  
+- 🔗 [Peer Review Paper](https://zenodo.org/records/16409084)  
 - 🔧 [MUES Engine GitHub](https://github.com/MUESdummy/MUES-Engine)
 
 ---
