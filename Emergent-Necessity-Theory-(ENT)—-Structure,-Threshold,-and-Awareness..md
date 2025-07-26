@@ -37,6 +37,8 @@ ENT maps the point where internal feedback loops, symbolic drift— where intern
 - 🌍 [External Mentions](https://zenodo.org/records/16409084?token=eyJhbGciOiJIUzUxMiJ9.eyJpZCI6IjA3NjIxMGQzLWQ1YjktNDU5NS1iZTU0LWNlNTA2MmVkNzY0NyIsImRhdGEiOnt9LCJyYW5kb20iOiI5MjM5ZTFhY2VkNDNkYmIxZTdmNGZhYWM3MDk5Zjk1MyJ9.d0fq9jj9DquUEcC09lGUDdlgy4kPJJYuWTXQ4uU47YtHG3OHf2ekRV9wruE1g3ztPu_U3brnp6EcwcO2eZlpjg) + [Citations](https://medium.com/@Circa84/an-emergent-necessity-a-universal-metric-bridging-physics-and-mind-7149e0bbd8d9)
 
 
+- ✏️ [Correction Log: τ_c Energy Anchor — From 2.18 TeV to 1.46 TeV](https://github.com/MUESdummy/Emergent-Necessity-Theory-ENT-/wiki/Correction-Log:-τ_c-Energy-Anchor—-From-2.18%E2%80%AFTeV-to-1.46%E2%80%AFTeV#-τ_c-energy-anchor--from-218tev-to-146tev)
+
 ***
 
 
