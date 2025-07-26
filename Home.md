@@ -35,7 +35,7 @@ open-source emergence theory, entropy ratio collapse, symbolic phase shift,
 structured coherence theory, recursive fidelity, symbolic entropy metrics.
 
 🔗 DOI:
-10.5281/zenodo.15939045
+10.5281/zenodo.16409084
 
 📁 Archive:
 https://github.com/MUESdummy/Emergent-Necessity-Theory-ENT-
