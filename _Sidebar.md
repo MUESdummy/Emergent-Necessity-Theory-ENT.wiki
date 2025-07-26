@@ -10,7 +10,7 @@
 
 
 
-[_MUES-Engine Repo_](https://github.com/MUESdummy/Mues-Engine?tab=readme-ov-file)
+[_MUES-Engine Repo PoC_] (https://github.com/MUESdummy/Mues-Engine?tab=readme-ov-file)
 
 [_Run on ChatGPT4+_](https://muesdummy.github.io/Mues-Engine/)
 
