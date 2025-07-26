@@ -117,7 +117,7 @@ ENT works as a *threshold layer*—to detect, not dictate, emergence.
 
 - 🔗 [Formal Axioms](https://github.com/MUESdummy/Emergent-Necessity-Theory-ENT-/wiki/Formal-Axioms)  
 - 🔗 [ENT Data Index](https://github.com/MUESdummy/Emergent-Necessity-Theory-ENT-/wiki/ENT%E2%80%90Data%E2%80%90Index)  
-- 🔗 [Simulation Protocols](https://github.com/MUESdummy/Emergent-Necessity-Theory-ENT-/wiki/Simulation-Protocols)  
+- 🔗 [Simulation Protocols](https://github.com/MUESdummy/Emergent-Necessity-Theory-ENT-/tree/a33ef67d9ac5b41c6ef3d30ecaa0e5fdab55f490/Simulationa)  
 - 🔗 [Peer Review Paper](https://zenodo.org/records/16409084)  
 - 🔧 [MUES Engine GitHub](https://github.com/MUESdummy/MUES-Engine)
 
