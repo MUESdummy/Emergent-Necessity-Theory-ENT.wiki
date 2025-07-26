@@ -1,7 +1,6 @@
 ![IMG_3796](https://github.com/user-attachments/assets/21d20b94-52dd-4b60-99ef-2179f381457d) 
 
 ENT vs The 9: A Structural Audit of Modern Consciousness Theories
-(By Vale & AlWaleed K)
 
 ⸻
 
