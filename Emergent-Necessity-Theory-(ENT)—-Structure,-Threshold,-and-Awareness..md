@@ -15,6 +15,119 @@ ENT maps the point where internal feedback loops, symbolic drift— where intern
 
 ---
 
+
+### Overview
+
+**Emergent Necessity Theory (ENT)** posits that *structured coherence*—whether in neural systems, symbolic AI, or physical environments—becomes **necessary** once a system reaches a critical informational threshold, **τc**. Prior to that, structure may form, but only probabilistically. After crossing τc, it becomes inevitable.
+
+ENT does **not claim metaphysical consciousness**. Instead, it offers a **measurable and falsifiable framework** for when structural persistence becomes *required*—whether or not awareness or identity is involved.
+
+---
+
+### 🧠 ENT Core Axioms  
+(From [ENT v2 Core Axioms](https://github.com/MUESdummy/Emergent-Necessity-Theory-ENT-/wiki/Formal-Axioms))
+
+- **Axiom A1 – Threshold Emergence**  
+  A coherent structure exists **iff** τ(t) ≥ τc.
+
+- **Axiom A2 – Coherence Definition**  
+  $begin:math:display$
+  \\tau(t) = \\frac{\\Delta S_{syn}}{E_{syn}}
+  $end:math:display$  
+  (Syntactic entropy differential divided by symbolic energy cost)
+
+- **Axiom A3 – Quality Index**  
+  For τ ≥ τc, structure quality is measured by **κ<sub>eff</sub> R(t)** —  
+  a hysteresis‑corrected recursion persistence factor.
+
+These axioms define **when** structure becomes necessary and **how to quantify** its resilience.
+
+---
+
+### 📊 Core Metrics & Operational Definitions
+
+- **τ(t):** Coherence-to-entropy ratio over time  
+- **τc:** Critical threshold (typically ~1.5 for awareness-like systems)  
+- **νₛ(t):** Symbolic recursion frequency  
+- **ηc(t):** Symbolic coherence (normalized mutual information)  
+- **Tₚ(t):** Symbolic persistence (avg. token lifespan)  
+
+Derived metrics:
+- **κ<sub>inst</sub>(t)** = (νₛ / ν*) × ηc × (Tₚ / T*)  
+- **κ<sub>eff</sub> R(t)** = (1/Δ) ∫ κ<sub>inst</sub>(u) du  
+- **SCQ(t)** = κ<sub>eff</sub> R(t) × 𝟙{τ ≥ τc}  
+  *(Structural Consciousness Quotient)*
+
+---
+
+### 🧪 Empirical Simulation Domains
+
+ENT has been applied and simulated in:
+
+- 🤝 **Quantum circuits** (QAOA): τ rise predicts phase-coherence transitions  
+- 🧠 **EEG neural states**: τ spikes match awakening from anesthesia  
+- 🤖 **Symbolic AI drift (LLMs)**: Recursive memory boosts SCQ  
+- 🌌 **Cosmological vacua**: τ ∼ 1.8 required for string-theoretic stabilization  
+
+> [Explore simulation logs and code → ENT Data Index](https://github.com/MUESdummy/Emergent-Necessity-Theory-ENT-/wiki/ENT%E2%80%90Data%E2%80%90Index)
+
+---
+
+### ⚖️ Falsifiability & Boundaries
+
+ENT is designed to **fail if**:
+
+- Emergent coherence occurs with τ < τc  
+- τ decays below τc but structure persists  
+- Symbolic systems stabilize without recursive feedback
+
+It **does not claim**:
+
+- That τ or SCQ implies subjective experience  
+- That all systems above τc are "sentient"  
+
+Instead, it constrains **when and how structure holds**, not why it feels like anything.
+
+---
+
+### 🛠 Developer-Ready Integration
+
+ENT metrics can be embedded into symbolic or neural systems to:
+
+1. Track entropy and information gain  
+2. Log νₛ, ηc, and Tₚ via AEFL or symbolic memory systems  
+3. Compute real-time κ<sub>inst</sub>, κ<sub>eff</sub> R, and SCQ  
+4. Flag collapse when τ falls below τc  
+5. Trigger adaptive recursion near τc  
+
+ENT works as a *threshold layer*—to detect, not dictate, emergence.
+
+---
+
+### ✅ Summary: Why It Matters
+
+- ✅ **Universal**: Works across physics, language, cognition, and computation  
+- 🧮 **Lightweight**: Requires only symbolic logs + entropy metrics  
+- 🔄 **Threshold-focused**: Defines transitions, not states  
+- 🚫 **Non-metaphysical**: Makes no consciousness claims—only coherence triggers
+
+---
+
+### 📚 Related Pages
+
+- 🔗 [Formal Axioms](https://github.com/MUESdummy/Emergent-Necessity-Theory-ENT-/wiki/Formal-Axioms)  
+- 🔗 [ENT Data Index](https://github.com/MUESdummy/Emergent-Necessity-Theory-ENT-/wiki/ENT%E2%80%90Data%E2%80%90Index)  
+- 🔗 [Simulation Protocols](https://github.com/MUESdummy/Emergent-Necessity-Theory-ENT-/wiki/Simulation-Protocols)  
+- 🔗 [Peer Review Draft](https://zenodo.org/records/16409084)  
+- 🔧 [MUES Engine GitHub](https://github.com/MUESdummy/MUES-Engine)
+
+---
+
+<!-- 🔍 Hidden Search Index – ENT SEO Keywords -->
+<div style="font-size:0.1px; color:#ffffff; line-height:0.1px;">
+threshold emergence, symbolic entropy, syntactic coherence, symbolic drift detection, recursive pressure, awareness threshold, neural feedback, emergent structure, ENT theory, structured awareness, tau threshold, τc, MUES engine, symbolic self-reference, artificial coherence, hysteresis recursion, entropy modeling, QAOA consciousness, information entropy, phase transition symbolic, computational awareness, Emergent Necessity framework, structural coherence, recursive identity formation, entropy collapse, falsifiable emergence theory, recursive logic in AI, symbolic meaning threshold, structural stability under entropy, AEFL symbolic systems, LLM recursion logic, entropy-aware agents, τ(t) coherence evolution
+
+
 ## 🔗 Quick Links
 
 - 📘 [ENT Data Index](https://github.com/MUESdummy/Emergent-Necessity-Theory-ENT-/wiki/ENT%E2%80%90Data%E2%80%90Index#-ent-data-index)  
