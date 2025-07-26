@@ -20,9 +20,11 @@ ENT maps the point where internal feedback loops, symbolic drift— where intern
 - 📘 [ENT Data Index](https://github.com/MUESdummy/Emergent-Necessity-Theory-ENT-/wiki/ENT%E2%80%90Data%E2%80%90Index#-ent-data-index)  
   _(All papers, metrics, and testing protocols)_
 
+- ⚖️ [Formal Axioms](https://github.com/MUESdummy/Emergent-Necessity-Theory-ENT-/wiki/Formal-Axioms#-ent-formal-axioms)
+
 - 📚 [A Guide to ENT](https://github.com/MUESdummy/Emergent-Necessity-Theory-ENT-/wiki/A-Guide-to-ENT-(Emergent-Necessity-Theory))
 
-- 📊 [Visualizing Awareness Emergence](https://github.com/MUESdummy/Emergent-Necessity-Theory-ENT-/wiki/Visualizing-Awareness-Emergence-in-ENT)
+- 📊 [Visualizing Awareness Emergence in ENT](https://github.com/MUESdummy/Emergent-Necessity-Theory-ENT-/wiki/Visualizing-Awareness-Emergence-in-ENT)
 
 - 📑 [Unified Threshold Conditions for Emergence in Neural, Symbolic, and Physical Domains](https://zenodo.org/records/16409084?token=eyJhbGciOiJIUzUxMiJ9.eyJpZCI6IjA3NjIxMGQzLWQ1YjktNDU5NS1iZTU0LWNlNTA2MmVkNzY0NyIsImRhdGEiOnt9LCJyYW5kb20iOiI5MjM5ZTFhY2VkNDNkYmIxZTdmNGZhYWM3MDk5Zjk1MyJ9.d0fq9jj9DquUEcC09lGUDdlgy4kPJJYuWTXQ4uU47YtHG3OHf2ekRV9wruE1g3ztPu_U3brnp6EcwcO2eZlpjg)
 
