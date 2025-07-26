@@ -91,14 +91,14 @@ Science fails when it resists correction. This update reflects not uncertainty, 
 
 
 
+<!--  
+🔍 ENT Keywords Index (for search & indexing):
 
-
-<!-- 🔒 Hidden SEO Keywords -->
-<div style="font-size:0.1px; color:#0a0a0a; line-height:0.1px; max-height:0px; overflow:hidden; opacity:0;">
 Emergent Necessity Theory, ENT threshold, coherence threshold, τ dynamics,
 symbolic recursion, structural emergence, SCQ, κR, AEFL logging, quantum threshold,
 neural coherence, symbolic drift, open-source emergence, falsifiable emergence,
 information entropy ratios, recursive resonance, stability threshold, phase transition emergence,
 coherence phase transition, structural coherence theory, emergent structure theory,
-developer-friendly emergence model, simulation-based emergence metrics
-</div>
+developer-friendly emergence model, simulation-based emergence metrics.
+
+-->
