@@ -124,7 +124,7 @@ These are **provisional**. They reflect simulation outputs, not metaphysical con
 
 - 📘 [A Guide to ENT](https://github.com/MUESdummy/Emergent-Necessity-Theory-ENT-/wiki/A-Guide-to-ENT-(Emergent-Necessity-Theory))
 - 📐 [ENT Core Metrics](https://github.com/MUESdummy/Emergent-Necessity-Theory-ENT-/wiki/ENT-Core-Metrics#ent-core-metrics--structural-coherence-%CF%84-and-recursion-thresholds)
-- 🧠 [Simulation Report (ENT BSO Outcomes)](https://github.com/MUESdummy/Emergent-Necessity-Theory-ENT-/wiki/Behavioral-Simulation-Outcomes-(ENT-Simulation-Report))
+- 🧮 [Simulation Report](https://github.com/MUESdummy/Emergent-Necessity-Theory-ENT-/tree/f6b667e99ac803876290622dd2afa0b9f91215ae/Simulationa)
 - 📄 [Full Paper](https://zenodo.org/records/16409084?token=eyJhbGciOiJIUzUxMiJ9.eyJpZCI6IjA3NjIxMGQzLWQ1YjktNDU5NS1iZTU0LWNlNTA2MmVkNzY0NyIsImRhdGEiOnt9LCJyYW5kb20iOiI5MjM5ZTFhY2VkNDNkYmIxZTdmNGZhYWM3MDk5Zjk1MyJ9.d0fq9jj9DquUEcC09lGUDdlgy4kPJJYuWTXQ4uU47YtHG3OHf2ekRV9wruE1g3ztPu_U3brnp6EcwcO2eZlpjg6)
 
 ---
