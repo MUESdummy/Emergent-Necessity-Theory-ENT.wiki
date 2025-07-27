@@ -18,7 +18,7 @@ ENT maps the point where internal feedback loops, symbolic drift— where intern
 
 ### Overview
 
-**Emergent Necessity Theory (ENT)** posits that *structured coherence*—whether in neural systems, symbolic AI, or physical environments—becomes **necessary** once a system reaches a critical informational threshold, **τc**. Prior to that, structure may form, but only probabilistically. After crossing τc, it becomes inevitable.
+**Emergent Necessity Theory (ENT)** posits that *structured coherence*—whether in neural systems, symbolic AI, or physical environments—becomes **necessary** once a system reaches a critical [informational threshold](https://github.com/MUESdummy/Emergent-Necessity-Theory-ENT-/wiki/The-%CF%84-Threshold:-Foundations,-and-Reasoning.#-overview), **τc**. Prior to that, structure may form, but only probabilistically. After crossing τc, it becomes inevitable.
 
 _ENT does **not claim metaphysical consciousness**. Instead, it offers a **measurable and falsifiable framework** for when structural persistence becomes *required*—whether or not awareness or identity is involved._
 
