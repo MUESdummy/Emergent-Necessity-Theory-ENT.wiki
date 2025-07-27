@@ -80,6 +80,10 @@ ENT لا تُجرِّم "اللاواعي"، بل تفهمه كحالة قابل
 
 ---
 
+[البحث الرسمي المطروح (*نظرية الضرورة الناشئة*)](https://zenodo.org/records/16409084?token=eyJhbGciOiJIUzUxMiJ9.eyJpZCI6IjA3NjIxMGQzLWQ1YjktNDU5NS1iZTU0LWNlNTA2MmVkNzY0NyIsImRhdGEiOnt9LCJyYW5kb20iOiI5MjM5ZTFhY2VkNDNkYmIxZTdmNGZhYWM3MDk5Zjk1MyJ9.d0fq9jj9DquUEcC09lGUDdlgy4kPJJYuWTXQ4uU47YtHG3OHf2ekRV9wruE1g3ztPu_U3brnp6EcwcO2eZlpjg)
+
+---
+
 ## 🧪 أدلّة تجريبية عربية تدعم نموذج ENT
 
 تهدف هذه الفقرة إلى توثيق الروابط بين نموذج "الضرورة الناشئة" (ENT) وبين التجارب العلمية والبيانات الفعلية التي تم جمعها في أوساط بحثية عربية أو باستخدام اللغة العربية كنظام رمزي. هذه الأدلة تساهم في إظهار قابلية ENT للاختبار، والقياس، وربط الرمزية بالإدراك البنيوي داخل الدماغ.
