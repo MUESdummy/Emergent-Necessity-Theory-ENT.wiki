@@ -62,7 +62,7 @@ Derived metrics:
 
 ### 🧪 Empirical Simulation Domains
 
-ENT has been applied and simulated in:
+ENT has been applied and [simulated in](https://github.com/MUESdummy/Emergent-Necessity-Theory-ENT-/wiki/The-%CF%84-Threshold:-Foundations,-and-Reasoning.#6--what-is-%CF%84_c-where-is-it):
 
 - 🤝 **Quantum circuits** (QAOA): τ rise predicts phase-coherence transitions  
 - 🧠 **EEG neural states**: τ spikes match awakening from anesthesia  
