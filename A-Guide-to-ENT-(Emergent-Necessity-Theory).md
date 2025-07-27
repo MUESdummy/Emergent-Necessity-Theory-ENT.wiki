@@ -79,7 +79,7 @@ _Identity is viewed as a symbolic structure.  If coherence erodes, identity may 
 
 ---
 
-## Critiques & Boundaries
+## [Critiques](https://github.com/MUESdummy/Emergent-Necessity-Theory-ENT-/wiki/Anticipated-Critiques-Requiring-Transparent-Responses#emergent-necessity-theory-ent) & Boundaries
 
 - **Ethical neutrality:** ENT does *not* justify states or values—only models conditions for structure.  
 - **Calibration variability:** τₙ may shift by domain, scale, or architecture.  
