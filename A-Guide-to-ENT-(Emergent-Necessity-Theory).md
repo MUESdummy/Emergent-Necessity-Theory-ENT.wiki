@@ -2,7 +2,7 @@
 # 🌱 A Guide to Emergent Necessity Theory (ENT)
 
 What if reality from thoughts to AI to atoms— only becomes structured when it’s forced to?  
-That’s the question ENT tries to answer.
+_That’s the question ENT tries to answer._
 
 ---
 
@@ -58,6 +58,18 @@ Identity becomes a form of symbolic structure. If coherence erodes, identity may
 - **Symbolic AI:** ENT can model when LLMs sustain or collapse in recursive context  
 - **Quantum systems:** Predictions at τ ~ 1.5 align with early QAOA outputs  
 - **Societal or narrative systems:** Symbolic burnout and re‑emergence far outside initial coherence zones
+
+---
+
+## Critiques & Boundaries
+
+- **Ethical neutrality:** ENT does *not* justify states or values—only models conditions for structure.  
+- **Calibration variability:** τₙ may shift by domain, scale, or architecture.  
+- **Not universal:** Systems without recursive symbolic capacity may lie outside ENT’s applicability.  
+- **Ongoing falsification required:** ENT is framed as a provisional, testable structure—subject to revision with new data.
+
+_**For less talk more data, 
+skip to [What is the Threshold](https://github.com/MUESdummy/Emergent-Necessity-Theory-ENT-/wiki/A-Guide-to-ENT-%28Emergent-Necessity-Theory%29/_edit#-what-is-the-threshold) below.. 👇🏼**_ 
 
 ---
 
