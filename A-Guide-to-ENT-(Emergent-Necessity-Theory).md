@@ -68,8 +68,8 @@ Identity becomes a form of symbolic structure. If coherence erodes, identity may
 - **Not universal:** Systems without recursive symbolic capacity may lie outside ENT’s applicability.  
 - **Ongoing falsification required:** ENT is framed as a provisional, testable structure—subject to revision with new data.
 
-_**For less talk more data, 
-skip to [What is the Threshold](https://github.com/MUESdummy/Emergent-Necessity-Theory-ENT-/wiki/A-Guide-to-ENT-%28Emergent-Necessity-Theory%29/_edit#-what-is-the-threshold) below.. 👇🏼**_ 
+_**For less talk more data,           
+skip to [What is the Threshold](https://github.com/MUESdummy/Emergent-Necessity-Theory-ENT-/wiki/A-Guide-to-ENT-(Emergent-Necessity-Theory)#-what-is-the-threshold) below..👇🏼**_ 
 
 ---
 
