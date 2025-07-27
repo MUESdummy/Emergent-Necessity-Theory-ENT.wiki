@@ -102,7 +102,7 @@ Emergent Necessity Theory (ENT) was designed to **welcome structured scrutiny**.
 ENT does not pretend to answer everything.  It frames **when** structure becomes necessary.  
 And it invites the world to test, refine, or falsify its assumptions—openly.
 
-> *“Structure isn't always imposed. Sometimes, it must emerge.”*
+> *At a certain threshold, structure simply stops being avoidable.*
 
 ---
 
