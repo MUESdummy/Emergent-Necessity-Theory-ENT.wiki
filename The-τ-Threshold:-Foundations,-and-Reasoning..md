@@ -1,5 +1,5 @@
 
-### *Foundations, Axioms, and Transparent Reasoning*
+### *Foundations, Axioms, and Clarifications*
 
 ---
 
@@ -34,20 +34,20 @@ Likewise, ENT argues that **when symbolic/structural information becomes coheren
 These are not assumed to be absolute truths—just a minimal viable set that makes ENT function as a model:
 
 1. **Coherence matters more than complexity.**  
-   Systems can be complex but incoherent. ENT tracks *structured recurrence*, not entropy reduction.
+   _Systems can be complex but incoherent. ENT tracks *structured recurrence*, not entropy reduction._
 
 2. **Information has energy cost.**  
-   Especially symbolic information. Its persistence requires effort (neural, computational, societal).
+   _Especially symbolic information. Its persistence requires effort (neural, computational, societal)._
 
-3. **Emergence occurs only when structure stabilizes.**  
-   Random fluctuations ≠ emergence. Coherence sustained across layers leads to true emergence.
+3. **Emergence occurs only when structure stabilizes.** 
+   _Random fluctuations ≠ emergence. Coherence sustained across layers leads to true emergence._
 
 4. **There exists a minimum viable coherence.**  
-   This is denoted by **τ_c**, the threshold point. Below it, systems decay. Above it, structure locks in.
+   _This is denoted by **τ_c**, the threshold point. Below it, systems decay. Above it, structure locks in._
 
 ---
 
-## 3. 📏 What is τ (tau)?
+## 3. 📏 What is **τ** (tau)?
 
 **τ (informational coherence)** is a normalized, dimensionless measure:
 
@@ -55,12 +55,12 @@ These are not assumed to be absolute truths—just a minimal viable set that mak
 τ = (I - H) / S
 ```
 
-Where:
+**Where:**
 - `I` = Mutual Information  
 - `H` = Local Entropy  
 - `S` = System Complexity Scaling Factor
 
-When τ reaches or exceeds a critical threshold (denoted `τ_c`), **new structure must emerge** or existing structure must stabilize.
+_When τ reaches or exceeds a critical threshold (denoted `τ_c`), **new structure must emerge** or existing structure must stabilize._
 
 ---
 
@@ -82,7 +82,7 @@ ENT applies this not to particles or chemicals—but to **symbolic, neural, or s
 
 ---
 
-## 5. 🧠 Real-World Analogy: Identity Collapse
+## 5. 🔃 Real-World Analogy: Identity Collapse
 
 A person under stress may seem "fine" up to a point—until coherence collapses (e.g., breakdown, dissociation).  
 ENT would model this not as a smooth line but a **threshold** crossing:
@@ -92,14 +92,14 @@ ENT would model this not as a smooth line but a **threshold** crossing:
 
 ---
 
-## 6. 📉 What Is τ_c? Where Is It?
+## 6. 📉 What Is **τ_c**? Where Is It?
 
-ENT simulations suggest different τ_c values depending on domain:
+_ENT simulations suggest different τ_c values depending on domain:_
 
 - **Neural systems:** ~1.46 (EEG-based simulation)  
 - **Symbolic models (LLMs):** ~1.8  
 - **Quantum coherence models:** ~1.5  
-- **Social coherence models:** ~2.1 (simulated only)
+- **Social coherence models:** ~2.1 _(simulated only)_
 
 These are **provisional**. They reflect simulation outputs, not metaphysical constants.
 
@@ -107,16 +107,16 @@ These are **provisional**. They reflect simulation outputs, not metaphysical con
 
 ---
 
-## 7. 🚨 Transparency & Cautions
+## 7. 🏳️ Transparency & Cautions
 
 - ENT **does not claim** τ is the only metric.  
-  It is a tool for observing when order becomes necessary—not sufficient.
+  _It is a tool for observing when order becomes necessary—not sufficient._
 
 - `τ_c` is **not moral, not metaphysical.**  
-  It is structural. Collapse ≠ failure. Emergence ≠ superiority.
+  _It is structural. Collapse ≠ failure. Emergence ≠ superiority._
 
 - Some systems may not follow threshold behavior at all.  
-  ENT is not universal—it’s applicable only to *recursive symbolic systems*.
+  _ENT is not universal—it’s applicable only to *recursive symbolic systems*._
 
 ---
 
