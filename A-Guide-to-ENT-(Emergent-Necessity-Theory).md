@@ -13,14 +13,27 @@ Emergent Necessity Theory says that **consciousness and order don’t emerge gra
 
 ---
 
-**Emergent Necessity Theory** proposes: When a system’s **informational coherence** (τ) crosses a critical threshold (τₙ), **structured order becomes necessary**—not merely possible or probabilistic.  
+**Emergent Necessity Theory** proposes:  
+When a system’s **informational coherence** (τ) crosses a critical threshold (τₙ),  
+**structured order becomes necessary** — not merely possible or probabilistic.
 
-- **τ (Informational Coherence):** Mutual information minus entropy, normalized scale  [oai_citation:5‡PhilPapers](https://philpapers.org/archive/ALSAEN.pdf?utm_source=chatgpt.com) [oai_citation:6‡Temple Health](https://www.templehealth.org/services/otolaryngology-ent?utm_source=chatgpt.com) [oai_citation:7‡GitHub Wiki Search](https://github-wiki-see.page/m/MUESdummy/Emergent-Necessity-Theory-ENT-/wiki/A-Guide-to-ENT-%28Emergent-Necessity-Theory%29?utm_source=chatgpt.com)  
-- **τₙ (Coherence Threshold):** The tipping point for inevitable structure  
-- **κₑₓc R (Effective Resilience Ratio):** Ratio between coherence surplus and noise  
-- **SCQ (Structural Consciousness Quotient):** Index tracking symbolic recursion persistence  [oai_citation:8‡PhilArchive](https://philarchive.org/rec/ALSENT-5?utm_source=chatgpt.com)
+- **τ (Informational Coherence):** Mutual information minus entropy, normalized scale  
+  [PhilPapers](https://philpapers.org/archive/ALSAEN.pdf), [Temple Health](https://www.templehealth.org/services/otolaryngology-ent), [GitHub Wiki](https://github.com/MUESdummy/Emergent-Necessity-Theory-ENT-/wiki/A-Guide-to-ENT-%28Emergent-Necessity-Theory%29)
 
-ENT carries **falsifiable predictions** across domains: quantum phase shifts at τ ≥ 1.5, SUSY breaking at ~2.18 TeV, gravitational limits at χ < 1.13×10⁻¹⁹ m², simulation verified via AEFL methodologies  [oai_citation:9‡PhilPapers](https://philpapers.org/archive/ALSAEN.pdf?utm_source=chatgpt.com). ENT does **not** claim metaphysical consciousness—only that structure becomes an emergent necessity when τₙ is crossed.
+- **τₙ (Coherence Threshold):** The tipping point for inevitable structure
+
+- **κₑₓcR (Effective Resilience Ratio):** Ratio between coherence surplus and noise
+
+- **SCQ (Structural Consciousness Quotient):** Index tracking symbolic recursion persistence  
+  [PhilArchive](https://philarchive.org/rec/ALSENT-6)
+
+ENT carries **falsifiable predictions** across domains:  
+Quantum phase shifts at **τ ≥ 1.46**, SUSY breaking at ~2.18 TeV, gravitational limits at **χ < 1.13×10⁻¹⁹ m²**,  
+simulation results verified via AEFL methodologies  
+[PhilPapers](https://philpapers.org/archive/ALSAEN.pdf).
+
+> ENT does **not** claim metaphysical consciousness —  
+> only that structure becomes **an emergent necessity** when **τₙ is crossed**.
 
 ---
 
