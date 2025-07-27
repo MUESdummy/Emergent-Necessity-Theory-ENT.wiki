@@ -46,6 +46,7 @@ simulation results verified via AEFL methodologies
 
 
 [Why a Threshold Mathematically](https://github.com/MUESdummy/Emergent-Necessity-Theory-ENT-/wiki/The-%CF%84-Threshold:-Foundations,-and-Reasoning.#3--what-is-%CF%84-tau)
+
 ---
 
 ## Expanded Questions & FAQs
