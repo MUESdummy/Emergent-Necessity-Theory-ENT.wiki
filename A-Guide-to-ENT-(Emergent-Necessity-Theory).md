@@ -44,6 +44,8 @@ simulation results verified via AEFL methodologies
 - **Collapse Risk:** Falling below τₙ can result in symbolic decay or incoherence  
 - **Cross-Domain Universality:** Applies to neural, symbolic, physical, and social systems
 
+
+[Why a Threshold Mathematically](https://github.com/MUESdummy/Emergent-Necessity-Theory-ENT-/wiki/The-%CF%84-Threshold:-Foundations,-and-Reasoning.#3--what-is-%CF%84-tau)
 ---
 
 ## Expanded Questions & FAQs
