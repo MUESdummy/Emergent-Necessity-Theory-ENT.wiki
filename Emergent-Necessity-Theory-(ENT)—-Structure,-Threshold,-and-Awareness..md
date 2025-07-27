@@ -88,6 +88,8 @@ It **does not claim**:
 
 Instead, it constrains **when and how structure holds**, not why it feels like anything.
 
+[See Anticipated Critiques Requiring Transparent Responses](https://github.com/MUESdummy/Emergent-Necessity-Theory-ENT-/wiki/Anticipated-Critiques-Requiring-Transparent-Responses#emergent-necessity-theory-ent) 
+
 ---
 
 ### 🛠 Developer-Ready Integration
