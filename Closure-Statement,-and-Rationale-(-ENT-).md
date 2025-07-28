@@ -100,7 +100,7 @@ ENT is not:
 
 This framing risks abstraction. That is its weakness.  Its only defense is structural clarity under test. If it fails— discard it.
 
-There is no author. No ownership. No continuity. 
+There is no authorship. No ownership. No continuity. 
 
 This page closes the ENT archive as structural finality.  
 Coherence, in this view, is not a belief— it is a structurally emergent threshold. Measurable, and Falsifiable.
