@@ -96,7 +96,7 @@ ENT is not:
 
 ---
 
-Tool-assisted simulation and documentation support are detailed in the [Core Metrics page](../ENT-Core-Metrics), as part of ENT’s structural requirements for coherence, reproducibility, and transparency in modeling.
+Tool-assisted simulation and documentation support are detailed in the [Core Metrics page](https://github.com/MUESdummy/Emergent-Necessity-Theory-ENT-/wiki/ENT-Core-Metrics#ent-core-metrics--structural-coherence-%CF%84t-and-recursion-thresholds), as part of ENT’s structural requirements for coherence, reproducibility, and transparency in modeling.
 
 ---
 
