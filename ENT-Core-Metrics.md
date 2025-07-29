@@ -66,6 +66,28 @@ Coherence.
 ---
 
 
+## 🛠️ On Tools and Transparency
+
+Emergent Necessity Theory (ENT) was developed through human reasoning and structural modeling across physics, cognition, and symbolic systems. Its thresholds, predictions, and core logic emerged independently of automation. However, AI tools were used to assist in simulation, formatting, and symbolic consistency—particularly for:
+
+- τ(t), κᵣ feedback, and AEFL simulation modeling  
+- LaTeX rendering of equations and structural diagrams  
+- Documentation accuracy and cross-domain coherence checks
+
+> ENT is not a product of AI, but its articulation was accelerated by it.  
+> This raises a valid structural question: Can a theory about emergence remain coherent when partially shaped through non-aware tools?
+
+This tension is acknowledged, not avoided. ENT’s ethic demands transparency in its own structure. Tool-assisted development is disclosed not as weakness, but as part of scientific accountability.
+
+Even this paragraph was aided by AI. Its inclusion was not.  
+That decision, and the theory’s structural stance, remain human.
+
+In the end, ENT will stand or fall based on the coherence of its logic—not the tools that helped write it.
+
+
+---
+
+
 _Last updated: July 2025 – Metrics validated in Part 1 + 2 of the ENT Papers_# ENT Core Metrics – Structural Coherence, τ(t), and Recursion Thresholds
 
 ---
