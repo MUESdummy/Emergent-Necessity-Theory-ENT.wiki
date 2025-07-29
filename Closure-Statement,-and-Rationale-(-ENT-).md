@@ -96,6 +96,10 @@ ENT is not:
 
 ---
 
+Tool-assisted simulation and documentation support are detailed in the [Core Metrics page](../ENT-Core-Metrics), as part of ENT’s structural requirements for coherence, reproducibility, and transparency in modeling.
+
+---
+
 ## 🧷 Final Note
 
 This framing risks abstraction. That is its weakness.  Its only defense is structural clarity under test. If it fails— discard it.
