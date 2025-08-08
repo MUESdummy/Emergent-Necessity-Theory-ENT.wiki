@@ -17,15 +17,14 @@ Emergent Necessity Theory says that **consciousness and order don’t emerge gra
 When a system’s **informational coherence** (τ) crosses a critical threshold (τₙ),  
 **structured order becomes necessary** — not merely possible or probabilistic.
 
-- **τ (Informational Coherence):** Mutual information minus entropy, normalized scale  
-  [PhilPapers](https://philpapers.org/archive/ALSAEN.pdf), [Temple Health](https://www.templehealth.org/services/otolaryngology-ent), [GitHub Wiki](https://github.com/MUESdummy/Emergent-Necessity-Theory-ENT-/wiki/A-Guide-to-ENT-%28Emergent-Necessity-Theory%29)
+- **τ (Informational Coherence):** Mutual information minus entropy, normalized scale 
+[PhilPapers](https://philpapers.org/archive/ALSAEN.pdf), [Temple Health](https://www.templehealth.org/services/otolaryngology-ent), [GitHub Wiki](https://github.com/MUESdummy/Emergent-Necessity-Theory-ENT-/wiki/A-Guide-to-ENT-%28Emergent-Necessity-Theory%29)
 
 - **τₙ (Coherence Threshold):** The tipping point for inevitable structure
 
 - **κₑₓcR (Effective Resilience Ratio):** Ratio between coherence surplus and noise
 
-- **SCQ (Structural Consciousness Quotient):** Index tracking symbolic recursion persistence  
-  [PhilArchive](https://philarchive.org/rec/ALSENT-6)
+- **SCQ (Structural Consciousness Quotient):** Index tracking symbolic recursion persistence [PhilArchive](https://philarchive.org/rec/ALSENT-6)
 
 ENT carries **falsifiable predictions** across domains:  
 Quantum phase shifts at **τ ≥ 1.46**, SUSY breaking at ~2.18 TeV, gravitational limits at **χ < 1.13×10⁻¹⁹ m²**,  
@@ -73,7 +72,7 @@ _Identity is viewed as a symbolic structure.  If coherence erodes, identity may 
 ## Applications & Predictions
 
 - **Neural EEG thresholds:** Predicts coherence dynamics in sleep, wake, and recovery  
-- **Symbolic AI:** ENT can model when LLMs sustain or collapse in recursive context. See [Ethical Structurism in ENT](https://github.com/MUESdummy/Emergent-Necessity-Theory-ENT-/blob/7bca6367a9ec21d1d62d618d4f3207066de0bbdc/AI%20Ethical%20Structurism%E2%80%94%20In%20Emergent%20Necessity%20theory.pdf) 
+- **Symbolic AI:** ENT can model when LLMs sustain or collapse in recursive context. See [AI Ethical Structurism in ENT](https://github.com/MUESdummy/Emergent-Necessity-Theory-ENT-/blob/7bca6367a9ec21d1d62d618d4f3207066de0bbdc/AI%20Ethical%20Structurism%E2%80%94%20In%20Emergent%20Necessity%20theory.pdf) 
 - **Quantum systems:** Predictions at τ ~ 1.5 align with early QAOA outputs  
 - **Societal or narrative systems:** Symbolic burnout and re‑emergence far outside initial coherence zones
 
@@ -217,8 +216,10 @@ ENT looks at:
 
 - [ENT Core Metrics](https://github.com/MUESdummy/Emergent-Necessity-Theory-ENT-/wiki/ENT-Core-Metrics#ent-core-metrics--structural-coherence-%CF%84t-and-recursion-thresholds)  
 
-- [An Invitation to Peer-Review](https://zenodo.org/records/16409084?token=eyJhbGciOiJIUzUxMiJ9.eyJpZCI6IjA3NjIxMGQzLWQ1YjktNDU5NS1iZTU0LWNlNTA2MmVkNzY0NyIsImRhdGEiOnt9LCJyYW5kb20iOiI5MjM5ZTFhY2VkNDNkYmIxZTdmNGZhYWM3MDk5Zjk1MyJ9.d0fq9jj9DquUEcC09lGUDdlgy4kPJJYuWTXQ4uU47YtHG3OHf2ekRV9wruE1g3ztPu_U3brnp6EcwcO2eZlpjg)
+- ENT [An Invitation to Peer-Review](https://zenodo.org/records/16409084?token=eyJhbGciOiJIUzUxMiJ9.eyJpZCI6IjA3NjIxMGQzLWQ1YjktNDU5NS1iZTU0LWNlNTA2MmVkNzY0NyIsImRhdGEiOnt9LCJyYW5kb20iOiI5MjM5ZTFhY2VkNDNkYmIxZTdmNGZhYWM3MDk5Zjk1MyJ9.d0fq9jj9DquUEcC09lGUDdlgy4kPJJYuWTXQ4uU47YtHG3OHf2ekRV9wruE1g3ztPu_U3brnp6EcwcO2eZlpjg)
 - [Structural Coherence Thresholds Across Neural, Symbolic, and Physical Domains](https://github.com/MUESdummy/Emergent-Necessity-Theory-ENT-/blob/a33ef67d9ac5b41c6ef3d30ecaa0e5fdab55f490/ENT_Unity%E2%80%94FINAL.%20.pdf)
+
+- [AI Ethical Structurism in ENT](https://github.com/MUESdummy/Emergent-Necessity-Theory-ENT-/blob/7bca6367a9ec21d1d62d618d4f3207066de0bbdc/AI%20Ethical%20Structurism%E2%80%94%20In%20Emergent%20Necessity%20theory.pdf) 
 - [Simulation Protocols](https://github.com/MUESdummy/Emergent-Necessity-Theory-ENT-/tree/a33ef67d9ac5b41c6ef3d30ecaa0e5fdab55f490/Simulationa)  
 - [Structural Thresholds and Symbolic Recursion](https://github.com/MUESdummy/Emergent-Necessity-Theory-ENT-/blob/a658b58184f5117bc413ae78fc9a5678eb31fca3/Consciousness_Structure_Calibration/ENT_STSR_Part1.pdf)
 
@@ -240,7 +241,7 @@ _Last updated: July 2025 • Accessible summary maintained for public education.
 <!-- 🫥 ENT SEO Block: ultra-minimal + crawler-readable -->
 <sub><sub>
 <span style="font-size:6px; color:#111; line-height:0.9;">
-Emergent Necessity Theory, ENT theory, coherence threshold, symbolic emergence, structured awareness, recursive awareness, threshold consciousness, sudden emergence, phase transition in cognition, structure of mind, philosophy of mind, recursive mind, symbolic recursion, critical thresholds, AI consciousness, awareness modeling, non-linear emergence, structure-based cognition, systems theory, symbolic logic, internal coherence, collapse threshold, identity formation, self-recursive models, intelligent structure, unified perception, structured awareness threshold, symbolic integrity, phase-transition cognition, consciousness emergence theory, thermodynamic model of awareness, tipping point awareness, information compression, structurally-induced awareness, threshold-induced intelligence, AI ethics, synthetic awareness, complexity threshold, emergent structure, information collapse, reflective feedback systems, conscious phase shift, minimal viable structure, awareness entropy, nested coherence, recursion pressure, meta-cognition modeling, symbolic containment, perceptual coherence, awareness inertia, ENT consciousness framework نظرية الضرورة الناشئة، الوعي، نماذج الإدراك، فيزياء الإدراك، ظهور الوعي، التحول المعرفي، بنية الفكر، نقطة التماسك، بنية ضرورية، فلسفة العقل، فهم التفكر، تكرار رمزي، ENT بالعربية.
+Emergent Necessity Theory, ENT theory, coherence threshold, symbolic emergence, symbolic drift, structured awareness, recursive awareness, threshold consciousness, sudden emergence, phase transition in cognition, structure of mind, philosophy of mind, recursive mind, symbolic recursion, critical thresholds, Ethical Structurism, AI consciousness, awareness modeling, non-linear emergence, structure-based cognition, systems theory, symbolic logic, internal coherence, ENT, collapse threshold, identity formation, self-recursive models, intelligent structure, unified perception, structured awareness threshold, symbolic integrity, phase-transition cognition, consciousness emergence theory, thermodynamic model of awareness, tipping point awareness, information compression, structurally-induced awareness, threshold-induced intelligence, AI ethics, synthetic awareness, complexity threshold, emergent structure, information collapse, reflective feedback systems, conscious phase shift, minimal viable structure, awareness entropy, nested coherence, recursion pressure, meta-cognition modeling, symbolic containment, perceptual coherence, awareness inertia, ENT consciousness framework نظرية الضرورة الناشئة، الوعي، نماذج الإدراك، فيزياء الإدراك، ظهور الوعي، التحول المعرفي، بنية الفكر، نقطة التماسك، بنية ضرورية، فلسفة العقل، فهم التفكر، تكرار رمزي، ENT بالعربية.
 </span>
 </sub></sub>
 
