@@ -416,8 +416,9 @@ ENT looks at:
 - [Simulation Protocols](https://github.com/MUESdummy/Emergent-Necessity-Theory-ENT-/tree/a33ef67d9ac5b41c6ef3d30ecaa0e5fdab55f490/Simulationa)  
 - [Structural Thresholds and Symbolic Recursion](https://github.com/MUESdummy/Emergent-Necessity-Theory-ENT-/blob/a658b58184f5117bc413ae78fc9a5678eb31fca3/Consciousness_Structure_Calibration/ENT_STSR_Part1.pdf)
 
-- Extensional Hypotheses:
-[The Temporal Cascade Hypothesis:
+## Extensional Hypotheses:
+
+- [The Temporal Cascade Hypothesis:
 A Falsifiable Collapse Model within Emergent Necessity Theory](https://github.com/MUESdummy/Emergent-Necessity-Theory-ENT-/blob/72eb776496868e7ee587505809f10ec7e797f2ff/The%20Temporal%20Cascade%20Hypothesis%E2%80%94%20ENT.pdf)
 
 ---
