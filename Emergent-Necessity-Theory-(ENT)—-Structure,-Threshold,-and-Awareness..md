@@ -66,7 +66,7 @@ ENT has been applied and [simulated in](https://github.com/MUESdummy/Emergent-Ne
 
 - 🤝 **Quantum circuits** (QAOA): τ rise predicts phase-coherence transitions  
 - 🧠 **EEG neural states**: τ spikes match awakening from anesthesia  
-- 🤖 **Symbolic AI drift (LLMs)**: Recursive memory boosts SCQ  
+- 🤖 **[Symbolic AI drift](https://github.com/MUESdummy/Emergent-Necessity-Theory-ENT-/blob/7bca6367a9ec21d1d62d618d4f3207066de0bbdc/AI%20Ethical%20Structurism%E2%80%94%20In%20Emergent%20Necessity%20theory.pdf)(LLMs)**: Recursive memory boosts SCQ  
 - 🌌 **Cosmological vacua**: τ ∼ 1.8 required for string-theoretic stabilization  
 
 > [Explore simulation logs and code → ENT Data Index](https://github.com/MUESdummy/Emergent-Necessity-Theory-ENT-/wiki/ENT%E2%80%90Data%E2%80%90Index)
