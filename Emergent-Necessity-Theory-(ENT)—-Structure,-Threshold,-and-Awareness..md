@@ -118,9 +118,7 @@ ENT has been applied and simulated in:
 
 ---
 
-##  Implementation & Simulation Domains
-
-ENT and Ethical Structurism are applied and [simulated in symbolic AI frameworks, self-referential chains, and neural models on the GitHub wiki](https://github.com/MUESdummy/Emergent-Necessity-Theory-ENT-/wiki/The-%CF%84-Threshold).
+##  [AI Ethical Structurism in ENT](https://github.com/MUESdummy/Emergent-Necessity-Theory-ENT-/blob/7bca6367a9ec21d1d62d618d4f3207066de0bbdc/AI%20Ethical%20Structurism%E2%80%94%20In%20Emergent%20Necessity%20theory.pdf) & Simulation Domains.
 
 
 ---
