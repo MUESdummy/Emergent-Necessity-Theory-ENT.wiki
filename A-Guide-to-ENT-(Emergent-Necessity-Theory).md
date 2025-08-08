@@ -26,10 +26,12 @@ When a system’s **informational coherence** (τ) crosses a critical threshold 
 
 - **SCQ (Structural Consciousness Quotient):** Index tracking symbolic recursion persistence [PhilArchive](https://philarchive.org/rec/ALSENT-6)
 
-ENT carries **falsifiable predictions** across domains:  
-Quantum phase shifts at **τ ≥ 1.46**, SUSY breaking at ~2.18 TeV, gravitational limits at **χ < 1.13×10⁻¹⁹ m²**,  
-simulation results verified via AEFL methodologies  
-[PhilPapers](https://philpapers.org/archive/ALSAEN.pdf).
+ENT carries **falsifiable predictions** across domains:
+
+- Quantum phase shifts at $\tau \geq 1.46$
+- SUSY breaking at $\sim 2.18 \ \text{TeV}$
+- Gravitational limits at $\mathbf{X} < 1.13 \times 10^{-19} \ \text{m}^2$
+- Simulation results verified via AEFL methodologies [PhilPapers](https://philpapers.org/archive/ALSAEN.pdf)
 
 > ENT does **not** claim metaphysical consciousness —  
 > only that structure becomes **an emergent necessity** when **τₙ is crossed**.
