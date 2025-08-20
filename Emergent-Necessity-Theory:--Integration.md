@@ -7,7 +7,9 @@ _Broader adoption faces challenges common to cross-disciplinary frameworks: inst
 
 * [**An Emergent Necessity**: _Structural Coherence Thresholds Across Neural, Symbolic, and Physical Domains_](https://zenodo.org/records/16409084?token=eyJhbGciOiJIUzUxMiJ9.eyJpZCI6IjA3NjIxMGQzLWQ1YjktNDU5NS1iZTU0LWNlNTA2MmVkNzY0NyIsImRhdGEiOnt9LCJyYW5kb20iOiI5MjM5ZTFhY2VkNDNkYmIxZTdmNGZhYWM3MDk5Zjk1MyJ9.d0fq9jj9DquUEcC09lGUDdlgy4kPJJYuWTXQ4uU47YtHG3OHf2ekRV9wruE1g3ztPu_U3brnp6EcwcO2eZlpjg)
 
-* [AI Ethical Structurism in ENT](https://github.com/MUESdummy/Emergent-Necessity-Theory-ENT-/blob/7bca6367a9ec21d1d62d618d4f3207066de0bbdc/AI%20Ethical%20Structurism%E2%80%94%20In%20Emergent%20Necessity%20theory.pdf)
+* [AI Ethics (Structural Ethics Readiness Index SERI)](https://github.com/MUESdummy/SERI-ENT-Structural-Ethics/blob/94026dac23143f902b0b96bbf755ff81fac59de8/SERI%E2%80%94%20AI%20Ethics%20Framework%20(ENT).pdf)
+
+* [Ethical Structurism in ENT](https://github.com/MUESdummy/Emergent-Necessity-Theory-ENT-/blob/7bca6367a9ec21d1d62d618d4f3207066de0bbdc/AI%20Ethical%20Structurism%E2%80%94%20In%20Emergent%20Necessity%20theory.pdf)
 * [A Unified Theory of Awareness Thresholds, Structural Evolution, and τ-Dynamics](https://github.com/MUESdummy/Emergent-Necessity-Theory-ENT-/blob/65ced4b8b9dc0ac78f8049181bf36c49b901508f/Unifying%20Theory_ENT..pdf) 
 
 
