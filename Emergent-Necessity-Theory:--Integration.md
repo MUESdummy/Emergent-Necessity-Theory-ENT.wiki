@@ -21,6 +21,8 @@ _Broader adoption faces challenges common to cross-disciplinary frameworks: inst
 * [Emergent Necessity Theory: Coherence Thresholds for Structured
 Reality & Consciousness](https://github.com/MUESdummy/Emergent-Necessity-Theory-ENT-/blob/2630a290b7571acaac98f379be8a31e8e92d58f2/ENT_Coherence%20thresholds%20For%20Structural%20Reality%20%26%20Awarensss.%20V4.pdf)
 
+* [Cross-Domain Validation](https://github.com/MUESdummy/Emergent-Necessity-Theory-ENT-/blob/aafc08778ecbe9977652b43fbfef64c81a4610d5/Cross_domain_ent%20(last.).pdf)
+
 * [τ-Dynamics Py. Simulation Files](https://github.com/MUESdummy/Emergent-Necessity-Theory-ENT-/tree/main?tab=readme-ov-file#simulation-files)
 
 ![IMG_4668](https://github.com/user-attachments/assets/382293be-3558-45ad-b8ca-eb542faf2225)
