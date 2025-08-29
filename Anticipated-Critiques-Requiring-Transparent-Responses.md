@@ -89,6 +89,8 @@ Emergent Necessity Theory (ENT) was designed to **welcome structured scrutiny**.
   [PhilPapers PDF](https://philpapers.org/archive/ALSENT-6.pdf) — includes mathematical models, coherence dynamics  
   [PhilArchive Link](https://philarchive.org/archive/ALSENTv6) — formal version for open citation
 
+- [Cross Domain Validation](https://github.com/MUESdummy/Emergent-Necessity-Theory-ENT-/blob/aafc08778ecbe9977652b43fbfef64c81a4610d5/Cross_domain_ent%20(last.).pdf)
+
 - Introductory Article (Medium):  
   [Emergent Necessity Theory — Gateway to Coherence](https://medium.com/@Circa84/emergent-necessity-theory-a-gateway-to-structural-coherence-2f9b3b3451fa)
 
