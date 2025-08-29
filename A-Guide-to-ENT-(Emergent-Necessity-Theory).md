@@ -214,6 +214,8 @@ ENT looks at:
 
 ## 📚 Learn More
 
+- [Cross-Domain Validation Stage](https://github.com/MUESdummy/Emergent-Necessity-Theory-ENT-/blob/aafc08778ecbe9977652b43fbfef64c81a4610d5/Cross_domain_ent%20(last.).pdf)
+
 - [Visualizing Awareness in ENT](https://github.com/MUESdummy/Emergent-Necessity-Theory-ENT-/wiki/Visualizing-Awareness-Emergence-in-ENT)
 
 - [ENT Core Metrics](https://github.com/MUESdummy/Emergent-Necessity-Theory-ENT-/wiki/ENT-Core-Metrics#ent-core-metrics--structural-coherence-%CF%84t-and-recursion-thresholds)  
