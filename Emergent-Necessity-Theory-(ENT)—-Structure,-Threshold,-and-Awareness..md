@@ -153,7 +153,7 @@ Instead, it constrains **when and how structure holds**, not why it feels like a
 
 See [Cross-Domain Validation Stage](https://github.com/MUESdummy/Emergent-Necessity-Theory-ENT-/blob/aafc08778ecbe9977652b43fbfef64c81a4610d5/Cross_domain_ent%20(last.).pdf)
 
-See [‘Anticipated Critiques Requiring Transparent Responses’_](https://github.com/MUESdummy/Emergent-Necessity-Theory-ENT-/wiki/Anticipated-Critiques-Requiring-Transparent-Responses#emergent-necessity-theory-ent) 
+See [‘Anticipated Critiques Requiring Transparent Responses’](https://github.com/MUESdummy/Emergent-Necessity-Theory-ENT-/wiki/Anticipated-Critiques-Requiring-Transparent-Responses#emergent-necessity-theory-ent) 
 
 ---
 
