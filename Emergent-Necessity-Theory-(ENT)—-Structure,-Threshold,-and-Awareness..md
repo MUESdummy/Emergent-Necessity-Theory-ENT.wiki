@@ -167,7 +167,8 @@ ENT metrics can be embedded into symbolic or neural systems to:
 4. Flag collapse when τ falls below τc  
 5. Trigger adaptive recursion near τc  
 
-ENT works as a *threshold layer*—to detect, not dictate, emergence.
+ENT works as a *threshold layer*—to detect, not dictate emergence.
+
 
 ---
 
@@ -185,7 +186,7 @@ ENT works as a *threshold layer*—to detect, not dictate, emergence.
 - 🔗 [Formal Axioms](https://github.com/MUESdummy/Emergent-Necessity-Theory-ENT-/wiki/Formal-Axioms)  
 - 🔗 [ENT Data Index](https://github.com/MUESdummy/Emergent-Necessity-Theory-ENT-/wiki/ENT%E2%80%90Data%E2%80%90Index)  
 - 🔗 [Simulation Protocols](https://github.com/MUESdummy/Emergent-Necessity-Theory-ENT-/tree/a33ef67d9ac5b41c6ef3d30ecaa0e5fdab55f490/Simulationa)  
-- 🔗 [Peer Review Paper](https://zenodo.org/records/16409084)  
+- 🔗 [Peer Review Paper](https://zenodo.org/records/16409084) 
 - 🔧 [MUES Engine GitHub](https://github.com/MUESdummy/MUES-Engine)
 
 ---
@@ -228,7 +229,9 @@ ENT works as a *threshold layer*—to detect, not dictate, emergence.
 ***
 
 
+- [Main Repo](https://github.com/MUESdummy/Emergent-Necessity-Theory-ENT-) 
 
+- [τ-Cascades Note](https://github.com/MUESdummy/Emergent-Necessity-Theory-ENT-/blob/51852f904ce1107f5b3798bfc7efcb22b5e8a7d6/Exogenic%20t-Cascade%20(ENT).pdf)
 
 `You may also explore the companion repo for the symbolic engine:`  
 👉 [_MUES-Engine Repo_](https://github.com/MUESdummy/MUES-Engine)
