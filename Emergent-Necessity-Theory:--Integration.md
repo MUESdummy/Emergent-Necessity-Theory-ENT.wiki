@@ -23,6 +23,8 @@ Reality & Consciousness](https://github.com/MUESdummy/Emergent-Necessity-Theory-
 
 * [Cross-Domain Validation](https://github.com/MUESdummy/Emergent-Necessity-Theory-ENT-/blob/aafc08778ecbe9977652b43fbfef64c81a4610d5/Cross_domain_ent%20(last.).pdf)
 
+* [DKT Threshold Dynamics Trial](https://github.com/MUESdummy/Emergent-Necessity-Theory-ENT-/blob/cd3fa67ecaf7af0ea4370a5bb0bc0ee5a67e2e3d/ENT_DKT.pdf)
+
 * [τ-Dynamics Py. Simulation Files](https://github.com/MUESdummy/Emergent-Necessity-Theory-ENT-/tree/main?tab=readme-ov-file#simulation-files)
 
 ![IMG_4668](https://github.com/user-attachments/assets/382293be-3558-45ad-b8ca-eb542faf2225)
