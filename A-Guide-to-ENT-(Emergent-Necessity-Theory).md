@@ -8,8 +8,21 @@ _That’s the question ENT tries to answer._
 
 ## What is ENT?
 
-Emergent Necessity Theory says that **consciousness and order don’t emerge gradually**— they emerge when a system becomes **structured enough** to cross a “coherence threshold.” Like how water doesn’t freeze until it hits 0°C — ENT says consciousness is like that too.
+Emergent Necessity Theory (ENT) proposes that structure doesn’t form gradually— it becomes *inevitable* once a system crosses a coherence threshold.  Think of how water doesn’t freeze until it hits 0 °C: below that, structure is optional; at threshold, structure must emerge.
 
+Formally:
+- **τ (Informational Coherence):** a normalized measure of mutual information relative to entropy.
+- **τₙ (Coherence Threshold):** the tipping point where structure becomes necessary.
+- **κₑₓcR:** the resilience margin above τₙ, accounting for system noise.
+- **SCQ (Structural Consciousness Quotient):** tracks persistence of symbolic recursion across time.
+
+ENT delivers empirically falsifiable predictions across domains:
+- Quantum coherence phase shifts near τ ≈ 1.5  
+- SUSY breaking ~ 2.18 TeV  
+- Gravitational coupling constraints: χ < 1.13×10⁻¹⁹ m²  
+- Simulation protocols, including the Exogenic τ-Cascade, are open-source  
+
+> ENT does not posit metaphysical consciousness—only that structure becomes an *emergent necessity* once τₙ is crossed.
 
 ---
 
