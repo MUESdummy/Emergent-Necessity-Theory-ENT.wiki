@@ -20,9 +20,9 @@ ENT delivers empirically falsifiable predictions across domains:
 - Quantum coherence phase shifts near τ ≈ 1.5  
 - SUSY breaking ~ 2.18 TeV  
 - Gravitational coupling constraints: χ < 1.13×10⁻¹⁹ m²  
-- Simulation protocols, including the Exogenic τ-Cascade, are open-source  
+- [Simulation protocols](https://github.com/MUESdummy/Emergent-Necessity-Theory-ENT-/tree/6b41e9b58e4c07e749814cf6b13b5f5d446c20cc/Simulationa), including its hypotheses, are open-source  
 
-> ENT does not posit metaphysical consciousness—only that structure becomes an *emergent necessity* once τₙ is crossed.
+> ENT does not posit metaphysical consciousness— only that structure becomes an *emergent necessity* once τₙ is crossed.
 
 ---
 
