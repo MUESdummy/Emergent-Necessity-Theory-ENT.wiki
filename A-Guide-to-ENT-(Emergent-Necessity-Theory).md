@@ -229,7 +229,7 @@ ENT looks at:
 
 ## 📚 Learn More
 
-- [Emergent Necessity Theory— Full Manuscript](https://github.com/MUESdummy/Emergent-Necessity-Theory-ENT-/blob/f8af3acf9a213ac69a092ccd8cdea9ccd6c32385/ENT%E2%80%94%20Complete%20Manuscript.%20K84.%20%20.pdf)
+- *Emergent Necessity Theory—* [Complete Human Written Manuscript](https://github.com/MUESdummy/Emergent-Necessity-Theory-ENT-/blob/f8af3acf9a213ac69a092ccd8cdea9ccd6c32385/ENT%E2%80%94%20Complete%20Manuscript.%20K84.%20%20.pdf)
 
 - [Cross-Domain Validation Stage](https://github.com/MUESdummy/Emergent-Necessity-Theory-ENT-/blob/aafc08778ecbe9977652b43fbfef64c81a4610d5/Cross_domain_ent%20(last.).pdf)
 
