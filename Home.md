@@ -8,7 +8,8 @@
 
 ---
 
-- 📄 [ENT Yellow Paper – Peer Review](https://zenodo.org/records/16409084?token=eyJhbGciOiJIUzUxMiJ9.eyJpZCI6IjA3NjIxMGQzLWQ1YjktNDU5NS1iZTU0LWNlNTA2MmVkNzY0NyIsImRhdGEiOnt9LCJyYW5kb20iOiI5MjM5ZTFhY2VkNDNkYmIxZTdmNGZhYWM3MDk5Zjk1MyJ9.d0fq9jj9DquUEcC09lGUDdlgy4kPJJYuWTXQ4uU47YtHG3OHf2ekRV9wruE1g3ztPu_U3brnp6EcwcO2eZlpjg)
+- 📄 [ENT full manuscript— Human Written](https://github.com/MUESdummy/Emergent-Necessity-Theory-ENT-/blob/f8af3acf9a213ac69a092ccd8cdea9ccd6c32385/ENT%E2%80%94%20Complete%20Manuscript.%20K84.%20%20.pdf) 
+- 📄 [ENT v.1 Yellow Paper – Peer Review](https://zenodo.org/records/16409084?token=eyJhbGciOiJIUzUxMiJ9.eyJpZCI6IjA3NjIxMGQzLWQ1YjktNDU5NS1iZTU0LWNlNTA2MmVkNzY0NyIsImRhdGEiOnt9LCJyYW5kb20iOiI5MjM5ZTFhY2VkNDNkYmIxZTdmNGZhYWM3MDk5Zjk1MyJ9.d0fq9jj9DquUEcC09lGUDdlgy4kPJJYuWTXQ4uU47YtHG3OHf2ekRV9wruE1g3ztPu_U3brnp6EcwcO2eZlpjg)
 
 </details>
 
