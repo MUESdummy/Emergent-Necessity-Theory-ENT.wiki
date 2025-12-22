@@ -432,7 +432,7 @@ A Falsifiable Collapse Model within Emergent Necessity Theory](https://github.co
 
 - [The Coherence Corridor Hypothesis](https://philarchive.org/archive/TCCPUY) 
 
-- [Human Interface Hypothesis / Interface Threshold Hypothesis](https://github.com/MUESdummy/Emergent-Necessity-Theory-ENT-/blob/653f8ce9efefe742365e2b73d32ef3110a5a18c4/Human%20Interface%20Hypothesis%E2%80%94%20ENT.pdf)
+- [Human Interface Hypothesis / Interface Threshold Hypothesis](https://github.com/MUESdummy/Emergent-Necessity-Theory-ENT-/blob/b5a0c00f8fb94393eb0cad207bb46d11aef101b7/Human%20Interface%20Hypothesis%E2%80%94%20ENT..pdf)
 
 - [Trial: Computational Scaffold for Testing Threshold Dynamics](https://github.com/MUESdummy/Emergent-Necessity-Theory-ENT-/blob/f671055f56af63522980022354908acd3eedac22/ENT_DKT.pdf) 
 
