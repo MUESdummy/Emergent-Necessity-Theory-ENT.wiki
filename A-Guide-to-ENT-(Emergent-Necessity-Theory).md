@@ -79,7 +79,7 @@ _It focuses on **when coherence becomes mandatory**, not just how it emerges._
 _[PhilArchive](https://philarchive.org/rec/ALSENT-6), [PhilPapers](https://philpapers.org/archive/ALSAEN.pdf)_
 
 **2. Can ENT be tested empirically?**  
-_Yes— [EEG wake-state dynamics](https://zenodo.org/records/16995068), quantum coherence tests, Symbolic AI recursion metrics, and AEFL multi-agent simulations all serve as viable empirical platforms._
+_Yes— [EEG wake-state dynamics](https://zenodo.org/records/17517075), quantum coherence tests, Symbolic AI recursion metrics, and AEFL multi-agent simulations all serve as viable empirical platforms._
 
 **3. What would falsify ENT?**  
 _If persistent structure exists **below τₙ**, or collapse occurs **above τₙ**, ENT would be structurally invalidated._
@@ -94,7 +94,7 @@ _Identity is viewed as a symbolic structure.  If coherence erodes, identity may 
 
 ## Applications & Predictions
 
-- **[Cross-Domain Coherence Ratio](https://zenodo.org/records/16995068)**
+- **[Cross-Domain Coherence Ratio](https://zenodo.org/records/17517075)**
 
 - **Neural EEG thresholds:** Predicts coherence dynamics in sleep, wake, and recovery  
 - **Symbolic AI:** ENT can model when LLMs sustain or collapse in recursive context. See [SERI in AI](https://github.com/MUESdummy/SERI-ENT-Structural-Ethics/blob/94026dac23143f902b0b96bbf755ff81fac59de8/SERI%E2%80%94%20AI%20Ethics%20Framework%20(ENT).pdf) & [AI Ethical Structurism in ENT](https://github.com/MUESdummy/Emergent-Necessity-Theory-ENT-/blob/7bca6367a9ec21d1d62d618d4f3207066de0bbdc/AI%20Ethical%20Structurism%E2%80%94%20In%20Emergent%20Necessity%20theory.pdf) 
@@ -107,7 +107,7 @@ _Identity is viewed as a symbolic structure.  If coherence erodes, identity may 
 
 - **Ethical neutrality:** ENT does *not* justify states or values—only models conditions for structure.  
 - **Calibration variability:** τₙ may shift by domain, scale, or architecture.  
-- **Not universal?:** Systems without recursive symbolic capacity may lie outside ENT’s applicability.  See [Cross-Domain Coherence Ratio Validation](https://zenodo.org/records/16995068)
+- **Not universal?:** Systems without recursive symbolic capacity may lie outside ENT’s applicability.  See [Cross-Domain Coherence Ratio Validation](https://zenodo.org/records/17517075)
 - **Ongoing falsification required:** ENT is framed as a provisional, testable structure—subject to revision with new data.
 
 _**For less talk more data,           
@@ -245,7 +245,7 @@ ENT looks at:
 
 - [ENT Core Metrics](https://github.com/MUESdummy/Emergent-Necessity-Theory-ENT-/wiki/ENT-Core-Metrics#ent-core-metrics--structural-coherence-%CF%84t-and-recursion-thresholds)  
 
-- ENT [An Invitation to Peer-Review](https://zenodo.org/records/16409084?token=eyJhbGciOiJIUzUxMiJ9.eyJpZCI6IjA3NjIxMGQzLWQ1YjktNDU5NS1iZTU0LWNlNTA2MmVkNzY0NyIsImRhdGEiOnt9LCJyYW5kb20iOiI5MjM5ZTFhY2VkNDNkYmIxZTdmNGZhYWM3MDk5Zjk1MyJ9.d0fq9jj9DquUEcC09lGUDdlgy4kPJJYuWTXQ4uU47YtHG3OHf2ekRV9wruE1g3ztPu_U3brnp6EcwcO2eZlpjg)
+- ENT [An Invitation to Peer-Review](https://zenodo.org/records/17517075)
 - [Structural Coherence Thresholds Across Neural, Symbolic, and Physical Domains](https://github.com/MUESdummy/Emergent-Necessity-Theory-ENT-/blob/a33ef67d9ac5b41c6ef3d30ecaa0e5fdab55f490/ENT_Unity%E2%80%94FINAL.%20.pdf)
 
 - [AI Structural Ethics Readiness Index](https://github.com/MUESdummy/SERI-ENT-Structural-Ethics/blob/94026dac23143f902b0b96bbf755ff81fac59de8/SERI%E2%80%94%20AI%20Ethics%20Framework%20(ENT).pdf)
@@ -283,7 +283,7 @@ _Last updated: January 2026._
 - **Not universal?:** Systems without recursive symbolic capacity may lie outside ENT’s applicability.  
 - **Ongoing falsification required:** ENT is framed as a provisional, testable structure—subject to revision with new data.
 
-_**For less talk more data,           
+_**More data,           
 skip to [What is the Threshold](https://github.com/MUESdummy/Emergent-Necessity-Theory-ENT-/wiki/A-Guide-to-ENT-(Emergent-Necessity-Theory)#-what-is-the-threshold) below..👇🏼**_ 
 
 ---
@@ -345,7 +345,7 @@ _ENT does **not** claim suffering is the only path to emergence— just the most
 * _Pain is not required— but it often signals breakdown, which forces attention inward._
 * _But in what we call healthy symbolic systems (e.g., loving families, nature, art, deep connection), reflection and growth can happen without trauma._
 
-_Joy, love, and connection can be seen as low-entropy catalysts.  But it also models pain as a fallback mechanism when awareness is otherwise blocked._
+_Joy, love, and connection can be seen as low entropy catalysts.  But it also models pain as a fallback mechanism when awareness is otherwise blocked._
 
 _So yes— insight through connection is structurally valid and encouraged._
 
@@ -436,10 +436,12 @@ ENT looks at:
 
 - [ENT Core Metrics](https://github.com/MUESdummy/Emergent-Necessity-Theory-ENT-/wiki/ENT-Core-Metrics#ent-core-metrics--structural-coherence-%CF%84t-and-recursion-thresholds)  
 
-- [Invitation to Peer-Review](https://zenodo.org/records/16409084?token=eyJhbGciOiJIUzUxMiJ9.eyJpZCI6IjA3NjIxMGQzLWQ1YjktNDU5NS1iZTU0LWNlNTA2MmVkNzY0NyIsImRhdGEiOnt9LCJyYW5kb20iOiI5MjM5ZTFhY2VkNDNkYmIxZTdmNGZhYWM3MDk5Zjk1MyJ9.d0fq9jj9DquUEcC09lGUDdlgy4kPJJYuWTXQ4uU47YtHG3OHf2ekRV9wruE1g3ztPu_U3brnp6EcwcO2eZlpjg)
+- [Invitation to Peer-Review](https://zenodo.org/records/17517075)
 - [Structural Coherence Thresholds Across Neural, Symbolic, and Physical Domains](https://github.com/MUESdummy/Emergent-Necessity-Theory-ENT-/blob/a33ef67d9ac5b41c6ef3d30ecaa0e5fdab55f490/ENT_Unity%E2%80%94FINAL.%20.pdf)
 - [Simulation Protocols](https://github.com/MUESdummy/Emergent-Necessity-Theory-ENT-/tree/a33ef67d9ac5b41c6ef3d30ecaa0e5fdab55f490/Simulationa)  
 - [Structural Thresholds and Symbolic Recursion](https://github.com/MUESdummy/Emergent-Necessity-Theory-ENT-/blob/a658b58184f5117bc413ae78fc9a5678eb31fca3/Consciousness_Structure_Calibration/ENT_STSR_Part1.pdf)
+
+- [7 Constraints](https://github.com/MUESdummy/Emergent-Necessity-Theory-ENT-/blob/95341ef4e30075d435109ac59540aabfaf2968a0/7-Constraints) 
 
 ## Extensional Hypotheses:
 
@@ -449,6 +451,7 @@ A Falsifiable Collapse Model within Emergent Necessity Theory](https://github.co
 - [The Coherence Corridor Hypothesis](https://philarchive.org/archive/TCCPUY) 
 
 - [Human Interface Hypothesis / Interface Threshold Hypothesis](https://github.com/MUESdummy/Emergent-Necessity-Theory-ENT-/blob/b5a0c00f8fb94393eb0cad207bb46d11aef101b7/Human%20Interface%20Hypothesis%E2%80%94%20ENT..pdf)
+
 
 - [Trial: Computational Scaffold for Testing Threshold Dynamics](https://github.com/MUESdummy/Emergent-Necessity-Theory-ENT-/blob/f671055f56af63522980022354908acd3eedac22/ENT_DKT.pdf) 
 
@@ -466,9 +469,14 @@ A Falsifiable Collapse Model within Emergent Necessity Theory](https://github.co
 - [Tau-Stress Zone (TSZ) hypothesis](https://github.com/MUESdummy/Emergent-Necessity-Theory-ENT-/blob/3964431549742f7185be2ad01497d795db1d2edf/Tau-Stress%20Zone%20in%20ENT.pdf)
 ---
 
-_Last updated: July 2025 • Accessible summary maintained for public education._
+_Last updated: ~July 2025~ • Accessible summary maintained for public education._
 
 _October 2025 update: [Full ENT manuscript](https://github.com/MUESdummy/Emergent-Necessity-Theory-ENT-/blob/f8af3acf9a213ac69a092ccd8cdea9ccd6c32385/ENT%E2%80%94%20Complete%20Manuscript.%20K84.%20%20.pdf) 
+
+_Jan 2026 ext:_
+[Emergent Dimensionality, Constraint closure, and the Limits of Necessity Detection](https://github.com/MUESdummy/Emergent-Necessity-Theory-ENT-/blob/95341ef4e30075d435109ac59540aabfaf2968a0/ENT_Emergent_Dimensionality_and_Necessity_Audit.md)
+
+
 
 
 _Guarded domains stifle progress, and may even manipulate true outcomes. Open-source, consensus based, and multidisciplinary science approach is the only pragmatic way forward for truthful progress._
