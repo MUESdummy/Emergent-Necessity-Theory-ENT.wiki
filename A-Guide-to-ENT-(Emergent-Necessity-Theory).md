@@ -471,15 +471,20 @@ A Falsifiable Collapse Model within Emergent Necessity Theory](https://github.co
 
 _Last updated: ~July 2025~ • Accessible summary maintained for public education._
 
-_October 2025 update: [Full ENT manuscript](https://github.com/MUESdummy/Emergent-Necessity-Theory-ENT-/blob/f8af3acf9a213ac69a092ccd8cdea9ccd6c32385/ENT%E2%80%94%20Complete%20Manuscript.%20K84.%20%20.pdf) 
+October 2025 update: 
+[Full ENT manuscript](https://github.com/MUESdummy/Emergent-Necessity-Theory-ENT-/blob/f8af3acf9a213ac69a092ccd8cdea9ccd6c32385/ENT%E2%80%94%20Complete%20Manuscript.%20K84.%20%20.pdf) 
 
-_Jan 2026 ext:_
+Jan 2026 ext:  
 [Emergent Dimensionality, Constraint closure, and the Limits of Necessity Detection](https://github.com/MUESdummy/Emergent-Necessity-Theory-ENT-/blob/95341ef4e30075d435109ac59540aabfaf2968a0/ENT_Emergent_Dimensionality_and_Necessity_Audit.md)
 
 
 
 
+
+
 _Guarded domains stifle progress, and may even manipulate true outcomes. Open-source, consensus based, and multidisciplinary science approach is the only pragmatic way forward for truthful progress._
+
+
 
 ---
 
