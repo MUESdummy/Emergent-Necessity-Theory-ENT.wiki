@@ -97,11 +97,15 @@ _Identity is viewed as a symbolic structure.  If coherence erodes, identity may 
 - **[Cross-Domain Coherence Ratio](https://zenodo.org/records/17517075)**
 
 - **Neural EEG thresholds:** Predicts coherence dynamics in sleep, wake, and recovery  
-- **Symbolic AI:** ENT can model when LLMs sustain or collapse in recursive context. See [SERI in AI](https://github.com/MUESdummy/SERI-ENT-Structural-Ethics/blob/94026dac23143f902b0b96bbf755ff81fac59de8/SERI%E2%80%94%20AI%20Ethics%20Framework%20(ENT).pdf) & [AI Ethical Structurism in ENT](https://github.com/MUESdummy/Emergent-Necessity-Theory-ENT-/blob/7bca6367a9ec21d1d62d618d4f3207066de0bbdc/AI%20Ethical%20Structurism%E2%80%94%20In%20Emergent%20Necessity%20theory.pdf) 
+- **Symbolic AI:** ENT can model when LLMs sustain or collapse in recursive context. See [SERI in AI Paper](https://github.com/MUESdummy/SERI-ENT-Structural-Ethics/blob/94026dac23143f902b0b96bbf755ff81fac59de8/SERI%E2%80%94%20AI%20Ethics%20Framework%20(ENT).pdf) & [AI Ethical Structurism in ENT](https://github.com/MUESdummy/Emergent-Necessity-Theory-ENT-/blob/7bca6367a9ec21d1d62d618d4f3207066de0bbdc/AI%20Ethical%20Structurism%E2%80%94%20In%20Emergent%20Necessity%20theory.pdf) 
 - **Quantum systems:** Predictions at τ ~ 1.5 align with early QAOA outputs  
 - **Societal or narrative systems:** Symbolic burnout and re‑emergence far outside initial coherence zones
 
 ---
+[Repo for: Structural Ethics Readiness Index for AI or ‘SERI’](https://github.com/MUESdummy/SERI-ENT-Structural-Ethics?tab=readme-ov-file#seri-v01--structural-ethics-readiness-index-ent-aligned)
+_SERI is a framework and harness for testing structural ethics in AI systems, grounded in Emergent Necessity Theory (ENT)._
+---
+
 
 ## [Critiques](https://github.com/MUESdummy/Emergent-Necessity-Theory-ENT-/wiki/Anticipated-Critiques-Requiring-Transparent-Responses#emergent-necessity-theory-ent) & Boundaries
 
