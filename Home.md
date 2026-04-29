@@ -4,8 +4,7 @@
 
 [**Emergent Necessity Theory**](https://github.com/MUESdummy/Emergent-Necessity-Theory-ENT-/wiki/A-Guide-to-ENT-(Emergent-Necessity-Theory)#-what-is-ent) is a threshold-based framework proposing that structured coherence becomes necessary once certain symbolic, neural, or physical conditions are met. It doesn’t aim to explain reality through force or belief, but through structural emergence— identifying when and why systems (_from thought to matter_) stabilize, collapse, or evolve.
 
-`
-Δ | structured coherence before emergence 🜁
+`🜁
 `
 
 ---
@@ -30,12 +29,8 @@
 🔍 ENT Metadata | Invisible SEO Block
 
 📄 Keywords:
-Emergent Necessity Theory, τ_c threshold, coherence threshold, symbolic recursion,
-structural emergence, κR recursion pressure, AEFL logging, quantum awareness anchor,
-neural symbolic systems, symbolic drift, recursive entropy, coherence phase transition,
-emergent systems theory, falsifiable emergence, ENT framework, simulation-based emergence,
-open-source emergence theory, entropy ratio collapse, symbolic phase shift,
-structured coherence theory, recursive fidelity, symbolic entropy metrics.
+Emergent Necessity Theory, τ_c threshold, coherence threshold, symbolic recursion, structural emergence, κR recursion pressure, AEFL logging, quantum awareness anchor, neural symbolic systems, symbolic drift, recursive entropy, coherence phase transition, information coherence, informational constraints,
+emergent systems theory, falsifiable emergence, ENT framework, simulation-based emergence, open-source emergence theory, entropy ratio collapse, symbolic phase shift, structured coherence theory, recursive fidelity, symbolic entropy metrics, threshold dynamics, tau, open-source science 
 
 🔗 DOI:
 10.5281/zenodo.16409084
