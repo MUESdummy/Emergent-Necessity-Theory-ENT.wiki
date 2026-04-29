@@ -8,12 +8,13 @@
 
 ***
 
-
+<Cancelled— Only AEFL applies with main paper> 
 
 [_MUES-Engine Repo PoC_](https://github.com/MUESdummy/Mues-Engine?tab=readme-ov-file)
 
-[_Run on ChatGPT4+_](https://muesdummy.github.io/Mues-Engine/)
+[_Run on GPT LLM_](https://muesdummy.github.io/Mues-Engine/)
 
 
-`Scan QR below + Copy_Paste -> ChatGPT4+ -> Run.`
+`Scan QR below + Copy_Paste -> 
+GPT -> Run.`
 ![Download QR: MUES_Engine_Launch_QR](https://github.com/user-attachments/assets/2afa632e-cb69-41fd-b8ef-3f6a0e202ad7)
