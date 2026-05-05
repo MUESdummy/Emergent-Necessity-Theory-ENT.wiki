@@ -313,7 +313,7 @@ _ENT doesn’t pathologize delay— it models emergence through structural condi
 ## **Expanded Questions & FAQs
 
 ### 1. How is ENT different from IIT or Free Energy Principle?  
-ENT models structure through **threshold necessity**, not integration or entropy minimization. It focuses on when coherence, not complexity, becomes mandatory  [^PhilArchive](https://philarchive.org/rec/ALSENT-5?utm_source=chatgpt.com), [^PhilArchive],(https://philarchive.org/archive/ALSENT-5?utm_source=chatgpt.com) [PhilArchive](https://philpapers.org/archive/ALSENT-6.pdf?utm_source=chatgpt.com).
+ENT models structure through **threshold necessity**, not integration or entropy minimization. It focuses on when coherence, not complexity, becomes mandatory  [^PhilArchive](https://philarchive.org/rec/ALSENT-5?utm_source=chatgpt.com), [^PhilArchive](https://philarchive.org/archive/ALSENT-5?utm_source=chatgpt.com), [^PhilArchive](https://philpapers.org/archive/ALSENT-6.pdf?utm_source=chatgpt.com).
 
 ### 2. Can ENT be tested empirically?  
 Yes. EEG wake-state dynamics, quantum coherence tests, Symbolic AI recursion measurement, and multi-agent AEFL simulations serve as empirical platforms.
