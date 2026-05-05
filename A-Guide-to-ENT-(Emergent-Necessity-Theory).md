@@ -39,7 +39,7 @@ When a system’s **informational coherence** (τ) crosses a critical threshold 
 **structured order becomes necessary** — not merely possible or probabilistic.
 
 - **τ (Informational Coherence):** Mutual information minus entropy, normalized scale 
-[PhilPapers](https://philpapers.org/archive/ALSAEN.pdf), [Coherence Threshold, and Awareness](https://github.com/MUESdummy/Emergent-Necessity-Theory-ENT/blob/67bc666f014372a40851ffc266c7f4dee2fbe31a/ENT_Coherence%20thresholds%20For%20Structural%20Reality%20%26%20Awarensss.%20V4.pdf), [Py-Code Sims](https://github.com/MUESdummy/Emergent-Necessity-Theory-ENT/blob/67bc666f014372a40851ffc266c7f4dee2fbe31a/ENT_Py.Code%20for%20Complete%20Simulations.py), [Testing Threshold Dynamics](https://github.com/MUESdummy/Emergent-Necessity-Theory-ENT/blob/67bc666f014372a40851ffc266c7f4dee2fbe31a/ENT_Coherence%20thresholds%20For%20Structural%20Reality%20%26%20Awarensss.%20V4.pdf), [GitHub Repo](https://github.com/MUESdummy/Emergent-Necessity-Theory-ENT/tree/main)
+[Core Metrics](https://github.com/MUESdummy/Emergent-Necessity-Theory-ENT/wiki/ENT-Core-Metrics#-formal-definitions), [PhilPapers](https://philpapers.org/archive/ALSAEN.pdf), [Coherence Threshold, and Awareness](https://github.com/MUESdummy/Emergent-Necessity-Theory-ENT/blob/67bc666f014372a40851ffc266c7f4dee2fbe31a/ENT_Coherence%20thresholds%20For%20Structural%20Reality%20%26%20Awarensss.%20V4.pdf), [Py-Code Sims](https://github.com/MUESdummy/Emergent-Necessity-Theory-ENT/blob/67bc666f014372a40851ffc266c7f4dee2fbe31a/ENT_Py.Code%20for%20Complete%20Simulations.py), [Testing Threshold Dynamics](https://github.com/MUESdummy/Emergent-Necessity-Theory-ENT/blob/67bc666f014372a40851ffc266c7f4dee2fbe31a/ENT_Coherence%20thresholds%20For%20Structural%20Reality%20%26%20Awarensss.%20V4.pdf), [Sim Architecture](https://github.com/MUESdummy/Emergent-Necessity-Theory-ENT/tree/67bc666f014372a40851ffc266c7f4dee2fbe31a/Simulationa), [GitHub Repo](https://github.com/MUESdummy/Emergent-Necessity-Theory-ENT/tree/main)
 
 > ENT does **not** claim metaphysical consciousness —  
 > only that structure becomes **an emergent necessity** when **τₙ is crossed**.
@@ -62,8 +62,7 @@ When a system’s **informational coherence** (τ) crosses a critical threshold 
 
 **1. How is ENT different from IIT or Free Energy Principle?**  
 _ENT models structure through **threshold necessity**, not entropy minimization or complexity integration._
-_It focuses on **when coherence becomes mandatory**, not just how it emerges._
-_[PhilArchive](https://philarchive.org/rec/ALSENT-6), [PhilPapers](https://philpapers.org/archive/ALSAEN.pdf)_
+_It focuses on **when coherence becomes mandatory**, not just how it emerges.[PhilArchive](https://philarchive.org/rec/ALSENT-6), [PhilPapers](https://philpapers.org/archive/ALSAEN.pdf)_
 
 **2. Can ENT be tested empirically?**  
 _Yes— [EEG wake-state dynamics](https://zenodo.org/records/17517075), quantum coherence tests, Symbolic AI recursion metrics, and AEFL multi-agent simulations all serve as viable empirical platforms._
@@ -251,11 +250,16 @@ ENT looks at:
 
 - [Structural Thresholds and Symbolic Recursion](https://github.com/MUESdummy/Emergent-Necessity-Theory-ENT-/blob/a658b58184f5117bc413ae78fc9a5678eb31fca3/Consciousness_Structure_Calibration/ENT_STSR_Part1.pdf)
 
+- [Time, Materialization, hierarchical Structure](https://github.com/MUESdummy/Emergent-Necessity-Theory-ENT/blob/67bc666f014372a40851ffc266c7f4dee2fbe31a/ENT%E2%80%94%20Phase2.1%20(time%2C%20materialization%2C%20hierarchical%20Structure).pdf) 
+
+
 ---
 
 _Last updated: ~July 2025~ • Accessible summary maintained for public education._
 
-_Last updated: January 2026._ 
+_Last updated: ~January 2026.~_ 
+
+_Last updated: May 2026._
 
 ---
 
