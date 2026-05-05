@@ -39,20 +39,7 @@ When a system’s **informational coherence** (τ) crosses a critical threshold 
 **structured order becomes necessary** — not merely possible or probabilistic.
 
 - **τ (Informational Coherence):** Mutual information minus entropy, normalized scale 
-[PhilPapers](https://philpapers.org/archive/ALSAEN.pdf), [Temple Health](https://www.templehealth.org/services/otolaryngology-ent), [GitHub Wiki](https://github.com/MUESdummy/Emergent-Necessity-Theory-ENT-/wiki/A-Guide-to-ENT-%28Emergent-Necessity-Theory%29)
-
-- **τₙ (Coherence Threshold):** The tipping point for inevitable structure
-
-- **κₑₓcR (Effective Resilience Ratio):** Ratio between coherence surplus and noise
-
-- **SCQ (Structural Consciousness Quotient):** Index tracking symbolic recursion persistence [PhilArchive](https://philarchive.org/rec/ALSENT-6)
-
-ENT carries **falsifiable predictions** across domains:
-
-- Quantum phase shifts at $\tau \geq 1.46$
-- SUSY breaking at $\sim 2.18 \ \text{TeV}$
-- Gravitational limits at $\mathbf{X} < 1.13 \times 10^{-19} \ \text{m}^2$
-- Simulation results verified via AEFL methodologies [PhilPapers](https://philpapers.org/archive/ALSAEN.pdf)
+[PhilPapers](https://philpapers.org/archive/ALSAEN.pdf), [Coherence Threshold, and Awareness](https://github.com/MUESdummy/Emergent-Necessity-Theory-ENT/blob/67bc666f014372a40851ffc266c7f4dee2fbe31a/ENT_Coherence%20thresholds%20For%20Structural%20Reality%20%26%20Awarensss.%20V4.pdf), [Py-Code Sims](https://github.com/MUESdummy/Emergent-Necessity-Theory-ENT/blob/67bc666f014372a40851ffc266c7f4dee2fbe31a/ENT_Py.Code%20for%20Complete%20Simulations.py), [Testing Threshold Dynamics](https://github.com/MUESdummy/Emergent-Necessity-Theory-ENT/blob/67bc666f014372a40851ffc266c7f4dee2fbe31a/ENT_Coherence%20thresholds%20For%20Structural%20Reality%20%26%20Awarensss.%20V4.pdf), [GitHub Repo](https://github.com/MUESdummy/Emergent-Necessity-Theory-ENT/tree/main)
 
 > ENT does **not** claim metaphysical consciousness —  
 > only that structure becomes **an emergent necessity** when **τₙ is crossed**.
