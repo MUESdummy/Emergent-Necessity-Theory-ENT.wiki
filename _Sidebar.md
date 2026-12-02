@@ -12,7 +12,7 @@
 
 [_MUES-Engine Repo PoC_](https://github.com/MUESdummy/Mues-Engine?tab=readme-ov-file)
 
-[_Run on GPT LLM_](https://muesdummy.github.io/Mues-Engine/)
+~[_Run on GPT LLM_]~(https://muesdummy.github.io/Mues-Engine/)
 
 
 `Scan QR below + Copy_Paste -> 
