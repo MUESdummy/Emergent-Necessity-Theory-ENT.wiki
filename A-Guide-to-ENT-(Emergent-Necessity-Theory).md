@@ -32,7 +32,7 @@ ENT delivers empirically falsifiable predictions across domains:
 
 > ENT does not posit metaphysical consciousness while in transparency may allude to it— rather it asserts that structure becomes an *emergent necessity* once τₙ is crossed. This point will be elaborated on further below. 
 
-> For ENT’s consciousness expirations see The [Interface Threshold Hypothesis](https://philarchive.org/archive/TITCKSv1)], or The Human Interface Hypothesis. As well as ENT’s extension The [Temporal Cascade Hypothesis](https://philarchive.org/archive/ALSTTC) 
+> For ENT’s consciousness expirations see The [Interface Threshold Hypothesis](https://philarchive.org/archive/TITCKSv1), or The Human Interface Hypothesis. As well as ENT’s extension The [Temporal Cascade Hypothesis](https://philarchive.org/archive/ALSTTC) 
 ---
 
 **Emergent Necessity Theory** proposes:  
