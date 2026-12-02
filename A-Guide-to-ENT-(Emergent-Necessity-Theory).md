@@ -10,7 +10,8 @@ _That’s the question ENT tries to answer._
 
 Emergent Necessity Theory (ENT) proposes that structure doesn’t form gradually— it becomes *inevitable* once a system crosses a coherence threshold.  Think of how water doesn’t freeze until it hits 0 °C: below that, structure is optional; at threshold, structure must emerge. It is a propositional framework today rather than the name suggests. 
 
-While phase transitions are sometimes used as a loose analogy, Emergent Necessity Theory is not a metaphorical claim that “systems suddenly change when conditions are right”. ENT is a constraint theory, not a pattern story. It  formalizes the conditions under which structural options collapse and certain configurations become unavoidable, independent of interpretation, intention, or observer intuition.  The core claim is not that order appears, but that optionality disappears once a measurable coherence ratio (τ), crosses a critical bound. Above this bound, ‘structure’ is no longer contingent, adaptive, or negotiable— it is forced by internal informational constraints
+While phase transitions are sometimes used as a loose analogy, Emergent Necessity Theory is not a metaphorical claim that “systems suddenly change when conditions are right”. ENT is a constraint theory, not a pattern story— this is critical to understand. 
+It formalizes the conditions under which structural options collapse and certain configurations become unavoidable, independent of interpretation, intention, or observer intuition.  The core claim is not that order appears, but that optionality disappears once a measurable coherence ratio (τ), crosses a critical bound. Above this bound, ‘structure’ is no longer contingent, adaptive, or negotiable— it is forced by internal informational constraints
 
 In this sense, the commonly cited freezing-point analogy is structurally incomplete if taken on its own. In physical phase transitions, the relevant constraints are well understood and domain-specific. ENT generalizes this logic across domains by identifying a shared structural trigger: The Ratio between internally Coherent information and total system entropy. The transition of interest here is not qualitative appearance, but a shift in degrees of freedom from flexible, dissipative behavior to locked, self reinforcing structure. 
 A reading of ENT that stops at analogy without engaging this constraint mechanism misses the theory’s explanatory content.
@@ -32,7 +33,7 @@ ENT delivers empirically falsifiable predictions across domains:
 
 > ENT does not posit metaphysical consciousness while in transparency may allude to it— rather it asserts that structure becomes an *emergent necessity* once τₙ is crossed. This point will be elaborated on further below. 
 
-> For ENT’s consciousness expirations see The [Interface Threshold Hypothesis](https://philarchive.org/archive/TITCKSv1), or The Human Interface Hypothesis. As well as ENT’s extension The [Temporal Cascade Hypothesis](https://philarchive.org/archive/ALSTTC) 
+> For ENT’s consciousness exploration see The [Interface Threshold Hypothesis](https://philarchive.org/archive/TITCKSv1), or The Human Interface Hypothesis. As well as ENT’s extension The [Temporal Cascade Hypothesis](https://philarchive.org/archive/ALSTTC) 
 ---
 
 **Emergent Necessity Theory** proposes:  
@@ -52,7 +53,7 @@ When a system’s **informational coherence** (τ) crosses a critical threshold 
 - **Threshold Emergence:** Structure transitions from optional to necessary once τ ≥ τₙ  
 - **Recursive Containment:** Feedback loops that hold a system coherently over time  
 - **Collapse Risk:** Falling below τₙ can result in symbolic decay or incoherence  
-- **Cross-Domain Universality:** Applies to neural, symbolic, physical, and social systems
+- **Cross-Domain Universality:** Applies to neural, symbolic, physical, and social systems. 
 
 
 [Why a Threshold Mathematically](https://github.com/MUESdummy/Emergent-Necessity-Theory-ENT-/wiki/The-%CF%84-Threshold:-Foundations,-and-Reasoning.#3--what-is-%CF%84-tau)
@@ -75,7 +76,7 @@ _If persistent structure exists **below τₙ**, or collapse occurs **above τ�
 _No. ENT offers a **structural lens**, **not** a metaphysical consciousness claim._
 
 **5. How does ENT treat identity and symbolic persistence?**  
-_Identity is viewed as a symbolic structure.  If coherence erodes, identity may collapse— not due to moral failure, but **structural insufficiency**._
+_Identity is viewed as a symbolic structure.  If coherence erodes, identity may collapse— not due to moral failure (on a personal level), but rather a **structural insufficiency**._
 
 ---
 
