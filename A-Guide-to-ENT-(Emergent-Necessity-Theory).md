@@ -8,7 +8,7 @@ _That’s the question ENT tries to answer._
 
 ## What is ENT?
 
-Emergent Necessity Theory (ENT) proposes that structure doesn’t form gradually— it becomes *inevitable* once a system crosses a coherence threshold.  Think of how water doesn’t freeze until it hits 0 °C: below that, structure is optional; at threshold, structure must emerge.
+Emergent Necessity Theory (ENT) proposes that structure doesn’t form gradually— it becomes *inevitable* once a system crosses a coherence threshold.  Think of how water doesn’t freeze until it hits 0 °C: below that, structure is optional; at threshold, structure must emerge. It is a propositional framework today rather than the name suggests. 
 
 While phase transitions are sometimes used as a loose analogy, Emergent Necessity Theory is not a metaphorical claim that “systems suddenly change when conditions are right”. ENT is a constraint theory, not a pattern story. It  formalizes the conditions under which structural options collapse and certain configurations become unavoidable, independent of interpretation, intention, or observer intuition.  The core claim is not that order appears, but that optionality disappears once a measurable coherence ratio (τ), crosses a critical bound. Above this bound, ‘structure’ is no longer contingent, adaptive, or negotiable— it is forced by internal informational constraints
 
@@ -30,8 +30,9 @@ ENT delivers empirically falsifiable predictions across domains:
 - Gravitational coupling constraints: χ < 1.13×10⁻¹⁹ m²  
 - [Simulation protocols](https://github.com/MUESdummy/Emergent-Necessity-Theory-ENT-/tree/6b41e9b58e4c07e749814cf6b13b5f5d446c20cc/Simulationa), including its hypotheses, are open-source  
 
-> ENT does not posit metaphysical consciousness— only that structure becomes an *emergent necessity* once τₙ is crossed.
+> ENT does not posit metaphysical consciousness while in transparency may allude to it— rather it asserts that structure becomes an *emergent necessity* once τₙ is crossed. This point will be elaborated on further below. 
 
+> For ENT’s consciousness expirations see The [Interface Threshold Hypothesis](https://philarchive.org/archive/TITCKSv1)], or The Human Interface Hypothesis. As well as ENT’s extension The [Temporal Cascade Hypothesis](https://philarchive.org/archive/ALSTTC) 
 ---
 
 **Emergent Necessity Theory** proposes:  
@@ -87,6 +88,7 @@ _Identity is viewed as a symbolic structure.  If coherence erodes, identity may 
 - **Quantum systems:** Predictions at τ ~ 1.5 align with early QAOA outputs  
 - **Societal or narrative systems:** Symbolic burnout and re‑emergence far outside initial coherence zones
 
+It is understandable the latter information may seems overreaching, however for an open-source framework, it is asking to be tested with minor variables into account as a possible functional mechanism rather than fragmented hypotheses that will likely go nowhere in observable science. 
 ---
 
 Repo for: [Structural Ethics Readiness Index for AI or ‘SERI’](https://github.com/MUESdummy/SERI-ENT-Structural-Ethics?tab=readme-ov-file#seri-v01--structural-ethics-readiness-index-ent-aligned)
