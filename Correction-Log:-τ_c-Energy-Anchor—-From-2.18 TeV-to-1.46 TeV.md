@@ -1,8 +1,20 @@
+
+
+<!-- ENT-UPDATE-2026-12-13:WIKI-004:BEGIN -->
+> **Current status — 13 December 2026.** Historical wording below is retained with dated corrections and qualifications. Consult the [current correction record](https://emergent-necessity.org/corrections.html), the [page-specific explanation](https://emergent-necessity.org/paper-status.html#WEB-001), and the [machine-readable claim register](https://emergent-necessity.org/ent-claims.json) before treating a numerical value, definition or validation statement as current. The notices distinguish corrected calculations, unresolved definitions and unverified evidence; they do not supply a new calibration.
+<!-- ENT-UPDATE-2026-12-13:WIKI-004:END -->
+
 # 📉 τ_c Energy Anchor — From 2.18 TeV to 1.46 TeV
 
 **Status:** Confirmed Correction  
 **Date:** July 2025  
 **Location:** Standalone page — Cross-referenced in [Formal Axioms](https://github.com/MUESdummy/Emergent-Necessity-Theory-ENT-/wiki/Formal-Axioms#-axiom-a1-threshold-emergence), [Core Metrics](https://github.com/MUESdummy/Emergent-Necessity-Theory-ENT-/wiki/Formal-Axioms#-axiom-a1-threshold-emergence), and [ENT–Data–Index](https://github.com/MUESdummy/Emergent-Necessity-Theory-ENT-/wiki/ENT%E2%80%90Data%E2%80%90Index#-ent-data-index)
+
+
+<!-- ENT-UPDATE-2026-12-13:WIKI-051:BEGIN -->
+> **Status of the historical correction — 13 December 2026.** “Confirmed Correction” is the July 2025 page’s historical label. It documented a reinterpretation; it did not establish a physical SUSY prediction. Neither 2.18 TeV nor 1.46–1.5 TeV is currently supported as an established ENT energy scale. The missing physical mapping and the separately reproducible code-output discrepancy are explicitly recorded below. [Numerical provenance](https://emergent-necessity.org/paper-status.html#WEB-001).
+<!-- ENT-UPDATE-2026-12-13:WIKI-051:END -->
+
 
 ---
 
@@ -38,6 +50,12 @@ This stack lacked a **fixed frame of reference**. Without anchoring one domain (
 
 ENT now recognizes this as a **framing misalignment**, not a numerical mistake.
 
+
+<!-- ENT-UPDATE-2026-12-13:WIKI-052:BEGIN -->
+> **Update — 13 December 2026.** The present audit identifies more than a framing issue. The specified executable vacuum expression evaluates to 1.7198325285 for its defined below-cutoff sample, and that output is dimensionless. It does not reproduce either quoted TeV value. This is a disclosed source/output inconsistency, not a replacement physical prediction. [Numerical provenance](https://emergent-necessity.org/paper-status.html#WEB-001).
+<!-- ENT-UPDATE-2026-12-13:WIKI-052:END -->
+
+
 ---
 
 ## ⚠️ Misframe: τ_c as Collapse Rather Than Emergence
@@ -55,11 +73,23 @@ This reversed its meaning:
 
 This misframe led to an energetically inflated τ_c mapping. In truth, the 2.18 TeV region reflects a **κ_c rupture boundary**, not a **τ_c threshold**.
 
+
+<!-- ENT-UPDATE-2026-12-13:WIKI-053:BEGIN -->
+> **Update — 13 December 2026.** The reassignment of 2.18 TeV to a κ_c rupture boundary is not supported by a demonstrated physical conversion or a reproducible derivation in the audited material. It remains a proposed interpretation; it cannot retrospectively validate the original energy claim. [Numerical provenance](https://emergent-necessity.org/paper-status.html#WEB-001).
+<!-- ENT-UPDATE-2026-12-13:WIKI-053:END -->
+
+
 ---
 
 ## ✅ Correction: SUSY Breaking at 1.46 TeV Matches τ_c
 
 Recent theoretical models and collider projections suggest that **supersymmetry (SUSY)** may break near **1.46 TeV** — a region still within testable range for the LHC and successor experiments.
+
+
+<!-- ENT-UPDATE-2026-12-13:WIKI-054:BEGIN -->
+> **Update — 13 December 2026.** This paragraph does not identify a collider study and complete evaluated model establishing the proposed 1.46 TeV mapping. No such evidential support was verified in the audited corpus. An analogy to SUSY does not determine an energy scale. [Numerical provenance](https://emergent-necessity.org/paper-status.html#WEB-001); [Evidence requirements](https://emergent-necessity.org/paper-status.html#WEB-009).
+<!-- ENT-UPDATE-2026-12-13:WIKI-054:END -->
+
 
 ENT interprets SUSY breaking not just as a particle event, but as a **structural analog of symbolic decoherence**:
 
@@ -75,9 +105,21 @@ ENT τ_c ≈ 1.5  ⇆  SUSY breaking ≈ 1.46 TeV
 
 ```
 
+
+<!-- ENT-UPDATE-2026-12-13:WIKI-055:BEGIN -->
+> **Update — 13 December 2026.** The dimensionless τ_c value and a physical energy in TeV are distinct quantities. No validated measurement map establishes the displayed correspondence, and changing 2.18 to 1.46 does not supply one. [Dimensional correction](https://emergent-necessity.org/paper-status.html#WEB-002); [Numerical provenance](https://emergent-necessity.org/paper-status.html#WEB-001).
+<!-- ENT-UPDATE-2026-12-13:WIKI-055:END -->
+
+
 ---
 
 [Main-Paper (Zenodo- peer review)](https://zenodo.org/records/16409084)
+
+
+<!-- ENT-UPDATE-2026-12-13:WIKI-056:BEGIN -->
+> **Update — 13 December 2026.** The linked public archive and its label do not establish independent external peer review or empirical validation. A review report, venue or acceptance record was not verified in this audit. [Peer-review status](https://emergent-necessity.org/paper-status.html#WEB-011).
+<!-- ENT-UPDATE-2026-12-13:WIKI-056:END -->
+
 
 ---
 
