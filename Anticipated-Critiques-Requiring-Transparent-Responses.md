@@ -1,3 +1,9 @@
+
+
+<!-- ENT-UPDATE-2026-12-13:WIKI-002:BEGIN -->
+> **Current status — 13 December 2026.** Historical wording below is retained with dated corrections and qualifications. Consult the [current correction record](https://emergent-necessity.org/corrections.html), the [page-specific explanation](https://emergent-necessity.org/paper-status.html#WEB-008), and the [machine-readable claim register](https://emergent-necessity.org/ent-claims.json) before treating a numerical value, definition or validation statement as current. The notices distinguish corrected calculations, unresolved definitions and unverified evidence; they do not supply a new calibration.
+<!-- ENT-UPDATE-2026-12-13:WIKI-002:END -->
+
 # Emergent Necessity Theory (ENT)  
 **A Structural Framework for Predictable Emergence**  
 
@@ -23,6 +29,12 @@ Emergent Necessity Theory (ENT) was designed to **welcome structured scrutiny**.
   - _Symbolic coherence in AI systems (e.g., AEFL drift)_
   - _Neural synchrony and recurrence (e.g., fMRI/EEG τ-signatures)_
 - These proxies are **not hidden** or speculative—they are explicitly noted as **stand-ins for direct detection**.
+
+
+<!-- ENT-UPDATE-2026-12-13:WIKI-071:BEGIN -->
+> **Update — 13 December 2026.** Explicitly naming a proxy does not establish its calibration to the proposed ENT quantity or its predictive validity. Each proxy still needs a measurement definition and independent outcome test. [Measurement definitions](https://emergent-necessity.org/paper-status.html#WEB-003); [Evidence requirements](https://emergent-necessity.org/paper-status.html#WEB-009).
+<!-- ENT-UPDATE-2026-12-13:WIKI-071:END -->
+
   
 **Forward Path:**  
 - ENT actively encourages the development of **coherence-sensitive detectors**, potentially combining symbolic, neural, and physical measurements.
@@ -59,6 +71,12 @@ Emergent Necessity Theory (ENT) was designed to **welcome structured scrutiny**.
   → Only universes with τ > 1.8 develop _sufficient structural coherence_ for recursive observers.  
   → We observe such a universe **because** we’re ‘structurally’ able to do so.
 
+
+<!-- ENT-UPDATE-2026-12-13:WIKI-072:BEGIN -->
+> **Update — 13 December 2026.** For the specifically reproduced 10,000-case, seed-42 generator and chosen cutoff, 2,642 cases are selected: 26.42%, not 17.92%. Other sample constructions remain unverified unless their generator and seed are identified. Neither finite synthetic fraction defines a probability measure over physical universes or observers. [Synthetic selection result](https://emergent-necessity.org/paper-status.html#WEB-008).
+<!-- ENT-UPDATE-2026-12-13:WIKI-072:END -->
+
+
 **Future Exploration:**  
 - ENT is developing **τ-pressure models** that simulate how recursive systems, entropy gradients, or constraint-feedback loops may **drive τ upward** naturally over time.
 - If validated, these could explain **why τ ≥ 1.8 becomes likely** in structurally constrained realities.
@@ -72,6 +90,12 @@ Emergent Necessity Theory (ENT) was designed to **welcome structured scrutiny**.
 | **Measurement Gaps**      | τ not directly measurable yet; proxy-based until coherence detectors are available            |
 | **Occam’s Razor**         | No required retrocausality; structural recursion allowed only if coherence symmetry demands   |
 | **17.92% Puzzle**         | ENT explains what happens post-threshold, not why τ grew; observer-selection makes this likely |
+
+
+<!-- ENT-UPDATE-2026-12-13:WIKI-073:BEGIN -->
+> **Update — 13 December 2026.** The “17.92% Puzzle” row is historical. Apply the generator-specific correction and observer-probability limitation immediately above; it is not a current calibrated universe or observer probability. [Synthetic selection result](https://emergent-necessity.org/paper-status.html#WEB-008).
+<!-- ENT-UPDATE-2026-12-13:WIKI-073:END -->
+
 
 ---
 
