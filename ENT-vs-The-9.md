@@ -1,3 +1,9 @@
+
+
+<!-- ENT-UPDATE-2026-12-13:WIKI-007:BEGIN -->
+> **Current status — 13 December 2026.** Historical wording below is retained with dated corrections and qualifications. Consult the [current correction record](https://emergent-necessity.org/corrections.html), the [page-specific explanation](https://emergent-necessity.org/paper-status.html#WEB-013), and the [machine-readable claim register](https://emergent-necessity.org/ent-claims.json) before treating a numerical value, definition or validation statement as current. The notices distinguish corrected calculations, unresolved definitions and unverified evidence; they do not supply a new calibration.
+<!-- ENT-UPDATE-2026-12-13:WIKI-007:END -->
+
 ![IMG_3796](https://github.com/user-attachments/assets/21d20b94-52dd-4b60-99ef-2179f381457d) 
 
 ENT vs The 9: A Structural Audit of Modern Consciousness Theories
@@ -13,6 +19,12 @@ Reality is not asking for your opinion. It unfolds because it must — not becau
 Emergent Necessity Theory proposes that existence, structure, and even consciousness are outcomes of layered, deterministic inevitabilities — not agency, not randomness, and not divine intention. ENT doesn’t deny divinity — it simply doesn’t require it. If it exists, it’s upstream from structure, not embedded in its logic. Everything unfolds as it must, not as it is wanted.
 
 This document compares ENT with nine of the most discussed, trending, or seductive ideas of our time. Not to ridicule, but to contrast — cleanly, structurally, and without intellectual charity.
+
+
+<!-- ENT-UPDATE-2026-12-13:WIKI-084:BEGIN -->
+> **Update — 13 December 2026.** The comparison expresses the author’s interpretation. It is not a tested ranking of theories or independent empirical confirmation of ENT. [Conceptual-illustration status](https://emergent-necessity.org/paper-status.html#WEB-013).
+<!-- ENT-UPDATE-2026-12-13:WIKI-084:END -->
+
 
 ⸻
 
