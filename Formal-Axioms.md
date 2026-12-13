@@ -1,3 +1,9 @@
+
+
+<!-- ENT-UPDATE-2026-12-13:WIKI-011:BEGIN -->
+> **Current status — 13 December 2026.** Historical wording below is retained with dated corrections and qualifications. Consult the [current correction record](https://emergent-necessity.org/corrections.html), the [page-specific explanation](https://emergent-necessity.org/paper-status.html#WEB-004), and the [machine-readable claim register](https://emergent-necessity.org/ent-claims.json) before treating a numerical value, definition or validation statement as current. The notices distinguish corrected calculations, unresolved definitions and unverified evidence; they do not supply a new calibration.
+<!-- ENT-UPDATE-2026-12-13:WIKI-011:END -->
+
 # 📐 ENT Formal Axioms
 
 Emergent Necessity Theory (ENT) is governed by a compact set of formal axioms.  
@@ -13,6 +19,12 @@ These axioms define when structured emergence becomes “necessary” — and ho
 This establishes the **coherence threshold** (τ_c) as the condition for emergence.  
 If τ(t) drops below the threshold, the system cannot maintain structured symbolic persistence.
 
+
+<!-- ENT-UPDATE-2026-12-13:WIKI-038:BEGIN -->
+> **Update — 13 December 2026.** A1 is the hypothesis as written on this historical page. “If and only if” asserts both necessity and sufficiency at the stated time. Later formulations concerning prior attainment or necessary conditions are distinct claims, not retroactive replacements for this wording. A structural proxy does not by itself establish consciousness. [Threshold logic and scope](https://emergent-necessity.org/paper-status.html#WEB-004).
+<!-- ENT-UPDATE-2026-12-13:WIKI-038:END -->
+
+
 ---
 
 ## 🧮 Axiom A2: Coherence Definition
@@ -26,6 +38,12 @@ Where:
 
 This defines **τ(t)** as a **structure-to-cost ratio** — more order for less cost = higher τ.
 
+
+<!-- ENT-UPDATE-2026-12-13:WIKI-039:BEGIN -->
+> **Update — 13 December 2026.** Specify the entropy-difference sign convention, estimator, cost definition, units and admissible denominator. An informational cost and a metabolic energy are not interchangeable without a defined measurement map. This formula has no established conversion to the other τ instruments or their cutoffs. [Measurement definitions](https://emergent-necessity.org/paper-status.html#WEB-003).
+<!-- ENT-UPDATE-2026-12-13:WIKI-039:END -->
+
+
 ---
 
 ## ♻️ Axiom A3: Quality Index
@@ -35,6 +53,12 @@ This defines **τ(t)** as a **structure-to-cost ratio** — more order for less 
 > κ₍R₎ᵉᶠᶠ defines the system’s internal coherence quality.
 
 κ₍R₎ᵉᶠᶠ is derived from symbolic loops, persistence, and recursive integrity over time.
+
+
+<!-- ENT-UPDATE-2026-12-13:WIKI-040:BEGIN -->
+> **Update — 13 December 2026.** A product or temporal average of recursion measures is a distinct instrument from τ/τ_c. A moving average alone does not demonstrate a hysteresis loop or continuous residence above a threshold; those require specified path-dependent tests. [κ and SCQ definitions](https://emergent-necessity.org/paper-status.html#WEB-005).
+<!-- ENT-UPDATE-2026-12-13:WIKI-040:END -->
+
 
 ---
 
