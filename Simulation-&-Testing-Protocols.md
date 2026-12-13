@@ -1,3 +1,9 @@
+
+
+<!-- ENT-UPDATE-2026-12-13:WIKI-015:BEGIN -->
+> **Current status — 13 December 2026.** Historical wording below is retained with dated corrections and qualifications. Consult the [current correction record](https://emergent-necessity.org/corrections.html), the [page-specific explanation](https://emergent-necessity.org/paper-status.html#WEB-010), and the [machine-readable claim register](https://emergent-necessity.org/ent-claims.json) before treating a numerical value, definition or validation statement as current. The notices distinguish corrected calculations, unresolved definitions and unverified evidence; they do not supply a new calibration.
+<!-- ENT-UPDATE-2026-12-13:WIKI-015:END -->
+
 # 🧪 Simulation & Testing Protocols
 
 This page outlines the primary ways Emergent Necessity Theory (ENT) can be tested, validated, and falsified using symbolic, biological, and AI systems.
@@ -10,6 +16,12 @@ This page outlines the primary ways Emergent Necessity Theory (ENT) can be teste
 - Tracks symbolic drift and recursive hysteresis κ₍R₎ᵉᶠᶠ over time
 - Computes SCQ and τ(t) in real time from logged symbolic structures
 
+
+<!-- ENT-UPDATE-2026-12-13:WIKI-060:BEGIN -->
+> **Update — 13 December 2026.** Read these as intended logging capabilities unless a specific implementation and run record are supplied. A generic repository link is not evidence that every listed observable has been computed from independent data. [Artifact availability](https://emergent-necessity.org/paper-status.html#WEB-010).
+<!-- ENT-UPDATE-2026-12-13:WIKI-060:END -->
+
+
 ---
 
 ## 🧠 Biological Testing (EEG / fMRI)
@@ -17,6 +29,12 @@ This page outlines the primary ways Emergent Necessity Theory (ENT) can be teste
 - **EEG Phase Collapse**: Measures τ_c crossing via entropy collapse + phase-locking
 - **Sleep State Shifts**: REM → NREM → Anesthesia transitions show τ(t) dynamics
 - **Psychedelic States**: Symbolic integration patterns under psilocybin show increased τ drift
+
+
+<!-- ENT-UPDATE-2026-12-13:WIKI-061:BEGIN -->
+> **Update — 13 December 2026.** These are proposed biological testing directions. The page does not supply an ENT analysis demonstrating the stated transitions or drift effects. Independent event labels, measurement definitions, data and uncertainty are required before reporting them as calibrated ENT results. [Evidence requirements](https://emergent-necessity.org/paper-status.html#WEB-009).
+<!-- ENT-UPDATE-2026-12-13:WIKI-061:END -->
+
 
 ---
 
@@ -37,9 +55,21 @@ This page outlines the primary ways Emergent Necessity Theory (ENT) can be teste
 | Tₚ | Memory logs | Sliding window for symbolic survival time |
 | SCQ | AI & neural | Conditional emergence indicator (only if τ > τ_c) |
 
+
+<!-- ENT-UPDATE-2026-12-13:WIKI-062:BEGIN -->
+> **Update — 13 December 2026.** This table’s strict τ > τ_c gate differs at equality from the ≥ gate used elsewhere. Record the chosen boundary convention, measurement window and endpoint before testing. Averaging recursive values does not itself establish hysteresis. [Threshold logic and scope](https://emergent-necessity.org/paper-status.html#WEB-004); [κ and SCQ definitions](https://emergent-necessity.org/paper-status.html#WEB-005).
+<!-- ENT-UPDATE-2026-12-13:WIKI-062:END -->
+
+
 ---
 
 [Main Simulation Data in Repo](https://github.com/MUESdummy/Emergent-Necessity-Theory-ENT-/tree/a33ef67d9ac5b41c6ef3d30ecaa0e5fdab55f490/Simulationa)
+
+
+<!-- ENT-UPDATE-2026-12-13:WIKI-063:BEGIN -->
+> **Update — 13 December 2026.** The repository link includes source-specific synthetic constructions. It does not establish that every listed biological or AI experiment has accessible observations or completed outputs. The correction register distinguishes executable calculations, missing artifacts and unverified empirical claims. [Artifact availability](https://emergent-necessity.org/paper-status.html#WEB-010); [Evidence requirements](https://emergent-necessity.org/paper-status.html#WEB-009).
+<!-- ENT-UPDATE-2026-12-13:WIKI-063:END -->
+
 
 ---
 
@@ -50,6 +80,12 @@ ENT fails if:
 - Emergence occurs *below* τ_c (in any domain)
 - κ₍R₎ᵉᶠᶠ fails to rise with recursion in symbolic systems
 - Systems reach SCQ > 0 while symbolic persistence is zero
+
+
+<!-- ENT-UPDATE-2026-12-13:WIKI-064:BEGIN -->
+> **Update — 13 December 2026.** A falsifier must fix the same system, measurement definition, independently observed event, history and time window. Necessity, sufficiency, prior threshold attainment and continued maintenance are different hypotheses. The December 3 qualifications remain applicable; a late score below the cutoff does not by itself refute a claim about prior attainment. [Threshold logic and scope](https://emergent-necessity.org/paper-status.html#WEB-004).
+<!-- ENT-UPDATE-2026-12-13:WIKI-064:END -->
+
 
 ---
 
