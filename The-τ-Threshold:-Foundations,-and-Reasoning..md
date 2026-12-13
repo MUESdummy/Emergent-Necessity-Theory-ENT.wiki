@@ -1,4 +1,10 @@
 
+
+<!-- ENT-UPDATE-2026-12-13:WIKI-016:BEGIN -->
+> **Current status — 13 December 2026.** Historical wording below is retained with dated corrections and qualifications. Consult the [current correction record](https://emergent-necessity.org/corrections.html), the [page-specific explanation](https://emergent-necessity.org/paper-status.html#WEB-003), and the [machine-readable claim register](https://emergent-necessity.org/ent-claims.json) before treating a numerical value, definition or validation statement as current. The notices distinguish corrected calculations, unresolved definitions and unverified evidence; they do not supply a new calibration.
+<!-- ENT-UPDATE-2026-12-13:WIKI-016:END -->
+
+
 ### *Foundations, Axioms, and Clarifications*
 
 ---
@@ -62,6 +68,12 @@ These are not assumed to be absolute truths—just a minimal viable set that mak
 
 _When τ reaches or exceeds a critical threshold (denoted `τ_c`), **new structure must emerge** or existing structure must stabilize._
 
+
+<!-- ENT-UPDATE-2026-12-13:WIKI-048:BEGIN -->
+> **Update — 13 December 2026.** This page defines τ = (I − H)/S. Its variables, estimator, complexity scaling and units require specification; no established conversion identifies this expression with ΔS_syn/E_syn, the K84 instrument, or the quantum objective. [Measurement definitions](https://emergent-necessity.org/paper-status.html#WEB-003).
+<!-- ENT-UPDATE-2026-12-13:WIKI-048:END -->
+
+
 ---
 
 ## 4. 🔬 Why a Threshold, Mathematically?
@@ -103,6 +115,12 @@ _ENT simulations suggest different τ_c values depending on domain:_
 
 These are **provisional**. They reflect simulation outputs, not metaphysical constants.
 
+
+<!-- ENT-UPDATE-2026-12-13:WIKI-049:BEGIN -->
+> **Update — 13 December 2026.** The neural 1.46, LLM 1.8, quantum 1.5 and social 2.1 values are retained as this page’s provisional table. Other pages use neural approximately 0.5 and AI approximately 0.6 under different or unresolved definitions. No common calibration or validated conversion was demonstrated; the tables cannot be merged merely by replacing digits. [Measurement definitions](https://emergent-necessity.org/paper-status.html#WEB-003).
+<!-- ENT-UPDATE-2026-12-13:WIKI-049:END -->
+
+
 > ENT is built to evolve. Every `τ_c` is testable, revisable, and tied to structural behaviors—not ideology.
 
 ---
@@ -118,6 +136,12 @@ These are **provisional**. They reflect simulation outputs, not metaphysical con
 - Some systems may not follow threshold behavior at all.  
   _ENT is not universal—it’s applicable only to *recursive symbolic systems*._
 
+
+<!-- ENT-UPDATE-2026-12-13:WIKI-050:BEGIN -->
+> **Update — 13 December 2026.** The recursive-symbolic scope stated here is narrower than some other ENT formulations. Tests must use the scope and endpoint of the specific version being evaluated; this restriction cannot retroactively exempt broader historical claims. [Threshold logic and scope](https://emergent-necessity.org/paper-status.html#WEB-004).
+<!-- ENT-UPDATE-2026-12-13:WIKI-050:END -->
+
+
 ---
 
 ## 8. 🔗 Learn More
@@ -125,7 +149,7 @@ These are **provisional**. They reflect simulation outputs, not metaphysical con
 - 📘 [A Guide to ENT](https://github.com/MUESdummy/Emergent-Necessity-Theory-ENT-/wiki/A-Guide-to-ENT-(Emergent-Necessity-Theory))
 - 📐 [ENT Core Metrics](https://github.com/MUESdummy/Emergent-Necessity-Theory-ENT-/wiki/ENT-Core-Metrics#ent-core-metrics--structural-coherence-%CF%84-and-recursion-thresholds)
 - 🧮 [Simulation Report](https://github.com/MUESdummy/Emergent-Necessity-Theory-ENT-/tree/f6b667e99ac803876290622dd2afa0b9f91215ae/Simulationa)
-- 📄 [Full Paper](https://zenodo.org/records/16409084?token=eyJhbGciOiJIUzUxMiJ9.eyJpZCI6IjA3NjIxMGQzLWQ1YjktNDU5NS1iZTU0LWNlNTA2MmVkNzY0NyIsImRhdGEiOnt9LCJyYW5kb20iOiI5MjM5ZTFhY2VkNDNkYmIxZTdmNGZhYWM3MDk5Zjk1MyJ9.d0fq9jj9DquUEcC09lGUDdlgy4kPJJYuWTXQ4uU47YtHG3OHf2ekRV9wruE1g3ztPu_U3brnp6EcwcO2eZlpjg6)
+- 📄 [Full Paper](https://zenodo.org/records/16409084)
 
 ---
 
