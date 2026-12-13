@@ -1,3 +1,9 @@
+
+
+<!-- ENT-UPDATE-2026-12-13:WIKI-010:BEGIN -->
+> **Current status — 13 December 2026.** Historical wording below is retained with dated corrections and qualifications. Consult the [current correction record](https://emergent-necessity.org/corrections.html), the [page-specific explanation](https://emergent-necessity.org/paper-status.html#WEB-006), and the [machine-readable claim register](https://emergent-necessity.org/ent-claims.json) before treating a numerical value, definition or validation statement as current. The notices distinguish corrected calculations, unresolved definitions and unverified evidence; they do not supply a new calibration.
+<!-- ENT-UPDATE-2026-12-13:WIKI-010:END -->
+
 >_A threshold-based framework for structural emergence grounded in coherence dynamics — testable, simulation-derived, and cross-domain._<
 
 
@@ -5,7 +11,7 @@ Emergent Necessity Theory (ENT) is a _coherence-based framework_ that models str
 
 _Broader adoption faces challenges common to cross-disciplinary frameworks: institutional barriers between physics/neuroscience/AI communities, funding mechanisms favoring established paradigms, and technical hurdles in coordinating validation across domains. ENT's technology-ready predictions offer measurable pathways to overcome these through collaborative verification._
 
-* [**An Emergent Necessity**: _Structural Coherence Thresholds Across Neural, Symbolic, and Physical Domains_](https://zenodo.org/records/16409084?token=eyJhbGciOiJIUzUxMiJ9.eyJpZCI6IjA3NjIxMGQzLWQ1YjktNDU5NS1iZTU0LWNlNTA2MmVkNzY0NyIsImRhdGEiOnt9LCJyYW5kb20iOiI5MjM5ZTFhY2VkNDNkYmIxZTdmNGZhYWM3MDk5Zjk1MyJ9.d0fq9jj9DquUEcC09lGUDdlgy4kPJJYuWTXQ4uU47YtHG3OHf2ekRV9wruE1g3ztPu_U3brnp6EcwcO2eZlpjg)
+* [**An Emergent Necessity**: _Structural Coherence Thresholds Across Neural, Symbolic, and Physical Domains_](https://zenodo.org/records/16409084)
 
 * [AI Ethics (Structural Ethics Readiness Index SERI)](https://github.com/MUESdummy/SERI-ENT-Structural-Ethics/blob/94026dac23143f902b0b96bbf755ff81fac59de8/SERI%E2%80%94%20AI%20Ethics%20Framework%20(ENT).pdf)
 
@@ -45,6 +51,12 @@ _ENT frames emergence as constraint— not random, not free-form.. but shaped by
 
 Further, it defines the resilience ratio κ_R = τ / τ_c to quantify how far a system is beyond its emergence threshold. Stable systems often operate near κ_R ≈ 1.15–1.32 across domains. Thresholds are not treated as universal constants but as falsifiable, simulation-derived hypotheses _subject to refinement_.
 
+
+<!-- ENT-UPDATE-2026-12-13:WIKI-065:BEGIN -->
+> **Update — 13 December 2026.** The κ_R = τ/τ_c ratio is defined here, but the claim that stable systems across domains occupy 1.15–1.32 is not an independently established universal calibration. Keep this band separate from raw-τ cutoffs and from product/window κ scores. [Calibration and constraint status](https://emergent-necessity.org/paper-status.html#WEB-006); [κ and SCQ definitions](https://emergent-necessity.org/paper-status.html#WEB-005).
+<!-- ENT-UPDATE-2026-12-13:WIKI-065:END -->
+
+
 It does not imply that outcomes are prewritten— but once a pattern begins forming, the structure narrows what can follow. Whether a snowflake or a sentence, emergence follows the coherence already in place. , like a snowflake, a human thought, or even a civilization— the structure itself limits what can follow. Whether a snowflake or a sentence, emergence follows the coherence already in place.
     ENT studies these structural patterns, showing how complex outcomes “emerge” not out of randomness, but because they were the only real possibilities allowed by the system's structure.
 
@@ -81,6 +93,12 @@ ENT suggests that even thoughts, relationships, and histories may reflect deep r
 | **White Paper** | Executive overview & philosophical claim‑set | [`docs/ENT_White_Paper.pdf`](../raw/main/docs/ENT_White_Paper.pdf) |
 | **Yellow Paper** | Formal derivations, proofs, sensitivity analysis | [`docs/ENT_Yellow_Paper.pdf`](../raw/main/docs/ENT_Yellow_Paper.pdf) |
 
+
+
+<!-- ENT-UPDATE-2026-12-13:WIKI-066:BEGIN -->
+> **Update — 13 December 2026.** The named docs/ENT_Yellow_Paper.pdf artifact was not present in the reviewed repository snapshot. This is an availability finding about that path, not a claim that no private or separately named document exists. The link should not be represented as an accessible proof until the intended artifact is verified. [Artifact availability](https://emergent-necessity.org/paper-status.html#WEB-010).
+<!-- ENT-UPDATE-2026-12-13:WIKI-066:END -->
+
 ---
 
 
@@ -116,6 +134,12 @@ It’s designed to help people reflect — not to tell them who they are, but to
 2. **Data Symbiosis** Values of τ and θ̂ can be logged alongside MUES outputs, giving us an empirical stress‑test for ENT.  
 3. **Unified Schema** Both export to the same `ent‑mues‑event@1.0` JSON object (see `/spec/schema.json`).
 
+
+<!-- ENT-UPDATE-2026-12-13:WIKI-067:BEGIN -->
+> **Update — 13 December 2026.** The referenced /spec/schema.json artifact was not present in the reviewed snapshot. The common-schema/export claim remains unverified pending an identified schema and working implementation. [Artifact availability](https://emergent-necessity.org/paper-status.html#WEB-010).
+<!-- ENT-UPDATE-2026-12-13:WIKI-067:END -->
+
+
 ---
 
 ### 4. ENT vs The 9: A structural Audit of Modern Consciousness Theories
@@ -124,6 +148,12 @@ Comparing [‘ENT’ to multiple takes, from Holographic Principle, Active Infer
 ---
 
 ### 5.  Quick‑Start for Hackers
+
+
+<!-- ENT-UPDATE-2026-12-13:WIKI-068:BEGIN -->
+> **Update — 13 December 2026.** The historical commands below contain an organization placeholder and package instructions not supported by the reviewed repository snapshot. They are not a verified runnable quickstart. No substitute repository or commands are inferred here. [Artifact availability](https://emergent-necessity.org/paper-status.html#WEB-010).
+<!-- ENT-UPDATE-2026-12-13:WIKI-068:END -->
+
 ```bash
 # clone & bootstrap
 git clone https://github.com/<org>/Emergent-Necessity-Theory.git
