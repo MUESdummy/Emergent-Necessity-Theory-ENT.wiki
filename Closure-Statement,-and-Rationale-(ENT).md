@@ -1,3 +1,9 @@
+
+
+<!-- ENT-UPDATE-2026-12-13:WIKI-003:BEGIN -->
+> **Current status — 13 December 2026.** Historical wording below is retained with dated corrections and qualifications. Consult the [current correction record](https://emergent-necessity.org/corrections.html), the [page-specific explanation](https://emergent-necessity.org/paper-status.html#WEB-005), and the [machine-readable claim register](https://emergent-necessity.org/ent-claims.json) before treating a numerical value, definition or validation statement as current. The notices distinguish corrected calculations, unresolved definitions and unverified evidence; they do not supply a new calibration.
+<!-- ENT-UPDATE-2026-12-13:WIKI-003:END -->
+
 # Page 21 —
 ## _Structural Rationale_ 
 
@@ -33,6 +39,12 @@ It proposed structural metrics for mapping necessity within recursive systems:
 - **ΔS_sym** — symbolic entropy; mismatch between self-representation and behavior  
 - **AEFL + Drift Logs** — empirical tools for observing symbolic disintegration
 
+
+<!-- ENT-UPDATE-2026-12-13:WIKI-069:BEGIN -->
+> **Update — 13 December 2026.** The κR wording here describes increasing strain. Other pages use κ_R = τ/τ_c as a resilience margin. Their direction and definitions differ, so a rising value cannot be given one universal interpretation without a source-specific measurement map. [κ and SCQ definitions](https://emergent-necessity.org/paper-status.html#WEB-005).
+<!-- ENT-UPDATE-2026-12-13:WIKI-069:END -->
+
+
 These do not assert meaning.  
 They attempt to **measure the cost of incoherence** before it breaks the system.
 
@@ -53,6 +65,12 @@ Validation methods include:
 
 All documentation and logs are open.  
 If the model fails under scrutiny or data stress— it should be discarded.
+
+
+<!-- ENT-UPDATE-2026-12-13:WIKI-070:BEGIN -->
+> **Update — 13 December 2026.** The statement that all logs are open is not established by the inspected links and repository inventory. Some named artifacts are absent or placeholders. Identify and verify each relevant log or run archive before describing a result as reproducible. [Artifact availability](https://emergent-necessity.org/paper-status.html#WEB-010).
+<!-- ENT-UPDATE-2026-12-13:WIKI-070:END -->
+
 
 ---
 
