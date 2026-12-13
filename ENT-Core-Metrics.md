@@ -1,3 +1,9 @@
+
+
+<!-- ENT-UPDATE-2026-12-13:WIKI-005:BEGIN -->
+> **Current status — 13 December 2026.** Historical wording below is retained with dated corrections and qualifications. Consult the [current correction record](https://emergent-necessity.org/corrections.html), the [page-specific explanation](https://emergent-necessity.org/paper-status.html#WEB-005), and the [machine-readable claim register](https://emergent-necessity.org/ent-claims.json) before treating a numerical value, definition or validation statement as current. The notices distinguish corrected calculations, unresolved definitions and unverified evidence; they do not supply a new calibration.
+<!-- ENT-UPDATE-2026-12-13:WIKI-005:END -->
+
 # ENT Core Metrics – _Structural Coherence, τ(t), and Recursion Thresholds_
 
 This page outlines the formal symbolic and structural variables defined in Emergent Necessity Theory (ENT).  
@@ -15,6 +21,12 @@ These metrics provide a testable model for coherence-based emergence across neur
 
   Measures the amount of ordered symbolic information relative to its maintenance cost.
 
+
+<!-- ENT-UPDATE-2026-12-13:WIKI-041:BEGIN -->
+> **Update — 13 December 2026.** This page uses ΔS_syn/E_syn. Its sign, units, estimator and cost normalization must be specified. An entropy-to-energy ratio is not automatically dimensionless, and no established conversion identifies it with every other ENT τ definition. [Measurement definitions](https://emergent-necessity.org/paper-status.html#WEB-003).
+<!-- ENT-UPDATE-2026-12-13:WIKI-041:END -->
+
+
 - **κ₍R₎ᵉᶠᶠ** — recursive hysteresis-corrected structure  
   Averaged value of recursive symbolic integrity over time (Δ).
 
@@ -26,6 +38,12 @@ These metrics provide a testable model for coherence-based emergence across neur
 
   A gated expression that activates only above the coherence threshold τ_c.
 
+
+<!-- ENT-UPDATE-2026-12-13:WIKI-042:BEGIN -->
+> **Update — 13 December 2026.** Window-averaged recursive products, instantaneous τ/τ_c, load/capacity measures and hysteresis are separate observables. A gate does not validate the underlying threshold or make SCQ a consciousness measurement. A score bounded by 1 requires explicit factor bounds or a separately documented normalization. [κ and SCQ definitions](https://emergent-necessity.org/paper-status.html#WEB-005); [Threshold logic and scope](https://emergent-necessity.org/paper-status.html#WEB-004).
+<!-- ENT-UPDATE-2026-12-13:WIKI-042:END -->
+
+
 - **νₛ(t)** — symbolic recursion rate  
   Number of structural recursions per unit time (Hz or symbolic loops/sec).
 
@@ -34,6 +52,12 @@ These metrics provide a testable model for coherence-based emergence across neur
 
 - **Tₚ(t)** — symbolic memory persistence  
   Half-life or average duration a symbolic loop remains active.
+
+
+<!-- ENT-UPDATE-2026-12-13:WIKI-043:BEGIN -->
+> **Update — 13 December 2026.** Mean lifetime and half-life are different quantities. For an exponential survival law, mean lifetime = half-life/ln(2). State which is measured before applying reference scales or comparing datasets. [Persistence and gating conventions](https://emergent-necessity.org/paper-status.html#EMP-009); [κ and SCQ definitions](https://emergent-necessity.org/paper-status.html#WEB-005).
+<!-- ENT-UPDATE-2026-12-13:WIKI-043:END -->
+
 
 - **Eₛᵧₙ** — syntactic energy  
   Informational or metabolic cost required to maintain symbolic coherence.
@@ -63,6 +87,12 @@ Mapping T, V×, and Esyn to Neurophysiological
 Coherence. 
 
 
+<!-- ENT-UPDATE-2026-12-13:WIKI-044:BEGIN -->
+> **Update — 13 December 2026.** The cited papers propose reference scales and calibration procedures; they do not establish a completed empirical calibration. Using the Part 1 table’s printed inputs, κ_inst is 0.008 for its “GPT-4 (stateless)” row, not 0.08, and 13.5 for its “MUES AEFL” row, not 4.05. These are illustrative arithmetic corrections, not measured capabilities or consciousness rankings. [Illustrative table arithmetic](https://emergent-necessity.org/paper-status.html#EMP-007); [Calibration-paper status](https://emergent-necessity.org/paper-status.html#EMP-014).
+<!-- ENT-UPDATE-2026-12-13:WIKI-044:END -->
+
+
+
 ---
 
 
@@ -89,6 +119,12 @@ In the end, ENT will stand or fall based on the coherence of its logic—not the
 
 
 _Last updated: July 2025 – Metrics validated in Part 1 + 2 of the ENT Papers_# ENT Core Metrics – Structural Coherence, τ(t), and Recursion Thresholds
+
+
+<!-- ENT-UPDATE-2026-12-13:WIKI-045:BEGIN -->
+> **Update — 13 December 2026.** The July “Metrics validated” wording is not supported as a completed empirical validation by the cited Part 1 and Part 2 documents. Their current status is proposed definitions and calibration methods, with the source-specific arithmetic corrections above. [Calibration-paper status](https://emergent-necessity.org/paper-status.html#EMP-014); [Evidence requirements](https://emergent-necessity.org/paper-status.html#WEB-009).
+<!-- ENT-UPDATE-2026-12-13:WIKI-045:END -->
+
 
 ---
 
