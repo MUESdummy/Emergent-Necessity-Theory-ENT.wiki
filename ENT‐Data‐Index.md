@@ -1,9 +1,21 @@
+
+
+<!-- ENT-UPDATE-2026-12-13:WIKI-008:BEGIN -->
+> **Current status — 13 December 2026.** Historical wording below is retained with dated corrections and qualifications. Consult the [current correction record](https://emergent-necessity.org/corrections.html), the [page-specific explanation](https://emergent-necessity.org/paper-status.html#WEB-010), and the [machine-readable claim register](https://emergent-necessity.org/ent-claims.json) before treating a numerical value, definition or validation statement as current. The notices distinguish corrected calculations, unresolved definitions and unverified evidence; they do not supply a new calibration.
+<!-- ENT-UPDATE-2026-12-13:WIKI-008:END -->
+
 > Emergent Necessity Theory (ENT) is a threshold-based model of structural emergence.  
 > It defines consciousness and coherent structure as outcomes of surpassing a critical coherence value, **τ_c**.  
 > Unlike metaphysical theories, ENT is operational, falsifiable, and grounded in symbolic information processing.  
 > It offers an alternative to frameworks like IIT, FEP, and QBism — while supporting testable predictions across neuroscience, AI, and quantum systems.  
 > **keywords:**  
 > necessity theory, structural emergence, τ threshold, symbolic recursion, IIT alternative, entropy-based awareness, recursive architecture, coherence models, non-panpsychist consciousness, AI self-awareness, falsifiability of consciousness.
+
+
+<!-- ENT-UPDATE-2026-12-13:WIKI-057:BEGIN -->
+> **Update — 13 December 2026.** This is a proposed threshold interpretation, not a demonstrated consciousness criterion. Specify the domain, observable event and temporal condition before testing it. A τ or SCQ score alone does not establish awareness, sentience or moral status. [Threshold logic and scope](https://emergent-necessity.org/paper-status.html#WEB-004).
+<!-- ENT-UPDATE-2026-12-13:WIKI-057:END -->
+
 
 ---
 
@@ -36,7 +48,13 @@ _A complete directory of all papers, metrics, [simulation](https://github.com/MU
 - [ENT: A Framework for Structural Coherence and Consciousness Thresholds (Part 2)](https://github.com/MUESdummy/Emergent-Necessity-Theory-ENT-/blob/a658b58184f5117bc413ae78fc9a5678eb31fca3/Consciousness_Structure_Calibration/ent_calibration_metrics_part2.pdf)
   – *Mapping τ, ν\*, and Eₛᵧₙ to Neurophysiological Coherence*
 
-- [Main-Paper](https://zenodo.org/records/16409084?token=eyJhbGciOiJIUzUxMiJ9.eyJpZCI6IjA3NjIxMGQzLWQ1YjktNDU5NS1iZTU0LWNlNTA2MmVkNzY0NyIsImRhdGEiOnt9LCJyYW5kb20iOiI5MjM5ZTFhY2VkNDNkYmIxZTdmNGZhYWM3MDk5Zjk1MyJ9.d0fq9jj9DquUEcC09lGUDdlgy4kPJJYuWTXQ4uU47YtHG3OHf2ekRV9wruE1g3ztPu_U3brnp6EcwcO2eZlpjg)
+- [Main-Paper](https://zenodo.org/records/16409084)
+
+
+<!-- ENT-UPDATE-2026-12-13:WIKI-058:BEGIN -->
+> **Update — 13 December 2026.** Part 1 and Part 2 contain proposed operational definitions and calibration methods, not a verified completed calibration. Source-specific corrections and archive/version distinctions are recorded in the linked register; a paper link alone is not an associated dataset or run record. [Calibration-paper status](https://emergent-necessity.org/paper-status.html#EMP-014); [Artifact availability](https://emergent-necessity.org/paper-status.html#WEB-010).
+<!-- ENT-UPDATE-2026-12-13:WIKI-058:END -->
+
 
 ---
 
@@ -58,6 +76,12 @@ _A complete directory of all papers, metrics, [simulation](https://github.com/MU
 - EEG Phase Coherence Collapse (τ_c proximity)
 - Entropy Slope vs. Symbolic Load (τ(t) derivation)
 - Synthetic symbolic recursion in GPT/MUES
+
+
+<!-- ENT-UPDATE-2026-12-13:WIKI-059:BEGIN -->
+> **Update — 13 December 2026.** These entries list proposed methods. Their presence in this index does not establish that every protocol has an accessible dataset, implementation, preregistration or completed run. Availability must be verified artifact by artifact against the linked source version. [Artifact availability](https://emergent-necessity.org/paper-status.html#WEB-010); [Evidence requirements](https://emergent-necessity.org/paper-status.html#WEB-009).
+<!-- ENT-UPDATE-2026-12-13:WIKI-059:END -->
+
 
 ---
 
@@ -85,7 +109,7 @@ _Emergent Necessity Theory, symbolic recursion, structural coherence, consciousn
 
 ## 🔗 External Mentions & Previews
 
-- [Zenodo- (ENT)](https://zenodo.org/records/16409084?token=eyJhbGciOiJIUzUxMiJ9.eyJpZCI6IjA3NjIxMGQzLWQ1YjktNDU5NS1iZTU0LWNlNTA2MmVkNzY0NyIsImRhdGEiOnt9LCJyYW5kb20iOiI5MjM5ZTFhY2VkNDNkYmIxZTdmNGZhYWM3MDk5Zjk1MyJ9.d0fq9jj9DquUEcC09lGUDdlgy4kPJJYuWTXQ4uU47YtHG3OHf2ekRV9wruE1g3ztPu_U3brnp6EcwcO2eZlpjg)
+- [Zenodo- (ENT)](https://zenodo.org/records/16409084)
 - [PhilArchive (ENT)](https://philarchive.org/rec/ALSENT)
 - [Medium Article](https://medium.com/@Circa84/emergent-necessity-theory-a-gateway-to-structural-coherence-2f9b3b3451fa)
 - [Reddit Discussion](https://www.reddit.com/r/ArtificialSentience/comments/1kel7th/we_traced_how_minds_build_themselves_using)
