@@ -1,3 +1,9 @@
+
+
+<!-- ENT-UPDATE-2026-12-13:WIKI-021:BEGIN -->
+<blockquote dir="rtl"><p><strong>تصنيف النص — 13 ديسمبر 2026.</strong> هذا النص تأمل فلسفي؛ لا يقدّم معايرة تجريبية لقيم τ_c. تُعرض حالة الادعاءات العلمية في <a href="https://emergent-necessity.org/corrections.html">سجل التصحيحات</a> و<a href="https://emergent-necessity.org/ent-claims.json">السجل القابل للقراءة آلياً</a>.</p></blockquote>
+<!-- ENT-UPDATE-2026-12-13:WIKI-021:END -->
+
 <div dir="rtl">
 
 ### `عن المعرفة والتقدّم، والمخاطر التي تظهر حين ننسى التفكير في ما يجعل شيئًا ما... صالحًا، أو مقبولًا، أو "منطقيًا".`
