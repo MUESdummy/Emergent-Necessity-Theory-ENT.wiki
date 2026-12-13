@@ -1,3 +1,9 @@
+
+
+<!-- ENT-UPDATE-2026-12-13:WIKI-009:BEGIN -->
+> **Current status — 13 December 2026.** Historical wording below is retained with dated corrections and qualifications. Consult the [current correction record](https://emergent-necessity.org/corrections.html), the [page-specific explanation](https://emergent-necessity.org/paper-status.html#WEB-004), and the [machine-readable claim register](https://emergent-necessity.org/ent-claims.json) before treating a numerical value, definition or validation statement as current. The notices distinguish corrected calculations, unresolved definitions and unverified evidence; they do not supply a new calibration.
+<!-- ENT-UPDATE-2026-12-13:WIKI-009:END -->
+
 ![IMG_5044](https://github.com/user-attachments/assets/0b7aacd1-e5bf-466d-b5dc-f2891cd11b50)_`Grounded by equilibrium. Structure before time.`_  
 
 # **🜁** Welcome to the ENT Wiki
@@ -42,6 +48,12 @@ $$
 \tau(t) \geq \tau_c
 $$
 
+
+<!-- ENT-UPDATE-2026-12-13:WIKI-074:BEGIN -->
+> **Update — 13 December 2026.** This biconditional is the hypothesis as stated in this version. Necessity, sufficiency and historical attainment must be tested separately with a fixed event and time window. It does not establish subjective awareness or sentience. [Threshold logic and scope](https://emergent-necessity.org/paper-status.html#WEB-004).
+<!-- ENT-UPDATE-2026-12-13:WIKI-074:END -->
+
+
 ---
 
 ### **Axiom A2 — Coherence Definition**
@@ -50,6 +62,12 @@ $$
 $$
 
 *Entropy differential divided by symbolic energy cost.*
+
+
+<!-- ENT-UPDATE-2026-12-13:WIKI-075:BEGIN -->
+> **Update — 13 December 2026.** Specify the entropy sign, cost units, estimator and admissible denominator. The displayed formula has no established conversion to all other ENT τ instruments. [Measurement definitions](https://emergent-necessity.org/paper-status.html#WEB-003).
+<!-- ENT-UPDATE-2026-12-13:WIKI-075:END -->
+
 
 ---
 
@@ -81,6 +99,12 @@ The **operational metrics** below translate the axioms into directly computable 
 - $\eta_c(t)$: Normalized mutual-information coherence  
 - $T_p(t)$: Symbolic persistence (average token/structure lifespan)
 
+
+<!-- ENT-UPDATE-2026-12-13:WIKI-076:BEGIN -->
+> **Update — 13 December 2026.** The example value 1.5 does not establish a universal awareness cutoff. Different domain tables and instruments remain distinct until their measurement definitions and independent calibration are supplied. [Measurement definitions](https://emergent-necessity.org/paper-status.html#WEB-003); [Threshold logic and scope](https://emergent-necessity.org/paper-status.html#WEB-004).
+<!-- ENT-UPDATE-2026-12-13:WIKI-076:END -->
+
+
 ---
 
 ### **Derived metrics**
@@ -99,6 +123,12 @@ $$
 SCQ(t) = k_{\text{eff}} \, R(t) \times \mathbf{1}_{\tau \geq \tau_c}
 $$
 
+
+<!-- ENT-UPDATE-2026-12-13:WIKI-077:BEGIN -->
+> **Update — 13 December 2026.** The product and its temporal average are not identical to τ/τ_c. Their factors do not establish a [0,1] bound, and the average alone does not prove hysteresis or continuous threshold residence. State the integration window, boundary convention and reference-scale meaning. [κ and SCQ definitions](https://emergent-necessity.org/paper-status.html#WEB-005); [Persistence and gating conventions](https://emergent-necessity.org/paper-status.html#EMP-009).
+<!-- ENT-UPDATE-2026-12-13:WIKI-077:END -->
+
+
 ---
 
 ## Implementation & Simulation Domains
@@ -115,6 +145,12 @@ ENT has been applied and simulated in:
 - 🤝 **Quantum circuits** (QAOA): \(\tau\) rise predicts phase-coherence transitions  
 - 🧠 **EEG neural states**: \(\tau\) spikes match awakening from anesthesia  
 - 🖥 **Symbolic AI models**: Structural coherence predicts sustained reasoning stability
+
+
+<!-- ENT-UPDATE-2026-12-13:WIKI-078:BEGIN -->
+> **Update — 13 December 2026.** The reviewed sources include synthetic examples and proposed protocols. They do not independently establish all the empirical relationships asserted in this list. Source-specific observations, estimators and run outputs are required; repeated summaries or available external datasets are not completed ENT validation. [Evidence requirements](https://emergent-necessity.org/paper-status.html#WEB-009).
+<!-- ENT-UPDATE-2026-12-13:WIKI-078:END -->
+
 
 ---
 
@@ -134,6 +170,12 @@ ENT has been applied and [simulated in](https://github.com/MUESdummy/Emergent-Ne
 
 > [Explore simulation logs and code → ENT Data Index](https://github.com/MUESdummy/Emergent-Necessity-Theory-ENT-/wiki/ENT%E2%80%90Data%E2%80%90Index)
 
+
+<!-- ENT-UPDATE-2026-12-13:WIKI-079:BEGIN -->
+> **Update — 13 December 2026.** The reviewed sources include synthetic examples and proposed protocols. They do not independently establish all the empirical relationships asserted in this list. Source-specific observations, estimators and run outputs are required; repeated summaries or available external datasets are not completed ENT validation. [Evidence requirements](https://emergent-necessity.org/paper-status.html#WEB-009).
+<!-- ENT-UPDATE-2026-12-13:WIKI-079:END -->
+
+
 ---
 
 ### ⚖️ Falsifiability & Boundaries
@@ -143,6 +185,12 @@ ENT is designed to **fail if**:
 - Emergent coherence occurs with τ < τc  
 - τ decays below τc but structure persists  
 - Symbolic systems stabilize without recursive feedback
+
+
+<!-- ENT-UPDATE-2026-12-13:WIKI-080:BEGIN -->
+> **Update — 13 December 2026.** A falsifier must fix the same system, measurement definition, independently observed event, history and time window. Necessity, sufficiency, prior threshold attainment and continued maintenance are different hypotheses. The December 3 qualifications remain applicable; a late score below the cutoff does not by itself refute a claim about prior attainment. [Threshold logic and scope](https://emergent-necessity.org/paper-status.html#WEB-004).
+<!-- ENT-UPDATE-2026-12-13:WIKI-080:END -->
+
 
 It **does not claim**:
 
@@ -189,6 +237,12 @@ ENT works as a *threshold layer*—to detect, not dictate emergence.
 - 🔗 [Peer Review Paper](https://zenodo.org/records/16409084) 
 - 🔧 [MUES Engine GitHub](https://github.com/MUESdummy/MUES-Engine)
 
+
+<!-- ENT-UPDATE-2026-12-13:WIKI-081:BEGIN -->
+> **Update — 13 December 2026.** The archive link does not establish independent external peer review. No reviewing venue or review report was verified in this audit. [Peer-review status](https://emergent-necessity.org/paper-status.html#WEB-011).
+<!-- ENT-UPDATE-2026-12-13:WIKI-081:END -->
+
+
 ---
 
 
@@ -204,7 +258,7 @@ ENT works as a *threshold layer*—to detect, not dictate emergence.
 
 - 📊 [Visualizing Awareness Emergence in ENT](https://github.com/MUESdummy/Emergent-Necessity-Theory-ENT-/wiki/Visualizing-Awareness-Emergence-in-ENT)
 
-- 📑 [Unified Threshold Conditions for Emergence in Neural, Symbolic, and Physical Domains](https://zenodo.org/records/16409084?token=eyJhbGciOiJIUzUxMiJ9.eyJpZCI6IjA3NjIxMGQzLWQ1YjktNDU5NS1iZTU0LWNlNTA2MmVkNzY0NyIsImRhdGEiOnt9LCJyYW5kb20iOiI5MjM5ZTFhY2VkNDNkYmIxZTdmNGZhYWM3MDk5Zjk1MyJ9.d0fq9jj9DquUEcC09lGUDdlgy4kPJJYuWTXQ4uU47YtHG3OHf2ekRV9wruE1g3ztPu_U3brnp6EcwcO2eZlpjg)
+- 📑 [Unified Threshold Conditions for Emergence in Neural, Symbolic, and Physical Domains](https://zenodo.org/records/16409084)
 
 - 🧠 [ENT Core Metrics](https://github.com/MUESdummy/Emergent-Necessity-Theory-ENT-/wiki/ENT-Core-Metrics#ent-core-metrics--structural-coherence-%CF%84t-and-recursion-thresholds)
 
@@ -214,10 +268,16 @@ ENT works as a *threshold layer*—to detect, not dictate emergence.
 
 - 🇸🇦 [ENT عرض شامل باللغة العربية لنظرية](https://github.com/MUESdummy/Emergent-Necessity-Theory-ENT-/wiki/ENT%25E2%2580%2590Arabic%25E2%2580%2590Synthesis---%D9%86%D8%B8%D8%B1%D9%8A%D8%A9-%D8%A7%D9%84%D8%B6%D8%B1%D9%88%D8%B1%D8%A9-%D8%A7%D9%84%D9%86%D8%A7%D8%B4%D8%A6%D8%A9#-%D8%AC%D9%88%D9%87%D8%B1-%D8%A7%D9%84%D9%86%D8%B8%D8%B1%D9%8A%D8%A9)
 
-- 🌍 [External Mentions](https://zenodo.org/records/16409084?token=eyJhbGciOiJIUzUxMiJ9.eyJpZCI6IjA3NjIxMGQzLWQ1YjktNDU5NS1iZTU0LWNlNTA2MmVkNzY0NyIsImRhdGEiOnt9LCJyYW5kb20iOiI5MjM5ZTFhY2VkNDNkYmIxZTdmNGZhYWM3MDk5Zjk1MyJ9.d0fq9jj9DquUEcC09lGUDdlgy4kPJJYuWTXQ4uU47YtHG3OHf2ekRV9wruE1g3ztPu_U3brnp6EcwcO2eZlpjg) + [Citations](https://medium.com/@Circa84/an-emergent-necessity-a-universal-metric-bridging-physics-and-mind-7149e0bbd8d9)
+- 🌍 [External Mentions](https://zenodo.org/records/16409084) + [Citations](https://medium.com/@Circa84/an-emergent-necessity-a-universal-metric-bridging-physics-and-mind-7149e0bbd8d9)
 
 
 - ✏️ [Correction Log: τ_c Energy Anchor — From 2.18 TeV to 1.46 TeV](https://github.com/MUESdummy/Emergent-Necessity-Theory-ENT-/wiki/Correction-Log:-τ_c-Energy-Anchor—-From-2.18%E2%80%AFTeV-to-1.46%E2%80%AFTeV#-τ_c-energy-anchor--from-218tev-to-146tev)
+
+
+<!-- ENT-UPDATE-2026-12-13:WIKI-082:BEGIN -->
+> **Update — 13 December 2026.** The linked July page records a historical reinterpretation. Neither quoted TeV value is currently established as a physical ENT prediction; the current correction records the missing energy mapping and code-output inconsistency. [Numerical provenance](https://emergent-necessity.org/paper-status.html#WEB-001).
+<!-- ENT-UPDATE-2026-12-13:WIKI-082:END -->
+
 
 ***
 
