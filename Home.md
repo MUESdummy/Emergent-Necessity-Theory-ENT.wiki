@@ -1,6 +1,10 @@
 > **16 December 2026 · [Current ENT manuscript · K84 v4.8 on Zenodo](https://doi.org/10.5281/zenodo.17517075)**  
 > **Quantum integrity pause.** Historical quantum scores remain available for study. Please exclude them from claims of demonstrated phase transitions, hardware validation or predictive accuracy pending independent tests. [Evidence and corrections](https://emergent-necessity.org/corrections.html) · [K84 reading notes](https://emergent-necessity.org/paper-status.html#P-5ef9f38efb)
 
+> **Simulation evidence · 16 December 2026.** [Checked simulation results](https://emergent-necessity.org/simulations.html) · [Archive guide](https://emergent-necessity.org/archive-guide.html) · [Results in JSON](https://emergent-necessity.org/Simulationa/results.json)
+>
+> The checked runs and calculations do not establish a universal threshold. Use the [mathematical review](https://emergent-necessity.org/corrections.html#mathematical-review) to distinguish arithmetic corrections from open hypotheses.
+
 > **Axioms and measurement · 16 December 2026.** K84 §2 proposes four testable hypotheses. Historical formulations differ. Their equations, numerical anchors and failure rules remain on record. Each empirical test requires an independently defined outcome. A confirmed counterexample counts against every proposition that entails the failed claim. [Compare the original formulations](https://github.com/MUESdummy/Emergent-Necessity-Theory-ENT/blob/main/docs/integrity-2026-12-16/axioms.md) · [Mathematical conditions for agreement](https://github.com/MUESdummy/Emergent-Necessity-Theory-ENT/blob/main/docs/integrity-2026-12-16/axiom_tests.md).
 
 
