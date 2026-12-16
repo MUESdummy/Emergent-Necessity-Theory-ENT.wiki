@@ -1,7 +1,9 @@
+**16 December 2026 · [Current ENT manuscript · K84 v4.8 on Zenodo](https://doi.org/10.5281/zenodo.17517075)**  
+Quantum validation remains paused. [Evidence and conditions for review](https://emergent-necessity.org/corrections.html) · [المخطوطة المرجعية](https://doi.org/10.5281/zenodo.17517075) · تعليق الاستدلال بالنتائج الكمومية مؤقتًا.
 
 
 <!-- ENT-UPDATE-2026-12-13:WIKI-023:BEGIN -->
-> **Current status — 13 December 2026.** [Corrections and current status](https://emergent-necessity.org/corrections.html) · [Source-specific explanations](https://emergent-necessity.org/paper-status.html) · [Machine-readable register](https://emergent-necessity.org/ent-claims.json).
+> **Earlier record — 13 December 2026.** [Corrections and current status](https://emergent-necessity.org/corrections.html) · [Source-specific explanations](https://emergent-necessity.org/paper-status.html) · [Machine-readable register](https://emergent-necessity.org/ent-claims.json).
 <!-- ENT-UPDATE-2026-12-13:WIKI-023:END -->
 
 `
