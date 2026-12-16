@@ -1,6 +1,8 @@
 > **16 December 2026 · [Current ENT manuscript · K84 v4.8 on Zenodo](https://doi.org/10.5281/zenodo.17517075)**  
 > **Quantum integrity pause.** Historical quantum scores remain available for study. Please exclude them from claims of demonstrated phase transitions, hardware validation or predictive accuracy pending independent tests. [Evidence and corrections](https://emergent-necessity.org/corrections.html) · [K84 reading notes](https://emergent-necessity.org/paper-status.html#P-5ef9f38efb)
 
+> **Axioms and measurement · 16 December 2026.** The three wiki axioms and the four K84 hypotheses differ. Wiki A1 includes a same-time equivalence. K84 §2 A1 concerns prior attainment and §3.3 gives a stronger test. A2 uses different denominators. Wiki A3 defines quality while K84 A3 predicts reorganization. Cite the source and section with each claim. [Compare the original formulations](https://github.com/MUESdummy/Emergent-Necessity-Theory-ENT/blob/main/docs/integrity-2026-12-16/axioms.md) · [Mathematical conditions for agreement](https://github.com/MUESdummy/Emergent-Necessity-Theory-ENT/blob/main/docs/integrity-2026-12-16/axiom_tests.md).
+
 
 
 <!-- ENT-UPDATE-2026-12-13:WIKI-011:BEGIN -->
