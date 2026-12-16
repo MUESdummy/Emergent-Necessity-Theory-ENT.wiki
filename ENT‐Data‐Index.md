@@ -1,3 +1,6 @@
+> **16 December 2026 · [Current ENT manuscript · K84 v4.8 on Zenodo](https://doi.org/10.5281/zenodo.17517075)**  
+> **Quantum integrity pause.** Historical quantum scores remain available for study. Please exclude them from claims of demonstrated phase transitions, hardware validation or predictive accuracy pending independent tests. [Evidence and corrections](https://emergent-necessity.org/corrections.html) · [K84 reading notes](https://emergent-necessity.org/paper-status.html#P-5ef9f38efb)
+
 
 
 <!-- ENT-UPDATE-2026-12-13:WIKI-008:BEGIN -->
@@ -48,7 +51,8 @@ _A complete directory of all papers, metrics, [simulation](https://github.com/MU
 - [ENT: A Framework for Structural Coherence and Consciousness Thresholds (Part 2)](https://github.com/MUESdummy/Emergent-Necessity-Theory-ENT-/blob/a658b58184f5117bc413ae78fc9a5678eb31fca3/Consciousness_Structure_Calibration/ent_calibration_metrics_part2.pdf)
   – *Mapping τ, ν\*, and Eₛᵧₙ to Neurophysiological Coherence*
 
-- [Main-Paper](https://zenodo.org/records/16409084)
+- ~~[Main-Paper](https://zenodo.org/records/16409084)~~ — archived Unity v4.  
+  [Current ENT manuscript · K84 v4.8 on Zenodo](https://doi.org/10.5281/zenodo.17517075)
 
 
 <!-- ENT-UPDATE-2026-12-13:WIKI-058:BEGIN -->
@@ -109,7 +113,8 @@ _Emergent Necessity Theory, symbolic recursion, structural coherence, consciousn
 
 ## 🔗 External Mentions & Previews
 
-- [Zenodo- (ENT)](https://zenodo.org/records/16409084)
+- ~~[Zenodo- (ENT)](https://zenodo.org/records/16409084)~~ — archived Unity v4.  
+  [Current ENT manuscript · K84 v4.8 on Zenodo](https://doi.org/10.5281/zenodo.17517075)
 - [PhilArchive (ENT)](https://philarchive.org/rec/ALSENT)
 - [Medium Article](https://medium.com/@Circa84/emergent-necessity-theory-a-gateway-to-structural-coherence-2f9b3b3451fa)
 - [Reddit Discussion](https://www.reddit.com/r/ArtificialSentience/comments/1kel7th/we_traced_how_minds_build_themselves_using)
