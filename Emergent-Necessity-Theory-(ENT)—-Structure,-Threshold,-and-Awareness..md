@@ -1,3 +1,6 @@
+> **16 December 2026 · [Current ENT manuscript · K84 v4.8 on Zenodo](https://doi.org/10.5281/zenodo.17517075)**  
+> **Quantum integrity pause.** Historical quantum scores remain available for study. Please exclude them from claims of demonstrated phase transitions, hardware validation or predictive accuracy pending independent tests. [Evidence and corrections](https://emergent-necessity.org/corrections.html) · [K84 reading notes](https://emergent-necessity.org/paper-status.html#P-5ef9f38efb)
+
 
 
 <!-- ENT-UPDATE-2026-12-13:WIKI-009:BEGIN -->
@@ -142,7 +145,8 @@ ENT and Ethical Structurism are applied and **simulated** in symbolic AI framewo
 
 ENT has been applied and simulated in:
 
-- 🤝 **Quantum circuits** (QAOA): \(\tau\) rise predicts phase-coherence transitions  
+- ~~🤝 **Quantum circuits** (QAOA): \(\tau\) rise predicts phase-coherence transitions~~  
+  **Quantum integrity pause · 16 December 2026.** This prediction remains unverified. [Read the evidence](https://emergent-necessity.org/corrections.html#ENT-Q-001).
 - 🧠 **EEG neural states**: \(\tau\) spikes match awakening from anesthesia  
 - 🖥 **Symbolic AI models**: Structural coherence predicts sustained reasoning stability
 
@@ -163,7 +167,8 @@ ENT has been applied and simulated in:
 
 ENT has been applied and [simulated in](https://github.com/MUESdummy/Emergent-Necessity-Theory-ENT-/wiki/The-%CF%84-Threshold:-Foundations,-and-Reasoning.#6--what-is-%CF%84_c-where-is-it):
 
-- **Quantum circuits** (QAOA): τ rise predicts phase-coherence transitions  
+- ~~**Quantum circuits** (QAOA): τ rise predicts phase-coherence transitions~~  
+  **Quantum integrity pause · 16 December 2026.** This prediction remains unverified. [Read the evidence](https://emergent-necessity.org/corrections.html#ENT-Q-001).
 - **EEG neural states**: τ spikes match awakening from anesthesia  
 - **Symbolic [AI drift](https://github.com/MUESdummy/Emergent-Necessity-Theory-ENT-/blob/7bca6367a9ec21d1d62d618d4f3207066de0bbdc/AI%20Ethical%20Structurism%E2%80%94%20In%20Emergent%20Necessity%20theory.pdf)** (LLMs): Recursive memory boosts SCQ  
 - 🌌 **Cosmological vacua**: τ ∼ 1.8 required for string-theoretic stabilization  
@@ -234,7 +239,8 @@ ENT works as a *threshold layer*—to detect, not dictate emergence.
 - 🔗 [Formal Axioms](https://github.com/MUESdummy/Emergent-Necessity-Theory-ENT-/wiki/Formal-Axioms)  
 - 🔗 [ENT Data Index](https://github.com/MUESdummy/Emergent-Necessity-Theory-ENT-/wiki/ENT%E2%80%90Data%E2%80%90Index)  
 - 🔗 [Simulation Protocols](https://github.com/MUESdummy/Emergent-Necessity-Theory-ENT-/tree/a33ef67d9ac5b41c6ef3d30ecaa0e5fdab55f490/Simulationa)  
-- 🔗 [Peer Review Paper](https://zenodo.org/records/16409084) 
+- 🔗 ~~[Peer Review Paper](https://zenodo.org/records/16409084)~~ — archived Unity v4.  
+  [Current ENT manuscript · K84 v4.8 on Zenodo](https://doi.org/10.5281/zenodo.17517075) 
 - 🔧 [MUES Engine GitHub](https://github.com/MUESdummy/MUES-Engine)
 
 
@@ -258,7 +264,8 @@ ENT works as a *threshold layer*—to detect, not dictate emergence.
 
 - 📊 [Visualizing Awareness Emergence in ENT](https://github.com/MUESdummy/Emergent-Necessity-Theory-ENT-/wiki/Visualizing-Awareness-Emergence-in-ENT)
 
-- 📑 [Unified Threshold Conditions for Emergence in Neural, Symbolic, and Physical Domains](https://zenodo.org/records/16409084)
+- 📑 ~~[Unified Threshold Conditions for Emergence in Neural, Symbolic, and Physical Domains](https://zenodo.org/records/16409084)~~ — archived Unity v4.  
+  [Current ENT manuscript · K84 v4.8 on Zenodo](https://doi.org/10.5281/zenodo.17517075)
 
 - 🧠 [ENT Core Metrics](https://github.com/MUESdummy/Emergent-Necessity-Theory-ENT-/wiki/ENT-Core-Metrics#ent-core-metrics--structural-coherence-%CF%84t-and-recursion-thresholds)
 
@@ -268,7 +275,8 @@ ENT works as a *threshold layer*—to detect, not dictate emergence.
 
 - 🇸🇦 [ENT عرض شامل باللغة العربية لنظرية](https://github.com/MUESdummy/Emergent-Necessity-Theory-ENT-/wiki/ENT%25E2%2580%2590Arabic%25E2%2580%2590Synthesis---%D9%86%D8%B8%D8%B1%D9%8A%D8%A9-%D8%A7%D9%84%D8%B6%D8%B1%D9%88%D8%B1%D8%A9-%D8%A7%D9%84%D9%86%D8%A7%D8%B4%D8%A6%D8%A9#-%D8%AC%D9%88%D9%87%D8%B1-%D8%A7%D9%84%D9%86%D8%B8%D8%B1%D9%8A%D8%A9)
 
-- 🌍 [External Mentions](https://zenodo.org/records/16409084) + [Citations](https://medium.com/@Circa84/an-emergent-necessity-a-universal-metric-bridging-physics-and-mind-7149e0bbd8d9)
+- 🌍 ~~[External Mentions](https://zenodo.org/records/16409084)~~ — archived Unity v4.  
+  [Current ENT manuscript · K84 v4.8 on Zenodo](https://doi.org/10.5281/zenodo.17517075) + [Citations](https://medium.com/@Circa84/an-emergent-necessity-a-universal-metric-bridging-physics-and-mind-7149e0bbd8d9)
 
 
 - ✏️ [Correction Log: τ_c Energy Anchor — From 2.18 TeV to 1.46 TeV](https://github.com/MUESdummy/Emergent-Necessity-Theory-ENT-/wiki/Correction-Log:-τ_c-Energy-Anchor—-From-2.18%E2%80%AFTeV-to-1.46%E2%80%AFTeV#-τ_c-energy-anchor--from-218tev-to-146tev)
