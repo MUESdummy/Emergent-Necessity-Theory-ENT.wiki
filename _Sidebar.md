@@ -1,6 +1,8 @@
 **[Current ENT manuscript · K84 v4.8 on Zenodo](https://doi.org/10.5281/zenodo.17517075)**  
 [Quantum integrity pause · 16 December 2026](https://emergent-necessity.org/corrections.html)
 
+[Results by file](https://emergent-necessity.org/simulations.html) · [Archived papers](https://emergent-necessity.org/archive-guide.html) · [Math review](https://emergent-necessity.org/corrections.html#mathematical-review)
+
 
 <!-- ENT-UPDATE-2026-12-13:WIKI-022:BEGIN -->
 > **Earlier record — 13 December 2026.** [Corrections and current status](https://emergent-necessity.org/corrections.html) · [Source-specific explanations](https://emergent-necessity.org/paper-status.html) · [Machine-readable register](https://emergent-necessity.org/ent-claims.json).
