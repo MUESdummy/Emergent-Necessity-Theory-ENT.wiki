@@ -1,3 +1,4 @@
+> **16 December 2026 · [K84 v4.8 on Zenodo](https://doi.org/10.5281/zenodo.17517075).** [Current corrections and quantum integrity pause](https://emergent-necessity.org/corrections.html) · [Checked simulation results](https://emergent-necessity.org/simulations.html) · [Archive guide](https://emergent-necessity.org/archive-guide.html) · [Results in JSON](https://emergent-necessity.org/Simulationa/results.json)
 
 
 <!-- ENT-UPDATE-2026-12-13:WIKI-014:BEGIN -->
