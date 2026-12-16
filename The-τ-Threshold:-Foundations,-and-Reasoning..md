@@ -1,6 +1,8 @@
 > **16 December 2026 · [Current ENT manuscript · K84 v4.8 on Zenodo](https://doi.org/10.5281/zenodo.17517075)**  
 > **Quantum integrity pause.** Historical quantum scores remain available for study. Please exclude them from claims of demonstrated phase transitions, hardware validation or predictive accuracy pending independent tests. [Evidence and corrections](https://emergent-necessity.org/corrections.html) · [K84 reading notes](https://emergent-necessity.org/paper-status.html#P-5ef9f38efb)
 
+> **Axioms and measurement · 16 December 2026.** The formula and scope on this historical page differ from K84. Section 3 gives a sufficient trigger, while §7 limits the claim to necessity and recursive symbolic systems. Preserve both passages. Applying either to a new domain requires an independently justified measurement and outcome. [Compare the original formulations](https://github.com/MUESdummy/Emergent-Necessity-Theory-ENT/blob/main/docs/integrity-2026-12-16/axioms.md) · [Mathematical conditions for agreement](https://github.com/MUESdummy/Emergent-Necessity-Theory-ENT/blob/main/docs/integrity-2026-12-16/axiom_tests.md).
+
 
 
 <!-- ENT-UPDATE-2026-12-13:WIKI-016:BEGIN -->
