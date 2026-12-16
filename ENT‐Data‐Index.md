@@ -1,6 +1,8 @@
 > **16 December 2026 · [Current ENT manuscript · K84 v4.8 on Zenodo](https://doi.org/10.5281/zenodo.17517075)**  
 > **Quantum integrity pause.** Historical quantum scores remain available for study. Please exclude them from claims of demonstrated phase transitions, hardware validation or predictive accuracy pending independent tests. [Evidence and corrections](https://emergent-necessity.org/corrections.html) · [K84 reading notes](https://emergent-necessity.org/paper-status.html#P-5ef9f38efb)
 
+> **Index update · 16 December 2026.** [Checked simulation results](https://emergent-necessity.org/simulations.html) · [Archive guide](https://emergent-necessity.org/archive-guide.html) · [Results in JSON](https://emergent-necessity.org/Simulationa/results.json)
+
 
 
 <!-- ENT-UPDATE-2026-12-13:WIKI-008:BEGIN -->
@@ -76,6 +78,8 @@ _A complete directory of all papers, metrics, [simulation](https://github.com/MU
 
 ## 🧪 Simulation & Testing Protocols
 
+[Checked simulation results](https://emergent-necessity.org/simulations.html) · [Archive guide](https://emergent-necessity.org/archive-guide.html) · [Results in JSON](https://emergent-necessity.org/Simulationa/results.json)
+
 - AEFL Logging System (loop rate, entropy, memory half-life)
 - EEG Phase Coherence Collapse (τ_c proximity)
 - Entropy Slope vs. Symbolic Load (τ(t) derivation)
@@ -115,7 +119,7 @@ _Emergent Necessity Theory, symbolic recursion, structural coherence, consciousn
 
 - ~~[Zenodo- (ENT)](https://zenodo.org/records/16409084)~~ — archived Unity v4.  
   [Current ENT manuscript · K84 v4.8 on Zenodo](https://doi.org/10.5281/zenodo.17517075)
-- [PhilArchive (ENT)](https://philarchive.org/rec/ALSENT)
+- [PhilArchive (ENT)](https://philarchive.org/rec/ALSENT) · [Review for this archive record](https://emergent-necessity.org/archive-guide.html#ALSENT)
 - [Medium Article](https://medium.com/@Circa84/emergent-necessity-theory-a-gateway-to-structural-coherence-2f9b3b3451fa)
 - [Reddit Discussion](https://www.reddit.com/r/ArtificialSentience/comments/1kel7th/we_traced_how_minds_build_themselves_using)
 
