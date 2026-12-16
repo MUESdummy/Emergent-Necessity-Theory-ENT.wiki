@@ -1,3 +1,6 @@
+> **16 December 2026 · [Current ENT manuscript · K84 v4.8 on Zenodo](https://doi.org/10.5281/zenodo.17517075)**  
+> **Quantum integrity pause.** Historical quantum scores remain available for study. Please exclude them from claims of demonstrated phase transitions, hardware validation or predictive accuracy pending independent tests. [Evidence and corrections](https://emergent-necessity.org/corrections.html) · [K84 reading notes](https://emergent-necessity.org/paper-status.html#P-5ef9f38efb)
+
 
 
 <!-- ENT-UPDATE-2026-12-13:WIKI-001:BEGIN -->
@@ -104,7 +107,8 @@ _Identity is viewed as a symbolic structure.  If coherence erodes, identity may 
 
 - **Neural EEG thresholds:** Predicts coherence dynamics in sleep, wake, and recovery  
 - **Symbolic AI:** ENT can model when LLMs sustain or collapse in recursive context. See [SERI in AI Paper](https://github.com/MUESdummy/SERI-ENT-Structural-Ethics/blob/94026dac23143f902b0b96bbf755ff81fac59de8/SERI%E2%80%94%20AI%20Ethics%20Framework%20(ENT).pdf) & [AI Ethical Structurism in ENT](https://github.com/MUESdummy/Emergent-Necessity-Theory-ENT-/blob/7bca6367a9ec21d1d62d618d4f3207066de0bbdc/AI%20Ethical%20Structurism%E2%80%94%20In%20Emergent%20Necessity%20theory.pdf) 
-- **Quantum systems:** Predictions at τ ~ 1.5 align with early QAOA outputs  
+- ~~**Quantum systems:** Predictions at τ ~ 1.5 align with early QAOA outputs~~  
+  **Quantum integrity pause · 16 December 2026.** This prediction remains unverified. [Read the evidence](https://emergent-necessity.org/corrections.html#ENT-Q-001).
 
 
 <!-- ENT-UPDATE-2026-12-13:WIKI-029:BEGIN -->
@@ -319,7 +323,8 @@ _Last updated: May 2026._
 
 - **Neural EEG thresholds:** Predicts coherence dynamics in sleep, wake, and recovery  
 - **Symbolic AI:** ENT can model when LLMs sustain or collapse in recursive context  
-- **Quantum systems:** Predictions at τ ~ 1.5 align with early QAOA outputs  
+- ~~**Quantum systems:** Predictions at τ ~ 1.5 align with early QAOA outputs~~  
+  **Quantum integrity pause · 16 December 2026.** This prediction remains unverified. [Read the evidence](https://emergent-necessity.org/corrections.html#ENT-Q-001).
 
 
 <!-- ENT-UPDATE-2026-12-13:WIKI-030:BEGIN -->
