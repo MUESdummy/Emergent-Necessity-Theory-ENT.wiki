@@ -1,6 +1,10 @@
 > **16 December 2026 · [Current ENT manuscript · K84 v4.8 on Zenodo](https://doi.org/10.5281/zenodo.17517075)**  
 > **Quantum integrity pause.** Historical quantum scores remain available for study. Please exclude them from claims of demonstrated phase transitions, hardware validation or predictive accuracy pending independent tests. [Evidence and corrections](https://emergent-necessity.org/corrections.html) · [K84 reading notes](https://emergent-necessity.org/paper-status.html#P-5ef9f38efb)
 
+> **Results by file · 16 December 2026.** [Checked simulation results](https://emergent-necessity.org/simulations.html) · [Archive guide](https://emergent-necessity.org/archive-guide.html) · [Results in JSON](https://emergent-necessity.org/Simulationa/results.json)
+>
+> The [protein example](https://emergent-necessity.org/simulations.html#protein) had zero crossings in 5,000 synthetic samples. Its first event time is undefined. The [IIT relationship](https://emergent-necessity.org/simulations.html#iit) is built into the generator. The [neural statistic](https://emergent-necessity.org/simulations.html#neural) cannot produce the claimed positive raw crossing. The [archived quantum script](https://emergent-necessity.org/simulations.html#quantum) fails to parse. These calculations provide no independent validation.
+
 
 
 <!-- ENT-UPDATE-2026-12-13:WIKI-015:BEGIN -->
@@ -66,7 +70,9 @@ This page outlines the primary ways Emergent Necessity Theory (ENT) can be teste
 
 ---
 
-[Main Simulation Data in Repo](https://github.com/MUESdummy/Emergent-Necessity-Theory-ENT-/tree/a33ef67d9ac5b41c6ef3d30ecaa0e5fdab55f490/Simulationa)
+~~[Main Simulation Data in Repo](https://github.com/MUESdummy/Emergent-Necessity-Theory-ENT-/tree/a33ef67d9ac5b41c6ef3d30ecaa0e5fdab55f490/Simulationa)~~
+
+**Earlier snapshot.** [Current results and limitations](https://emergent-necessity.org/simulations.html) · [Simulationa and reproducible checker](https://github.com/MUESdummy/Emergent-Necessity-Theory-ENT/tree/main/Simulationa)
 
 
 <!-- ENT-UPDATE-2026-12-13:WIKI-063:BEGIN -->
