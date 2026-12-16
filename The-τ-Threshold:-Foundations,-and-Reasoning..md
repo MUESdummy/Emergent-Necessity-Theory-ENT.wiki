@@ -1,3 +1,6 @@
+> **16 December 2026 · [Current ENT manuscript · K84 v4.8 on Zenodo](https://doi.org/10.5281/zenodo.17517075)**  
+> **Quantum integrity pause.** Historical quantum scores remain available for study. Please exclude them from claims of demonstrated phase transitions, hardware validation or predictive accuracy pending independent tests. [Evidence and corrections](https://emergent-necessity.org/corrections.html) · [K84 reading notes](https://emergent-necessity.org/paper-status.html#P-5ef9f38efb)
+
 
 
 <!-- ENT-UPDATE-2026-12-13:WIKI-016:BEGIN -->
@@ -110,7 +113,8 @@ _ENT simulations suggest different τ_c values depending on domain:_
 
 - **Neural systems:** ~1.46 (EEG-based simulation)  
 - **Symbolic models (LLMs):** ~1.8  
-- **Quantum coherence models:** ~1.5  
+- ~~**Quantum coherence models:** ~1.5~~  
+  **Quantum integrity pause · 16 December 2026.** This prediction remains unverified. [Read the evidence](https://emergent-necessity.org/corrections.html#ENT-Q-001).
 - **Social coherence models:** ~2.1 _(simulated only)_
 
 These are **provisional**. They reflect simulation outputs, not metaphysical constants.
@@ -149,7 +153,8 @@ These are **provisional**. They reflect simulation outputs, not metaphysical con
 - 📘 [A Guide to ENT](https://github.com/MUESdummy/Emergent-Necessity-Theory-ENT-/wiki/A-Guide-to-ENT-(Emergent-Necessity-Theory))
 - 📐 [ENT Core Metrics](https://github.com/MUESdummy/Emergent-Necessity-Theory-ENT-/wiki/ENT-Core-Metrics#ent-core-metrics--structural-coherence-%CF%84-and-recursion-thresholds)
 - 🧮 [Simulation Report](https://github.com/MUESdummy/Emergent-Necessity-Theory-ENT-/tree/f6b667e99ac803876290622dd2afa0b9f91215ae/Simulationa)
-- 📄 [Full Paper](https://zenodo.org/records/16409084)
+- 📄 ~~[Full Paper](https://zenodo.org/records/16409084)~~ — archived Unity v4.  
+  [Current ENT manuscript · K84 v4.8 on Zenodo](https://doi.org/10.5281/zenodo.17517075)
 
 ---
 
