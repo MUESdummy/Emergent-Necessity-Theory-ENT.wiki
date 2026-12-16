@@ -1,6 +1,8 @@
 > **16 December 2026 · [Current ENT manuscript · K84 v4.8 on Zenodo](https://doi.org/10.5281/zenodo.17517075)**  
 > **Quantum integrity pause.** Historical quantum scores remain available for study. Please exclude them from claims of demonstrated phase transitions, hardware validation or predictive accuracy pending independent tests. [Evidence and corrections](https://emergent-necessity.org/corrections.html) · [K84 reading notes](https://emergent-necessity.org/paper-status.html#P-5ef9f38efb)
 
+> **Numerical check · 16 December 2026.** The [seeded vacuum example](https://emergent-necessity.org/simulations.html#vacuum) produces a dimensionless 1.7198325285. No TeV conversion is supplied. Neither historical energy anchor is a validated prediction. [Units and justification](https://emergent-necessity.org/corrections.html#mathematical-review)
+
 
 
 <!-- ENT-UPDATE-2026-12-13:WIKI-004:BEGIN -->
@@ -26,7 +28,9 @@
 This page documents a formal correction to a key energetic anchor within **Emergent Necessity Theory (ENT)**: the proposed mapping between the **emergence threshold τ_c** and real-world energy scales.
 
 ENT originally floated a symbolic correspondence between **τ_c ≈ 1.5** and a physical energy value of approximately **2.18 TeV**.  
-That estimate has now been **formally corrected** to **1.46–1.5 TeV**, based on structural reasoning, symbolic reanalysis, and alignment with empirical data surrounding **supersymmetry (SUSY)** breaking.
+~~That estimate has now been **formally corrected** to **1.46–1.5 TeV**, based on structural reasoning, symbolic reanalysis, and alignment with empirical data surrounding **supersymmetry (SUSY)** breaking.~~
+
+**Historical interpretation.** [Current energy and simulation status](https://emergent-necessity.org/simulations.html#vacuum)
 
 ---
 
@@ -84,7 +88,9 @@ This misframe led to an energetically inflated τ_c mapping. In truth, the 2.18�
 
 ---
 
-## ✅ Correction: SUSY Breaking at 1.46 TeV Matches τ_c
+## ~~✅ Correction: SUSY Breaking at 1.46 TeV Matches τ_c~~
+
+**Earlier heading.** [No physical energy mapping established](https://emergent-necessity.org/simulations.html#vacuum).
 
 Recent theoretical models and collider projections suggest that **supersymmetry (SUSY)** may break near **1.46 TeV** — a region still within testable range for the LHC and successor experiments.
 
