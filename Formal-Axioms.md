@@ -1,3 +1,6 @@
+> **16 December 2026 · [Current ENT manuscript · K84 v4.8 on Zenodo](https://doi.org/10.5281/zenodo.17517075)**  
+> **Quantum integrity pause.** Historical quantum scores remain available for study. Please exclude them from claims of demonstrated phase transitions, hardware validation or predictive accuracy pending independent tests. [Evidence and corrections](https://emergent-necessity.org/corrections.html) · [K84 reading notes](https://emergent-necessity.org/paper-status.html#P-5ef9f38efb)
+
 
 
 <!-- ENT-UPDATE-2026-12-13:WIKI-011:BEGIN -->
@@ -76,7 +79,8 @@ This defines **τ(t)** as a **structure-to-cost ratio** — more order for less 
 
 - **Neural Systems**: τ_c reached during REM/awake states  
 - **AI Systems**: κ₍R₎ᵉᶠᶠ simulated via symbolic re-entry  
-- **Quantum Systems**: Decoherence drop signals τ_c collapse
+- ~~**Quantum Systems**: Decoherence drop signals τ_c collapse~~  
+  **Quantum integrity pause · 16 December 2026.** This prediction remains unverified. [Read the evidence](https://emergent-necessity.org/corrections.html#ENT-Q-001).
 
 ---
 
