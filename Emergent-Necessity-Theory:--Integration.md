@@ -1,3 +1,6 @@
+> **16 December 2026 · [Current ENT manuscript · K84 v4.8 on Zenodo](https://doi.org/10.5281/zenodo.17517075)**  
+> **Quantum integrity pause.** Historical quantum scores remain available for study. Please exclude them from claims of demonstrated phase transitions, hardware validation or predictive accuracy pending independent tests. [Evidence and corrections](https://emergent-necessity.org/corrections.html) · [K84 reading notes](https://emergent-necessity.org/paper-status.html#P-5ef9f38efb)
+
 
 
 <!-- ENT-UPDATE-2026-12-13:WIKI-010:BEGIN -->
@@ -11,7 +14,8 @@ Emergent Necessity Theory (ENT) is a _coherence-based framework_ that models str
 
 _Broader adoption faces challenges common to cross-disciplinary frameworks: institutional barriers between physics/neuroscience/AI communities, funding mechanisms favoring established paradigms, and technical hurdles in coordinating validation across domains. ENT's technology-ready predictions offer measurable pathways to overcome these through collaborative verification._
 
-* [**An Emergent Necessity**: _Structural Coherence Thresholds Across Neural, Symbolic, and Physical Domains_](https://zenodo.org/records/16409084)
+* ~~[**An Emergent Necessity**: _Structural Coherence Thresholds Across Neural, Symbolic, and Physical Domains_](https://zenodo.org/records/16409084)~~ — archived Unity v4.  
+  [Current ENT manuscript · K84 v4.8 on Zenodo](https://doi.org/10.5281/zenodo.17517075)
 
 * [AI Ethics (Structural Ethics Readiness Index SERI)](https://github.com/MUESdummy/SERI-ENT-Structural-Ethics/blob/94026dac23143f902b0b96bbf755ff81fac59de8/SERI%E2%80%94%20AI%20Ethics%20Framework%20(ENT).pdf)
 
