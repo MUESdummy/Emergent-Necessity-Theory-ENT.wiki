@@ -1,3 +1,6 @@
+> **16 December 2026 · [Current ENT manuscript · K84 v4.8 on Zenodo](https://doi.org/10.5281/zenodo.17517075)**  
+> **Quantum integrity pause.** Historical quantum scores remain available for study. Please exclude them from claims of demonstrated phase transitions, hardware validation or predictive accuracy pending independent tests. [Evidence and corrections](https://emergent-necessity.org/corrections.html) · [K84 reading notes](https://emergent-necessity.org/paper-status.html#P-5ef9f38efb)
+
 
 
 <!-- ENT-UPDATE-2026-12-13:WIKI-012:BEGIN -->
@@ -16,7 +19,8 @@
 ---
 
 - 📄 [ENT full manuscript— Human Written](https://github.com/MUESdummy/Emergent-Necessity-Theory-ENT-/blob/f8af3acf9a213ac69a092ccd8cdea9ccd6c32385/ENT%E2%80%94%20Complete%20Manuscript.%20K84.%20%20.pdf) 
-- 📄 [ENT v.1 Yellow Paper – Peer Review](https://zenodo.org/records/16409084)
+- 📄 ~~[ENT v.1 Yellow Paper – Peer Review](https://zenodo.org/records/16409084)~~ — archived Unity v4.  
+  [Current ENT manuscript · K84 v4.8 on Zenodo](https://doi.org/10.5281/zenodo.17517075)
 
 
 <!-- ENT-UPDATE-2026-12-13:WIKI-024:BEGIN -->
@@ -50,8 +54,8 @@
 Emergent Necessity Theory, τ_c threshold, coherence threshold, symbolic recursion, structural emergence, κR recursion pressure, AEFL logging, quantum awareness anchor, neural symbolic systems, symbolic drift, recursive entropy, coherence phase transition, information coherence, informational constraints,
 emergent systems theory, falsifiable emergence, ENT framework, simulation-based emergence, open-source emergence theory, entropy ratio collapse, symbolic phase shift, structured coherence theory, recursive fidelity, symbolic entropy metrics, threshold dynamics, tau, open-source science 
 
-🔗 DOI:
-10.5281/zenodo.16409084
+Current manuscript DOI 10.5281/zenodo.17517075
+Historical Unity v4 DOI 10.5281/zenodo.16409084
 
 📁 Archive:
 https://github.com/MUESdummy/Emergent-Necessity-Theory-ENT-
@@ -61,6 +65,7 @@ Current numerical status: quantum cutoffs remain instrument-specific or unresolv
 nonlinear symbolic systems, phase-transition logic, ENT v3.1+, structural emergence anchor.
 
 📅 Last Update:
-13 December 2026 — Current assessment. The historical July 2025 energy mapping is explicitly qualified in the visible correction above.
+16 December 2026 — K84 v4.8 is the current manuscript. Quantum validation is paused.
+13 December 2026 — Prior assessment. The historical July 2025 energy mapping is explicitly qualified in the visible correction above.
 
 -->
