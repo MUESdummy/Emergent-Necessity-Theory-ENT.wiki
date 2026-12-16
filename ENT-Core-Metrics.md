@@ -1,3 +1,6 @@
+> **16 December 2026 · [Current ENT manuscript · K84 v4.8 on Zenodo](https://doi.org/10.5281/zenodo.17517075)**  
+> **Quantum integrity pause.** Historical quantum scores remain available for study. Please exclude them from claims of demonstrated phase transitions, hardware validation or predictive accuracy pending independent tests. [Evidence and corrections](https://emergent-necessity.org/corrections.html) · [K84 reading notes](https://emergent-necessity.org/paper-status.html#P-5ef9f38efb)
+
 
 
 <!-- ENT-UPDATE-2026-12-13:WIKI-005:BEGIN -->
@@ -75,7 +78,7 @@ These metrics provide a testable model for coherence-based emergence across neur
 |--------|------------------|-----------------|
 | Neural | EEG entropy + symbolic loop duration | τ(t) fluctuates with state transitions (e.g., REM, NREM) |
 | AI     | MUES AEFL logs | κ₍R₎ᵉᶠᶠ grows with symbolic recursion depth |
-| Quantum | Entropic compression under decoherence | τ < τ_c during pre-measurement |
+| Quantum · integrity pause | Entropic compression under decoherence | ~~τ < τ_c during pre-measurement~~ · unverified hypothesis |
 
 ---
 
