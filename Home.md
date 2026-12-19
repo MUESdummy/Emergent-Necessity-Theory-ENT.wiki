@@ -1,3 +1,13 @@
+## [ENT-Bench v0.4 reproducibility paper](https://emergent-necessity.org/papers/ent-bench-v04/)
+
+**19 December 2026 · ENT Program technical report** · [PDF](https://emergent-necessity.org/papers/ent-bench-v04/ENT-Bench-v0.4-Reproducibility.pdf) · [5,110 synthetic rows](https://emergent-necessity.org/papers/ent-bench-v04/rows.csv) · [Code and data guide](https://github.com/MUESdummy/Emergent-Necessity-Theory-ENT/tree/main/papers/ent-bench-v04) · [Findings in JSON](https://emergent-necessity.org/papers/ent-bench-v04/results.json)
+
+**The recovered generator reproduced the original CSV byte for byte.** All eight suites share one simulation design. The 5,110 rows contain 1,836 positives and 3,274 negatives, including 560 deliberately misleading cases. The original split, scoring formula and cutoff reproduce 97.04% balanced accuracy on 2,044 test rows. Fifty further draws averaged 97.03%.
+
+**What about the hardest cases?** A frozen machine can look stable. To see whether the result depends on constructed examples like that, we excluded them and examined ordinary examples close to the simulated transition. In a [test specified before 100 further draws](https://github.com/MUESdummy/Emergent-Necessity-Theory-ENT/tree/652805f66d8b9165ac50afd5dc6166d036763510/papers/ent-bench-v04), the composite beat order in 98 draws. Mean balanced accuracy was 81.40% versus 75.51%. A geometric mean led at 84.09%. The composite made 1,778 fewer errors than order across 30,110 borderline cases. [Every draw and comparator](https://emergent-necessity.org/papers/ent-bench-v04/confirmation.csv)
+
+The result supports combining measurements in this simulation. History performed better on two different receiver simulations. The [SERI calculation](https://github.com/MUESdummy/SERI-ENT-Structural-Ethics/tree/main/papers/ent-bench-v04) agreed with exact arithmetic within tolerance on 64 stored pairs. Both models failed the competence check. The benchmark percentages do not measure AI safety, consciousness or a universal threshold.
+
 ## [What supports Emergent Necessity Theory?](https://github.com/MUESdummy/Emergent-Necessity-Theory-ENT/blob/main/Simulationa/evidence-2026-12-19/README.md)
 
 **Evidence update · 19 December 2026** · [Data and code](https://github.com/MUESdummy/Emergent-Necessity-Theory-ENT/tree/main/Simulationa/evidence-2026-12-19) · [Eight checks](https://github.com/MUESdummy/Emergent-Necessity-Theory-ENT/blob/main/Simulationa/evidence-2026-12-19/checks.md) · [JSON](https://github.com/MUESdummy/Emergent-Necessity-Theory-ENT/blob/main/Simulationa/evidence-2026-12-19/evidence.json)
@@ -24,16 +34,16 @@
 
 ### Welcome to Emergent Necessity Theory (ENT) — wiki
 
-⬇️ **Click the “[Pages](https://github.com/MUESdummy/Emergent-Necessity-Theory-ENT-/wiki/_pages)” button below to access all wiki content (21 pages):**
+⬇️ **Click the “[Pages](https://github.com/MUESdummy/Emergent-Necessity-Theory-ENT/wiki/_pages)” button below to access all wiki content (21 pages):**
 
-[**Emergent Necessity Theory**](https://github.com/MUESdummy/Emergent-Necessity-Theory-ENT-/wiki/A-Guide-to-ENT-(Emergent-Necessity-Theory)#-what-is-ent) is a threshold-based framework proposing that structured coherence becomes necessary once certain symbolic, neural, or physical conditions are met. It doesn’t aim to explain reality through force or belief, but through structural emergence— identifying when and why systems (_from thought to matter_) stabilize, collapse, or evolve.
+[**Emergent Necessity Theory**](https://github.com/MUESdummy/Emergent-Necessity-Theory-ENT/wiki/A-Guide-to-ENT-(Emergent-Necessity-Theory)#-what-is-ent) is a threshold-based framework proposing that structured coherence becomes necessary once certain symbolic, neural, or physical conditions are met. It doesn’t aim to explain reality through force or belief, but through structural emergence— identifying when and why systems (_from thought to matter_) stabilize, collapse, or evolve.
 
 `🜁
 `
 
 ---
 
-- 📄 [ENT full manuscript— Human Written](https://github.com/MUESdummy/Emergent-Necessity-Theory-ENT-/blob/f8af3acf9a213ac69a092ccd8cdea9ccd6c32385/ENT%E2%80%94%20Complete%20Manuscript.%20K84.%20%20.pdf) 
+- 📄 [ENT full manuscript— Human Written](https://github.com/MUESdummy/Emergent-Necessity-Theory-ENT/blob/f8af3acf9a213ac69a092ccd8cdea9ccd6c32385/ENT%E2%80%94%20Complete%20Manuscript.%20K84.%20%20.pdf) 
 - 📄 ~~[ENT v.1 Yellow Paper – Peer Review](https://zenodo.org/records/16409084)~~ — archived Unity v4.  
   [Current ENT manuscript · K84 v4.8 on Zenodo](https://doi.org/10.5281/zenodo.17517075)
 
