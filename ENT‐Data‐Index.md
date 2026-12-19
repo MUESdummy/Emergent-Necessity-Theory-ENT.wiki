@@ -103,6 +103,8 @@ _A complete directory of all papers, metrics, [simulation](https://github.com/MU
 
 ## 📂 Formal Axioms
 
+> **Version note · 19 December 2026.** This section describes the three historical wiki axioms. K84 §2 lists four provisional hypotheses. Wiki A2 uses E_syn in the denominator and K84 §3.1 uses E_drift. The two scores cannot be substituted for one another without a demonstrated conversion. [Compare the formulations](https://github.com/MUESdummy/Emergent-Necessity-Theory-ENT/blob/23027b3b9e70299bd2e6d89dde7e76710660e8bb/docs/integrity-2026-12-16/axioms.md).
+
 1. **A1** — Threshold Emergence: τ(t) ≥ τ_c  
 2. **A2** — Coherence Equation: τ(t) = ΔSₛᵧₙ / Eₛᵧₙ  
 3. **A3** — κ₍R₎ᵉᶠᶠ defines intra-τ quality  
