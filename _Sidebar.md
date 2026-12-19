@@ -1,3 +1,6 @@
+**[ENT-Bench v0.4 reproducibility paper](https://emergent-necessity.org/papers/ent-bench-v04/)**  
+[5,110 synthetic rows](https://emergent-necessity.org/papers/ent-bench-v04/rows.csv) · [100 new draws](https://emergent-necessity.org/papers/ent-bench-v04/confirmation.csv) · [SERI check](https://github.com/MUESdummy/SERI-ENT-Structural-Ethics/tree/main/papers/ent-bench-v04)
+
 **[Evidence review · 19 December 2026](https://github.com/MUESdummy/Emergent-Necessity-Theory-ENT/blob/main/Simulationa/evidence-2026-12-19/README.md)**  
 [ENT-Bench](https://github.com/MUESdummy/Emergent-Necessity-Theory-ENT/tree/main/Simulationa/evidence-2026-12-19/replay) · [Transfer](https://github.com/MUESdummy/Emergent-Necessity-Theory-ENT/tree/main/Simulationa/evidence-2026-12-19/bench) · [SERI](https://github.com/MUESdummy/Emergent-Necessity-Theory-ENT/tree/main/Simulationa/evidence-2026-12-19/ai) · [EEG](https://github.com/MUESdummy/Emergent-Necessity-Theory-ENT/tree/main/Simulationa/evidence-2026-12-19/neuro)
 
@@ -12,7 +15,7 @@
 <!-- ENT-UPDATE-2026-12-13:WIKI-022:END -->
 
 
-  * [[Quick Overview]]<br> * [Visualizing Awareness— ENT](https://github.com/MUESdummy/Emergent-Necessity-Theory-ENT-/wiki/Visualizing-Awareness-Emergence-in-ENT)<br> * [Key Definitions and Concepts](https://github.com/MUESdummy/Emergent-Necessity-Theory-ENT-/wiki/Key-Definitions-&-Concepts#-key-definitions--concepts)<br> * [Dynamics, τ(t), and Recursion Thresholds](https://github.com/MUESdummy/Emergent-Necessity-Theory-ENT-/wiki/ENT-Core-Metrics#ent-core-metrics--structural-coherence-%CF%84t-and-recursion-thresholds)<br> * [Usage Across Domains](https://github.com/MUESdummy/Emergent-Necessity-Theory-ENT-/wiki/ENT-Core-Metrics#-usage-across-domains)<br> * [Core ENT Terms](https://github.com/MUESdummy/Emergent-Necessity-Theory-ENT-/wiki/Key-Definitions-&-Concepts#-core-ent-terms)<br> * [Simulation Metrics and Suggestions](https://github.com/MUESdummy/Emergent-Necessity-Theory-ENT-/wiki/Simulation-&-Testing-Protocols#-simulation--testing-protocols)<br>
+  * [[Quick Overview]]<br> * [Visualizing Awareness— ENT](https://github.com/MUESdummy/Emergent-Necessity-Theory-ENT/wiki/Visualizing-Awareness-Emergence-in-ENT)<br> * [Key Definitions and Concepts](https://github.com/MUESdummy/Emergent-Necessity-Theory-ENT/wiki/Key-Definitions-&-Concepts#-key-definitions--concepts)<br> * [Dynamics, τ(t), and Recursion Thresholds](https://github.com/MUESdummy/Emergent-Necessity-Theory-ENT/wiki/ENT-Core-Metrics#ent-core-metrics--structural-coherence-%CF%84t-and-recursion-thresholds)<br> * [Usage Across Domains](https://github.com/MUESdummy/Emergent-Necessity-Theory-ENT/wiki/ENT-Core-Metrics#-usage-across-domains)<br> * [Core ENT Terms](https://github.com/MUESdummy/Emergent-Necessity-Theory-ENT/wiki/Key-Definitions-&-Concepts#-core-ent-terms)<br> * [Simulation Metrics and Suggestions](https://github.com/MUESdummy/Emergent-Necessity-Theory-ENT/wiki/Simulation-&-Testing-Protocols#-simulation--testing-protocols)<br>
 
   * [[Roadmap]] (coming soon)<br>  
 
