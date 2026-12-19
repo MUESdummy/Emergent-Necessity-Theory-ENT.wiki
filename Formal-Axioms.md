@@ -79,6 +79,8 @@ This defines **τ(t)** as a **structure-to-cost ratio** — more order for less 
 
 ## 📌 Application Domains
 
+> **Evidence note · 19 December 2026.** The applications below are hypotheses. The archived raw EEG score distinguished wakefulness from deep sleep with AUROC 0.92453 and 0.80080 on two nights. Permutation entropy ranked the states better on both nights. The raw formula cannot reach +0.5, and none of 5,456 blocks crossed it. [Neural data and derivation](https://github.com/MUESdummy/Emergent-Necessity-Theory-ENT/blob/23027b3b9e70299bd2e6d89dde7e76710660e8bb/Simulationa/evidence-2026-12-19/neuro/README.md).
+
 - **Neural Systems**: τ_c reached during REM/awake states  
 - **AI Systems**: κ₍R₎ᵉᶠᶠ simulated via symbolic re-entry  
 - ~~**Quantum Systems**: Decoherence drop signals τ_c collapse~~  
