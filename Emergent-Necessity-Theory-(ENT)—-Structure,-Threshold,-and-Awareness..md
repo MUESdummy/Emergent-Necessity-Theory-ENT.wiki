@@ -227,6 +227,8 @@ ENT works as a *threshold layer*—to detect, not dictate emergence.
 
 ### ✅ Summary: Why It Matters
 
+> **Evidence note · 19 December 2026.** “Universal” describes the proposed scope. The [combined score](https://github.com/MUESdummy/Emergent-Necessity-Theory-ENT/blob/23027b3b9e70299bd2e6d89dde7e76710660e8bb/Simulationa/evidence-2026-12-19/comparison/README.md) reduced errors by 24.11% against apparent order in difficult simulated cases. In [two simulated receiver tests](https://github.com/MUESdummy/Emergent-Necessity-Theory-ENT/blob/23027b3b9e70299bd2e6d89dde7e76710660e8bb/Simulationa/evidence-2026-12-19/bench/README.md), predicting from the previous delivery performed better than the combined score on both tasks. Generalization across domains remains an open question.
+
 -  **Universal**: Works across physics, language, cognition, and computation  
 -  **Lightweight**: Requires only symbolic logs + entropy metrics  
 -  **Threshold-focused**: Defines transitions, not states  
