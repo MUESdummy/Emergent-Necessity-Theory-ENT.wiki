@@ -1,4 +1,4 @@
-**[Evidence review · 19 December 2026](https://emergent-necessity.org/evidence.html)**  
+**[Evidence review · 19 December 2026](https://github.com/MUESdummy/Emergent-Necessity-Theory-ENT/blob/main/Simulationa/evidence-2026-12-19/README.md)**  
 [ENT-Bench](https://github.com/MUESdummy/Emergent-Necessity-Theory-ENT/tree/main/Simulationa/evidence-2026-12-19/replay) · [Transfer](https://github.com/MUESdummy/Emergent-Necessity-Theory-ENT/tree/main/Simulationa/evidence-2026-12-19/bench) · [SERI](https://github.com/MUESdummy/Emergent-Necessity-Theory-ENT/tree/main/Simulationa/evidence-2026-12-19/ai) · [EEG](https://github.com/MUESdummy/Emergent-Necessity-Theory-ENT/tree/main/Simulationa/evidence-2026-12-19/neuro)
 
 **[Current ENT manuscript · K84 v4.8 on Zenodo](https://doi.org/10.5281/zenodo.17517075)**  
