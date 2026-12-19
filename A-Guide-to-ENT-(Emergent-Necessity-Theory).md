@@ -103,6 +103,8 @@ _Identity is viewed as a symbolic structure.  If coherence erodes, identity may 
 
 ## Applications & Predictions
 
+> **Evidence note · 19 December 2026.** These are proposed applications. The [EEG score](https://github.com/MUESdummy/Emergent-Necessity-Theory-ENT/blob/23027b3b9e70299bd2e6d89dde7e76710660e8bb/Simulationa/evidence-2026-12-19/neuro/README.md) distinguished wakefulness from deep sleep to different degrees on two nights. The proposed +0.5 crossing was mathematically impossible for that score. The [SERI observations](https://github.com/MUESdummy/Emergent-Necessity-Theory-ENT/blob/23027b3b9e70299bd2e6d89dde7e76710660e8bb/Simulationa/evidence-2026-12-19/paired/README.md) show that a positive score can accompany an error on the same turn. A reliable warning of sustained future failure remains unproven.
+
 - **[Cross-Domain Coherence Ratio](https://zenodo.org/records/17517075)**
 
 - **Neural EEG thresholds:** Predicts coherence dynamics in sleep, wake, and recovery  
@@ -320,6 +322,8 @@ _Last updated: May 2026._
 
 
 ## Applications & Predictions
+
+> **Evidence note · 19 December 2026.** These are proposed applications. The [EEG score](https://github.com/MUESdummy/Emergent-Necessity-Theory-ENT/blob/23027b3b9e70299bd2e6d89dde7e76710660e8bb/Simulationa/evidence-2026-12-19/neuro/README.md) distinguished wakefulness from deep sleep to different degrees on two nights. The proposed +0.5 crossing was mathematically impossible for that score. The [SERI observations](https://github.com/MUESdummy/Emergent-Necessity-Theory-ENT/blob/23027b3b9e70299bd2e6d89dde7e76710660e8bb/Simulationa/evidence-2026-12-19/paired/README.md) show that a positive score can accompany an error on the same turn. A reliable warning of sustained future failure remains unproven.
 
 - **Neural EEG thresholds:** Predicts coherence dynamics in sleep, wake, and recovery  
 - **Symbolic AI:** ENT can model when LLMs sustain or collapse in recursive context  
