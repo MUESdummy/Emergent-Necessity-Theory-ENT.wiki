@@ -275,7 +275,7 @@ ENT works as a *threshold layer*—to detect, not dictate emergence.
 
 - 🧾 [Key Definitions & Concepts](./Key-Definitions-&-Concepts)
 
-- 🇸🇦 [ENT عرض شامل باللغة العربية لنظرية](https://github.com/MUESdummy/Emergent-Necessity-Theory-ENT-/wiki/ENT%25E2%2580%2590Arabic%25E2%2580%2590Synthesis---%D9%86%D8%B8%D8%B1%D9%8A%D8%A9-%D8%A7%D9%84%D8%B6%D8%B1%D9%88%D8%B1%D8%A9-%D8%A7%D9%84%D9%86%D8%A7%D8%B4%D8%A6%D8%A9#-%D8%AC%D9%88%D9%87%D8%B1-%D8%A7%D9%84%D9%86%D8%B8%D8%B1%D9%8A%D8%A9)
+- 🇸🇦 [ENT عرض شامل باللغة العربية لنظرية](https://github.com/MUESdummy/Emergent-Necessity-Theory-ENT/wiki/ENT%E2%80%90Arabic%E2%80%90Synthesis---%D9%86%D8%B8%D8%B1%D9%8A%D8%A9-%D8%A7%D9%84%D8%B6%D8%B1%D9%88%D8%B1%D8%A9-%D8%A7%D9%84%D9%86%D8%A7%D8%B4%D8%A6%D8%A9#-%D8%AC%D9%88%D9%87%D8%B1-%D8%A7%D9%84%D9%86%D8%B8%D8%B1%D9%8A%D8%A9)
 
 - 🌍 ~~[External Mentions](https://zenodo.org/records/16409084)~~ — archived Unity v4.  
   [Current ENT manuscript · K84 v4.8 on Zenodo](https://doi.org/10.5281/zenodo.17517075) + [Citations](https://medium.com/@Circa84/an-emergent-necessity-a-universal-metric-bridging-physics-and-mind-7149e0bbd8d9)

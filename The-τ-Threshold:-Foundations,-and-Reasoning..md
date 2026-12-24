@@ -153,7 +153,7 @@ These are **provisional**. They reflect simulation outputs, not metaphysical con
 ## 8. 🔗 Learn More
 
 - 📘 [A Guide to ENT](https://github.com/MUESdummy/Emergent-Necessity-Theory-ENT-/wiki/A-Guide-to-ENT-(Emergent-Necessity-Theory))
-- 📐 [ENT Core Metrics](https://github.com/MUESdummy/Emergent-Necessity-Theory-ENT-/wiki/ENT-Core-Metrics#ent-core-metrics--structural-coherence-%CF%84-and-recursion-thresholds)
+- 📐 [ENT Core Metrics](https://github.com/MUESdummy/Emergent-Necessity-Theory-ENT/wiki/ENT-Core-Metrics#ent-core-metrics--structural-coherence-%CF%84t-and-recursion-thresholds)
 - 🧮 [Simulation Report](https://github.com/MUESdummy/Emergent-Necessity-Theory-ENT-/tree/f6b667e99ac803876290622dd2afa0b9f91215ae/Simulationa)
 - 📄 ~~[Full Paper](https://zenodo.org/records/16409084)~~ — archived Unity v4.  
   [Current ENT manuscript · K84 v4.8 on Zenodo](https://doi.org/10.5281/zenodo.17517075)

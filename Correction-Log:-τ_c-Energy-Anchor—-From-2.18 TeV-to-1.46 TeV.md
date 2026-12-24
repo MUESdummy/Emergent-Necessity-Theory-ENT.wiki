@@ -13,7 +13,7 @@
 
 **Status:** Confirmed Correction  
 **Date:** July 2025  
-**Location:** Standalone page — Cross-referenced in [Formal Axioms](https://github.com/MUESdummy/Emergent-Necessity-Theory-ENT-/wiki/Formal-Axioms#-axiom-a1-threshold-emergence), [Core Metrics](https://github.com/MUESdummy/Emergent-Necessity-Theory-ENT-/wiki/Formal-Axioms#-axiom-a1-threshold-emergence), and [ENT–Data–Index](https://github.com/MUESdummy/Emergent-Necessity-Theory-ENT-/wiki/ENT%E2%80%90Data%E2%80%90Index#-ent-data-index)
+**Location:** Standalone page — Cross-referenced in [Formal Axioms](https://github.com/MUESdummy/Emergent-Necessity-Theory-ENT-/wiki/Formal-Axioms#-axiom-a1-threshold-emergence), [Core Metrics](https://github.com/MUESdummy/Emergent-Necessity-Theory-ENT/wiki/ENT-Core-Metrics#-formal-definitions), and [ENT–Data–Index](https://github.com/MUESdummy/Emergent-Necessity-Theory-ENT-/wiki/ENT%E2%80%90Data%E2%80%90Index#-ent-data-index)
 
 
 <!-- ENT-UPDATE-2026-12-13:WIKI-051:BEGIN -->

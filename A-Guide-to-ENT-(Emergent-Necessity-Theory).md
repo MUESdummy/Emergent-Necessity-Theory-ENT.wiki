@@ -122,7 +122,7 @@ _Identity is viewed as a symbolic structure.  If coherence erodes, identity may 
 It is understandable the latter information may seems overreaching, however for an open-source framework, it is asking to be tested with minor variables into account as a possible functional mechanism rather than fragmented hypotheses that will likely go nowhere in observable science. 
 ---
 
-Repo for: [Structural Ethics Readiness Index for AI or ‘SERI’](https://github.com/MUESdummy/SERI-ENT-Structural-Ethics?tab=readme-ov-file#seri-v01--structural-ethics-readiness-index-ent-aligned)
+Repo for: [Structural Ethics Readiness Index for AI or ‘SERI’](https://github.com/MUESdummy/SERI-ENT-Structural-Ethics)
 _SERI is a framework and harness for testing structural ethics in AI systems, grounded in Emergent Necessity Theory (ENT)._
 
 

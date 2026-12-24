@@ -93,9 +93,9 @@ ENT suggests that even thoughts, relationships, and histories may reflect deep r
 ### Primary Papers
 | Stage | Purpose | Link |
 |-------|---------|------|
-| **Green Paper** | Engineering roadmap & implementation playbook | [`docs/ENT_Green_Paper.pdf`](../raw/main/docs/ENT_Green_Paper.pdf) |
-| **White Paper** | Executive overview & philosophical claim‑set | [`docs/ENT_White_Paper.pdf`](../raw/main/docs/ENT_White_Paper.pdf) |
-| **Yellow Paper** | Formal derivations, proofs, sensitivity analysis | [`docs/ENT_Yellow_Paper.pdf`](../raw/main/docs/ENT_Yellow_Paper.pdf) |
+| **Green Paper** | Engineering roadmap & implementation playbook | [`docs/ENT_Green_Paper.pdf`](https://github.com/MUESdummy/Emergent-Necessity-Theory-ENT/blob/a26b26ed41619ae184454f7fdb4daccd043944c9/docs/ENT_Green_Paper.pdf) |
+| **White Paper** | Executive overview & philosophical claim‑set | [`docs/ENT_White_Paper.pdf`](https://github.com/MUESdummy/Emergent-Necessity-Theory-ENT/blob/a26b26ed41619ae184454f7fdb4daccd043944c9/docs/ENT_White_Paper.pdf) |
+| **Yellow Paper** | Formal derivations, proofs, sensitivity analysis | `docs/ENT_Yellow_Paper.pdf` · [unavailable in the reviewed snapshot](https://emergent-necessity.org/paper-status#WEB-010) |
 
 
 
