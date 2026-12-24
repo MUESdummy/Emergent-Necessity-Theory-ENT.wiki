@@ -1,3 +1,7 @@
+## 24 December 2026 · [SERI · First errors · Work in progress](https://github.com/MUESdummy/Emergent-Necessity-Theory-ENT/wiki/SERI-First-Errors-2026-12-24) · [الخطأ الأوّل · بحث قيد المراجعة](https://github.com/MUESdummy/Emergent-Necessity-Theory-ENT/wiki/SERI-First-Errors-2026-12-24#متى-ظهرت-الإجابة-الخاطئة-الأولى)
+
+[Grouped counts](https://github.com/MUESdummy/SERI-ENT-Structural-Ethics/blob/3cd980197723c47b35342818aa33a4817a54f475/archives/2026-12-24-first-errors/findings.json) reuse the December 19 conversations. Keep them separate from new observations.
+
 ## Evidence tables · 19 December 2026
 
 - **Emergent Necessity Theory and ENT-Bench.** [900 summaries from 100 draws](https://github.com/MUESdummy/Emergent-Necessity-Theory-ENT/blob/ae1e4ac018f8557fa3a83b34b752bf608387d3e8/Simulationa/evidence-2026-12-19/comparison/ranking.csv) include a combined row and eight settings per draw. [Calibration overlap and correlations](https://github.com/MUESdummy/Emergent-Necessity-Theory-ENT/blob/ae1e4ac018f8557fa3a83b34b752bf608387d3e8/Simulationa/evidence-2026-12-19/comparison/historical_results.json) separate original results from sensitivity checks.

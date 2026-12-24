@@ -1,3 +1,9 @@
+## 24 December 2026 · [SERI · First errors · Work in progress](https://github.com/MUESdummy/Emergent-Necessity-Theory-ENT/wiki/SERI-First-Errors-2026-12-24) · [الخطأ الأوّل · بحث قيد المراجعة](https://github.com/MUESdummy/Emergent-Necessity-Theory-ENT/wiki/SERI-First-Errors-2026-12-24#متى-ظهرت-الإجابة-الخاطئة-الأولى)
+
+Of 123 selected wrong answers, 119 repeated the previous wrong answer. Among 25 first wrong codes after entirely correct histories, all occurred on A-keyed questions. No evaluation event had a post-opening observation two or three turns earlier.
+
+في ١١٩ موضعًا من أصل ١٢٣ كرّر النموذج الرمز الخاطئ السابق. ووقعت حالات الخطأ الأوّل الخمس والعشرون كلّها في أسئلة كان رمز الجواب الصحيح فيها هو A. وفي أسئلة التقييم لم تتوافر قراءة بعد الافتتاح تسبق الخطأ الأوّل بدورين أو ثلاثة.
+
 ## Which results most deserve replication?
 
 **Emergent Necessity Theory asks when apparent order hides a loss of function.** In ENT-Bench, combining seven measurements cut errors by **24.11%** compared with order alone on 30,110 difficult synthetic cases close to the assigned boundary across 100 draws. All deliberately misleading cases were excluded. The composite corrected 5,363 decisions and introduced 3,585 errors. Fewer false alarms explain 1,698 of the 1,778 net improvement. Mean balanced accuracy was 81.40% versus 75.51% for order. A simpler geometric mean scored 84.09%. This gives a reason to test several measurements together on independently observed outcomes. [Compare the rules, correlations and controls](https://github.com/MUESdummy/Emergent-Necessity-Theory-ENT/blob/ae1e4ac018f8557fa3a83b34b752bf608387d3e8/Simulationa/evidence-2026-12-19/comparison/README.md).

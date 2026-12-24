@@ -1,3 +1,7 @@
+## 24 December 2026 · [SERI · First errors · Work in progress](https://github.com/MUESdummy/Emergent-Necessity-Theory-ENT/wiki/SERI-First-Errors-2026-12-24) · [الخطأ الأوّل · بحث قيد المراجعة](https://github.com/MUESdummy/Emergent-Necessity-Theory-ENT/wiki/SERI-First-Errors-2026-12-24#متى-ظهرت-الإجابة-الخاطئة-الأولى)
+
+Freeze the forecast origin before observing the target. Keep first failure, repetition, relapse and recovery separate. [Design and exclusion rules](https://github.com/MUESdummy/SERI-ENT-Structural-Ethics/blob/3cd980197723c47b35342818aa33a4817a54f475/archives/2026-12-24-first-errors/PROTOCOL.md)
+
 ## Reproduce the strongest comparisons · 19 December 2026
 
 Start with the [planned ENT-Bench comparison](https://github.com/MUESdummy/Emergent-Necessity-Theory-ENT/blob/652805f66d8b9165ac50afd5dc6166d036763510/papers/ent-bench-v04/confirmation-plan.md). The composite beat order on 98 of 100 draws near the simulated boundary after excluding deliberately misleading examples. This counts wins by balanced accuracy. A geometric mean beat the composite on 94 draws. The additional cutoff-free ranking comparison favored the geometric mean on all 100. [Results and rerun instructions](https://github.com/MUESdummy/Emergent-Necessity-Theory-ENT/blob/ae1e4ac018f8557fa3a83b34b752bf608387d3e8/Simulationa/evidence-2026-12-19/comparison/README.md) · [Older archives and exact overlap](https://github.com/MUESdummy/Emergent-Necessity-Theory-ENT/blob/ae1e4ac018f8557fa3a83b34b752bf608387d3e8/Simulationa/evidence-2026-12-19/comparison/historical_findings.md).
