@@ -1,3 +1,5 @@
+**26 December 2026** · [SERI Foundation 04 · Input encoding and warning eligibility](https://github.com/MUESdummy/Emergent-Necessity-Theory-ENT/wiki/SERI-Foundation-04) · [ترميز المدخلات والإنذار المبكر](https://emergent-necessity.org/seri-foundation-04-ar)
+
 **26 December 2026** · [SERI · Timing and selection](https://github.com/MUESdummy/Emergent-Necessity-Theory-ENT/wiki/SERI-Units-2026-12-26) · [التوقيت واختيار السجلّات](https://emergent-necessity.org/seri-ar#units)
 
 **26 December 2026** · [SERI · Readiness evidence](https://github.com/MUESdummy/Emergent-Necessity-Theory-ENT/wiki/SERI-Readiness-Evidence-2026-12-26) · [نتائج اختبار الجاهزية](https://emergent-necessity.org/seri-ar#readiness)
