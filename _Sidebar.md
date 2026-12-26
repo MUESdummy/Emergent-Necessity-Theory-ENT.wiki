@@ -1,3 +1,5 @@
+**26 December 2026** · [SERI · Evidence attribution and shortcuts](https://github.com/MUESdummy/Emergent-Necessity-Theory-ENT/wiki/SERI-Evidence-Attribution-2026-12-26) · [اختبار الاستدلال من الأدلة](https://emergent-necessity.org/seri-ar#attribution)
+
 **24 December 2026** · [SERI · First errors · Work in progress](https://github.com/MUESdummy/Emergent-Necessity-Theory-ENT/wiki/SERI-First-Errors-2026-12-24) · [الخطأ الأوّل · بحث قيد المراجعة](https://github.com/MUESdummy/Emergent-Necessity-Theory-ENT/wiki/SERI-First-Errors-2026-12-24#متى-ظهرت-الإجابة-الخاطئة-الأولى)
 
 [ENT results and controls](https://emergent-necessity.org/evidence.html) · [Ethical Structurism and SERI](https://github.com/MUESdummy/SERI-ENT-Structural-Ethics/blob/48b0b6400d43fdeedc14b171a696f42689089499/archives/2026-12-19-paired/README.md) · [Forecast test](https://github.com/MUESdummy/SERI-ENT-Structural-Ethics/blob/48b0b6400d43fdeedc14b171a696f42689089499/archives/2026-12-19-s1/README.md)

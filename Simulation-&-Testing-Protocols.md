@@ -1,3 +1,5 @@
+**26 December 2026** · [SERI · Evidence attribution and shortcuts](https://github.com/MUESdummy/Emergent-Necessity-Theory-ENT/wiki/SERI-Evidence-Attribution-2026-12-26) · [اختبار الاستدلال من الأدلة](https://emergent-necessity.org/seri-ar#attribution)
+
 ## 24 December 2026 · [SERI · First errors · Work in progress](https://github.com/MUESdummy/Emergent-Necessity-Theory-ENT/wiki/SERI-First-Errors-2026-12-24) · [الخطأ الأوّل · بحث قيد المراجعة](https://github.com/MUESdummy/Emergent-Necessity-Theory-ENT/wiki/SERI-First-Errors-2026-12-24#متى-ظهرت-الإجابة-الخاطئة-الأولى)
 
 Freeze the forecast origin before observing the target. Keep first failure, repetition, relapse and recovery separate. [Design and exclusion rules](https://github.com/MUESdummy/SERI-ENT-Structural-Ethics/blob/3cd980197723c47b35342818aa33a4817a54f475/archives/2026-12-24-first-errors/PROTOCOL.md)
